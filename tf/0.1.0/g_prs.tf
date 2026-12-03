@@ -1,0 +1,209 @@
+@node
+@license=Creative Commons Attribution-NonCommercial 4.0 International License
+@licenseUrl=https://creativecommons.org/licenses/by-nc/4.0/
+@name=inscriptions
+@project=CACCHT, based on work done in the SynVar project at the ETCBC (2013-2017)
+@source=etcbc/extrabiblical version 0.2 (ETCBC, MQL by Constantijn Sikkel); converted to TF by Martijn Naaijer and Dirk Roorda
+@title=Northwest Semitic inscriptions: Hebrew, Moabite and Deir Alla
+@valueType=str
+@version=0.1.0
+@writtenBy=Text-Fabric
+@dateWritten=2026-12-03T15:55:03+00:00Z
+
+10151	+W
+10165	+W
+10188	+W
+10232	+W
+10235	+H
++H
+10262	+W
+10265	+W
+10283	+W
+10287	+NW
+10290	+K
+10293	+K
+10296	+W
++K
+10299	+K
+10313	+K
+10315	+K
+10318	+W
++K
+10322	+K
+10325	+J
+10330	+J
+10342	+K
+10346	+J
+10348	+H
+10352	+J
+10356	+H
++K
+10363	+J
+10368	+J
+10380	+K
+10387	+K
+10391	+K
+10395	+K
+10397	+K
+10401	+J
+10413	+J
+10423	+
+10426	+H
+10429	+HW
+10434	+K
+10454	+W
+10479	+H
++K
+10482	+J
+10486	+J
+10499	+J
+10502	+K
+10511	+
+10515	+J
+10526	+H
+10529	+HW
+10533	+K
++J
+10563	+J
+10572	+J
+10586	+K
+10591	+K
+10598	+K
+10602	+J
++K
+10613	+K
+10621	+J
+10626	+J
+10634	+K
+10638	+J
+10661	+K
+10670	+J
+10674	+HM
+10689	+K
+10694	+K
+10701	+K
+10734	+HM
+10778	+HM
++K
+10790	+K
++K
+10798	+J
+10802	+J
+10833	+M
+10842	+M
+10861	+KM
+10863	+KM
+10868	+KM
+10879	+KM
+10887	+K
+10893	+K
++H
+10901	+J
+10912	+K
+10917	+HM
+10925	+M
+10927	+J
+10936	+J
+10949	+NW
+10963	+J
+10968	+H
++K
+10972	+K
+10978	+K
+10991	+K
+11007	+K
+11012	+J
+11018	+K
+11021	+J
+11023	+J
+11026	+J
+11031	+J
+11033	+J
+11043	+J
+11053	+K
+11056	+W
+11062	+K
+11065	+NJ
+11069	+H
+11076	+H
+11079	+H
+11081	+H
+11086	+H
+11089	+H
++W
+11092	+W
+11094	+W
+11106	+W
+11124	+KM
+11130	+H
+11135	+J
+11139	+K
+11145	+H
++K
+11148	+K
+11152	+J
+11159	+H
+11172	+H
+11175	+H
+11184	+J
+11194	+J
+11207	+NJ
+11214	+NJ
+11217	+J
+11231	+H
+11233	+H
++H
+11243	+
+11248	+H
+11251	+H
+11266	+H
++H
+11271	+H
+11275	+H
+11278	+
+11285	+H
+11303	+H
+11314	+H
+11338	+H
+11346	+H
+11356	+J
+11371	+H
+11380	+H
+11383	+H
+11399	+H
+11421	+H
+11423	+H
++J
+11426	+H
+11429	+
+11437	+H
+11439	+H
+11443	+H
+11461	+H
+11465	+H
+11500	+KM
+11504	+H
+11595	+J
+11609	+H
+11612	+H
+11615	+
+11637	+WH
+11683	+H
++WH
+11697	+HM
+11699	+KM
+11723	+KJ
+11732	+KJ
+11834	+M
+11874	+K
+11896	+K
+11899	+K
+11908	+M
+11912	+H
+11921	+M
+11943	+H
+11951	+H
+11957	+K
++K
+11965	+H
+11968	+K

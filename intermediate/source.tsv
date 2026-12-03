@@ -1,0 +1,6 @@
+key	value
+dataset	etcbc/extrabiblical
+tf_version	0.2
+git_commit	7510dcd1601a37559f652356789192d933aa8c23
+books	Kuntillet_Ajrud,Arad,Balaam,Ketef_Hinnom,Lachish,Mesha_Stela,Mesad_Hashavyahu,Siloam
+features_without_data	g_prs,g_prs_utf8

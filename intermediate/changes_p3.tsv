@@ -1,0 +1,3610 @@
+kind	id	feature	old	new	reason
+word	14	g_word	>T	>TKM	suffix word 15 (KM, lex KM) merged
+word	14	g_cons	>T	>TKM	suffix word 15 (KM, lex KM) merged
+word	14	g_suffix		 	suffix word 15 (KM, lex KM) merged
+word	14	g_suffix_utf8		 	suffix word 15 (KM, lex KM) merged
+word	14	prs	n/a	KM	suffix word 15 (KM, lex KM) merged
+word	14	g_prs		+KM	suffix word 15 (KM, lex KM) merged
+word	14	g_prs_utf8		+כם	suffix word 15 (KM, lex KM) merged
+word	14	prs_ps	NA	p2	suffix word 15 (KM, lex KM) merged
+word	14	prs_nu	NA	pl	suffix word 15 (KM, lex KM) merged
+word	14	prs_gn	NA	m	suffix word 15 (KM, lex KM) merged
+word	14	suffix_person	NA	p2	suffix word 15 (KM, lex KM) merged
+word	14	suffix_number	NA	pl	suffix word 15 (KM, lex KM) merged
+word	14	suffix_gender	NA	m	suffix word 15 (KM, lex KM) merged
+word	15	*	KM		merged into word 14
+word	21	g_word	>CRT	>CRTH	suffix word 22 (H, lex W=) merged
+word	21	g_cons	>CRT	>CRTH	suffix word 22 (H, lex W=) merged
+word	21	g_suffix		 	suffix word 22 (H, lex W=) merged
+word	21	g_suffix_utf8		 	suffix word 22 (H, lex W=) merged
+word	21	prs	n/a	H=	suffix word 22 (H, lex W=) merged
+word	21	g_prs		+H	suffix word 22 (H, lex W=) merged
+word	21	g_prs_utf8		+ה	suffix word 22 (H, lex W=) merged
+word	21	prs_ps	NA	p3	suffix word 22 (H, lex W=) merged
+word	21	prs_nu	NA	sg	suffix word 22 (H, lex W=) merged
+word	21	prs_gn	NA	m	suffix word 22 (H, lex W=) merged
+word	21	suffix_person	NA	p3	suffix word 22 (H, lex W=) merged
+word	21	suffix_number	NA	sg	suffix word 22 (H, lex W=) merged
+word	21	suffix_gender	NA	m	suffix word 22 (H, lex W=) merged
+word	22	*	H		merged into word 21
+word	27	g_word	>DN	>DNJ	suffix word 28 (J, lex J) merged
+word	27	g_cons	>DN	>DNJ	suffix word 28 (J, lex J) merged
+word	27	g_suffix		 	suffix word 28 (J, lex J) merged
+word	27	g_suffix_utf8		 	suffix word 28 (J, lex J) merged
+word	27	prs	n/a	J	suffix word 28 (J, lex J) merged
+word	27	g_prs		+J	suffix word 28 (J, lex J) merged
+word	27	g_prs_utf8		+י	suffix word 28 (J, lex J) merged
+word	27	prs_ps	NA	p1	suffix word 28 (J, lex J) merged
+word	27	prs_nu	NA	sg	suffix word 28 (J, lex J) merged
+word	27	prs_gn	NA	unknown	suffix word 28 (J, lex J) merged
+word	27	suffix_person	NA	p1	suffix word 28 (J, lex J) merged
+word	27	suffix_number	NA	sg	suffix word 28 (J, lex J) merged
+word	27	suffix_gender	NA	unknown	suffix word 28 (J, lex J) merged
+word	28	*	J		merged into word 27
+word	32	g_word	BRKT	BRKTK	suffix word 33 (K, lex K) merged
+word	32	g_cons	BRKT	BRKTK	suffix word 33 (K, lex K) merged
+word	32	g_suffix		 	suffix word 33 (K, lex K) merged
+word	32	g_suffix_utf8		 	suffix word 33 (K, lex K) merged
+word	32	prs	n/a	K	suffix word 33 (K, lex K) merged
+word	32	g_prs		+K	suffix word 33 (K, lex K) merged
+word	32	g_prs_utf8		+ך	suffix word 33 (K, lex K) merged
+word	32	prs_ps	NA	p2	suffix word 33 (K, lex K) merged
+word	32	prs_nu	NA	sg	suffix word 33 (K, lex K) merged
+word	32	prs_gn	NA	m	suffix word 33 (K, lex K) merged
+word	32	suffix_person	NA	p2	suffix word 33 (K, lex K) merged
+word	32	suffix_number	NA	sg	suffix word 33 (K, lex K) merged
+word	32	suffix_gender	NA	m	suffix word 33 (K, lex K) merged
+word	33	*	K		merged into word 32
+word	39	g_word	>CRT	>CRTH	suffix word 40 (H, lex W=) merged
+word	39	g_cons	>CRT	>CRTH	suffix word 40 (H, lex W=) merged
+word	39	g_suffix		 	suffix word 40 (H, lex W=) merged
+word	39	g_suffix_utf8		 	suffix word 40 (H, lex W=) merged
+word	39	prs	n/a	H=	suffix word 40 (H, lex W=) merged
+word	39	g_prs		+H	suffix word 40 (H, lex W=) merged
+word	39	g_prs_utf8		+ה	suffix word 40 (H, lex W=) merged
+word	39	prs_ps	NA	p3	suffix word 40 (H, lex W=) merged
+word	39	prs_nu	NA	sg	suffix word 40 (H, lex W=) merged
+word	39	prs_gn	NA	m	suffix word 40 (H, lex W=) merged
+word	39	suffix_person	NA	p3	suffix word 40 (H, lex W=) merged
+word	39	suffix_number	NA	sg	suffix word 40 (H, lex W=) merged
+word	39	suffix_gender	NA	m	suffix word 40 (H, lex W=) merged
+word	40	*	H		merged into word 39
+word	41	g_word	JBR	JBRK	suffix word 42 (K, lex K) merged
+word	41	g_cons	JBR	JBRK	suffix word 42 (K, lex K) merged
+word	41	g_suffix		 	suffix word 42 (K, lex K) merged
+word	41	g_suffix_utf8		 	suffix word 42 (K, lex K) merged
+word	41	prs	n/a	K	suffix word 42 (K, lex K) merged
+word	41	g_prs		+K	suffix word 42 (K, lex K) merged
+word	41	g_prs_utf8		+ך	suffix word 42 (K, lex K) merged
+word	41	prs_ps	NA	p2	suffix word 42 (K, lex K) merged
+word	41	prs_nu	NA	sg	suffix word 42 (K, lex K) merged
+word	41	prs_gn	NA	m	suffix word 42 (K, lex K) merged
+word	41	suffix_person	NA	p2	suffix word 42 (K, lex K) merged
+word	41	suffix_number	NA	sg	suffix word 42 (K, lex K) merged
+word	41	suffix_gender	NA	m	suffix word 42 (K, lex K) merged
+word	42	*	K		merged into word 41
+word	44	g_word	JCMR	JCMRK	suffix word 45 (K, lex K) merged
+word	44	g_cons	JCMR	JCMRK	suffix word 45 (K, lex K) merged
+word	44	g_suffix		 	suffix word 45 (K, lex K) merged
+word	44	g_suffix_utf8		 	suffix word 45 (K, lex K) merged
+word	44	prs	n/a	K	suffix word 45 (K, lex K) merged
+word	44	g_prs		+K	suffix word 45 (K, lex K) merged
+word	44	g_prs_utf8		+ך	suffix word 45 (K, lex K) merged
+word	44	prs_ps	NA	p2	suffix word 45 (K, lex K) merged
+word	44	prs_nu	NA	sg	suffix word 45 (K, lex K) merged
+word	44	prs_gn	NA	m	suffix word 45 (K, lex K) merged
+word	44	suffix_person	NA	p2	suffix word 45 (K, lex K) merged
+word	44	suffix_number	NA	sg	suffix word 45 (K, lex K) merged
+word	44	suffix_gender	NA	m	suffix word 45 (K, lex K) merged
+word	45	*	K		merged into word 44
+word	49	g_word	>DN	>DNJ	suffix word 50 (J, lex J) merged
+word	49	g_cons	>DN	>DNJ	suffix word 50 (J, lex J) merged
+word	49	g_suffix		 	suffix word 50 (J, lex J) merged
+word	49	g_suffix_utf8		 	suffix word 50 (J, lex J) merged
+word	49	prs	n/a	J	suffix word 50 (J, lex J) merged
+word	49	g_prs		+J	suffix word 50 (J, lex J) merged
+word	49	g_prs_utf8		+י	suffix word 50 (J, lex J) merged
+word	49	prs_ps	NA	p1	suffix word 50 (J, lex J) merged
+word	49	prs_nu	NA	sg	suffix word 50 (J, lex J) merged
+word	49	prs_gn	NA	unknown	suffix word 50 (J, lex J) merged
+word	49	suffix_person	NA	p1	suffix word 50 (J, lex J) merged
+word	49	suffix_number	NA	sg	suffix word 50 (J, lex J) merged
+word	49	suffix_gender	NA	unknown	suffix word 50 (J, lex J) merged
+word	50	*	J		merged into word 49
+word	57	g_word	>CRT	>CRTH	suffix word 58 (H, lex W=) merged
+word	57	g_cons	>CRT	>CRTH	suffix word 58 (H, lex W=) merged
+word	57	g_suffix		 	suffix word 58 (H, lex W=) merged
+word	57	g_suffix_utf8		 	suffix word 58 (H, lex W=) merged
+word	57	prs	n/a	H=	suffix word 58 (H, lex W=) merged
+word	57	g_prs		+H	suffix word 58 (H, lex W=) merged
+word	57	g_prs_utf8		+ה	suffix word 58 (H, lex W=) merged
+word	57	prs_ps	NA	p3	suffix word 58 (H, lex W=) merged
+word	57	prs_nu	NA	sg	suffix word 58 (H, lex W=) merged
+word	57	prs_gn	NA	m	suffix word 58 (H, lex W=) merged
+word	57	suffix_person	NA	p3	suffix word 58 (H, lex W=) merged
+word	57	suffix_number	NA	sg	suffix word 58 (H, lex W=) merged
+word	57	suffix_gender	NA	m	suffix word 58 (H, lex W=) merged
+word	58	*	H		merged into word 57
+word	71	g_word	L	LH	suffix word 72 (H, lex W=) merged
+word	71	g_cons	L	LH	suffix word 72 (H, lex W=) merged
+word	71	g_suffix		 	suffix word 72 (H, lex W=) merged
+word	71	g_suffix_utf8		 	suffix word 72 (H, lex W=) merged
+word	71	prs	n/a	H=	suffix word 72 (H, lex W=) merged
+word	71	g_prs		+H	suffix word 72 (H, lex W=) merged
+word	71	g_prs_utf8		+ה	suffix word 72 (H, lex W=) merged
+word	71	prs_ps	NA	p3	suffix word 72 (H, lex W=) merged
+word	71	prs_nu	NA	sg	suffix word 72 (H, lex W=) merged
+word	71	prs_gn	NA	m	suffix word 72 (H, lex W=) merged
+word	71	suffix_person	NA	p3	suffix word 72 (H, lex W=) merged
+word	71	suffix_number	NA	sg	suffix word 72 (H, lex W=) merged
+word	71	suffix_gender	NA	m	suffix word 72 (H, lex W=) merged
+word	72	*	H		merged into word 71
+word	75	g_word	LBB	LBBH	suffix word 76 (H, lex W=) merged
+word	75	g_cons	LBB	LBBH	suffix word 76 (H, lex W=) merged
+word	75	g_suffix		 	suffix word 76 (H, lex W=) merged
+word	75	g_suffix_utf8		 	suffix word 76 (H, lex W=) merged
+word	75	prs	n/a	H=	suffix word 76 (H, lex W=) merged
+word	75	g_prs		+H	suffix word 76 (H, lex W=) merged
+word	75	g_prs_utf8		+ה	suffix word 76 (H, lex W=) merged
+word	75	prs_ps	NA	p3	suffix word 76 (H, lex W=) merged
+word	75	prs_nu	NA	sg	suffix word 76 (H, lex W=) merged
+word	75	prs_gn	NA	m	suffix word 76 (H, lex W=) merged
+word	75	suffix_person	NA	p3	suffix word 76 (H, lex W=) merged
+word	75	suffix_number	NA	sg	suffix word 76 (H, lex W=) merged
+word	75	suffix_gender	NA	m	suffix word 76 (H, lex W=) merged
+word	76	*	H		merged into word 75
+word	108	g_word	L	LHM	suffix word 109 (HM, lex HM) merged
+word	108	g_cons	L	LHM	suffix word 109 (HM, lex HM) merged
+word	108	g_suffix		 	suffix word 109 (HM, lex HM) merged
+word	108	g_suffix_utf8		 	suffix word 109 (HM, lex HM) merged
+word	108	prs	n/a	HM	suffix word 109 (HM, lex HM) merged
+word	108	g_prs		+HM	suffix word 109 (HM, lex HM) merged
+word	108	g_prs_utf8		+הם	suffix word 109 (HM, lex HM) merged
+word	108	prs_ps	NA	p3	suffix word 109 (HM, lex HM) merged
+word	108	prs_nu	NA	pl	suffix word 109 (HM, lex HM) merged
+word	108	prs_gn	NA	m	suffix word 109 (HM, lex HM) merged
+word	108	suffix_person	NA	p3	suffix word 109 (HM, lex HM) merged
+word	108	suffix_number	NA	pl	suffix word 109 (HM, lex HM) merged
+word	108	suffix_gender	NA	m	suffix word 109 (HM, lex HM) merged
+word	109	*	HM		merged into word 108
+word	153	g_word	L	LHM	suffix word 154 (HM, lex HM) merged
+word	153	g_cons	L	LHM	suffix word 154 (HM, lex HM) merged
+word	153	g_suffix		 	suffix word 154 (HM, lex HM) merged
+word	153	g_suffix_utf8		 	suffix word 154 (HM, lex HM) merged
+word	153	prs	n/a	HM	suffix word 154 (HM, lex HM) merged
+word	153	g_prs		+HM	suffix word 154 (HM, lex HM) merged
+word	153	g_prs_utf8		+הם	suffix word 154 (HM, lex HM) merged
+word	153	prs_ps	NA	p3	suffix word 154 (HM, lex HM) merged
+word	153	prs_nu	NA	pl	suffix word 154 (HM, lex HM) merged
+word	153	prs_gn	NA	m	suffix word 154 (HM, lex HM) merged
+word	153	suffix_person	NA	p3	suffix word 154 (HM, lex HM) merged
+word	153	suffix_number	NA	pl	suffix word 154 (HM, lex HM) merged
+word	153	suffix_gender	NA	m	suffix word 154 (HM, lex HM) merged
+word	154	*	HM		merged into word 153
+word	155	g_word	BN	BNKM	suffix word 156 (KM, lex KM) merged
+word	155	g_cons	BN	BNKM	suffix word 156 (KM, lex KM) merged
+word	155	g_suffix		 	suffix word 156 (KM, lex KM) merged
+word	155	g_suffix_utf8		 	suffix word 156 (KM, lex KM) merged
+word	155	prs	n/a	KM	suffix word 156 (KM, lex KM) merged
+word	155	g_prs		+KM	suffix word 156 (KM, lex KM) merged
+word	155	g_prs_utf8		+כם	suffix word 156 (KM, lex KM) merged
+word	155	prs_ps	NA	p2	suffix word 156 (KM, lex KM) merged
+word	155	prs_nu	NA	pl	suffix word 156 (KM, lex KM) merged
+word	155	prs_gn	NA	m	suffix word 156 (KM, lex KM) merged
+word	155	suffix_person	NA	p2	suffix word 156 (KM, lex KM) merged
+word	155	suffix_number	NA	pl	suffix word 156 (KM, lex KM) merged
+word	155	suffix_gender	NA	m	suffix word 156 (KM, lex KM) merged
+word	156	*	KM		merged into word 155
+word	164	g_word	BRKT	BRKTK	suffix word 165 (K, lex K) merged
+word	164	g_cons	BRKT	BRKTK	suffix word 165 (K, lex K) merged
+word	164	g_suffix		 	suffix word 165 (K, lex K) merged
+word	164	g_suffix_utf8		 	suffix word 165 (K, lex K) merged
+word	164	prs	n/a	K	suffix word 165 (K, lex K) merged
+word	164	g_prs		+K	suffix word 165 (K, lex K) merged
+word	164	g_prs_utf8		+ך	suffix word 165 (K, lex K) merged
+word	164	prs_ps	NA	p2	suffix word 165 (K, lex K) merged
+word	164	prs_nu	NA	sg	suffix word 165 (K, lex K) merged
+word	164	prs_gn	NA	m	suffix word 165 (K, lex K) merged
+word	164	suffix_person	NA	p2	suffix word 165 (K, lex K) merged
+word	164	suffix_number	NA	sg	suffix word 165 (K, lex K) merged
+word	164	suffix_gender	NA	m	suffix word 165 (K, lex K) merged
+word	165	*	K		merged into word 164
+word	171	g_word	<BD	<BDK	suffix word 172 (K, lex K) merged
+word	171	g_cons	<BD	<BDK	suffix word 172 (K, lex K) merged
+word	171	g_suffix		 	suffix word 172 (K, lex K) merged
+word	171	g_suffix_utf8		 	suffix word 172 (K, lex K) merged
+word	171	prs	n/a	K	suffix word 172 (K, lex K) merged
+word	171	g_prs		+K	suffix word 172 (K, lex K) merged
+word	171	g_prs_utf8		+ך	suffix word 172 (K, lex K) merged
+word	171	prs_ps	NA	p2	suffix word 172 (K, lex K) merged
+word	171	prs_nu	NA	sg	suffix word 172 (K, lex K) merged
+word	171	prs_gn	NA	m	suffix word 172 (K, lex K) merged
+word	171	suffix_person	NA	p2	suffix word 172 (K, lex K) merged
+word	171	suffix_number	NA	sg	suffix word 172 (K, lex K) merged
+word	171	suffix_gender	NA	m	suffix word 172 (K, lex K) merged
+word	172	*	K		merged into word 171
+word	173	g_word	LB	LBH	suffix word 174 (H, lex W=) merged
+word	173	g_cons	LB	LBH	suffix word 174 (H, lex W=) merged
+word	173	g_suffix		 	suffix word 174 (H, lex W=) merged
+word	173	g_suffix_utf8		 	suffix word 174 (H, lex W=) merged
+word	173	prs	n/a	H=	suffix word 174 (H, lex W=) merged
+word	173	g_prs		+H	suffix word 174 (H, lex W=) merged
+word	173	g_prs_utf8		+ה	suffix word 174 (H, lex W=) merged
+word	173	prs_ps	NA	p3	suffix word 174 (H, lex W=) merged
+word	173	prs_nu	NA	sg	suffix word 174 (H, lex W=) merged
+word	173	prs_gn	NA	m	suffix word 174 (H, lex W=) merged
+word	173	suffix_person	NA	p3	suffix word 174 (H, lex W=) merged
+word	173	suffix_number	NA	sg	suffix word 174 (H, lex W=) merged
+word	173	suffix_gender	NA	m	suffix word 174 (H, lex W=) merged
+word	174	*	H		merged into word 173
+word	181	g_word	>DN	>DNJ	suffix word 182 (J, lex J) merged
+word	181	g_cons	>DN	>DNJ	suffix word 182 (J, lex J) merged
+word	181	g_suffix		 	suffix word 182 (J, lex J) merged
+word	181	g_suffix_utf8		 	suffix word 182 (J, lex J) merged
+word	181	prs	n/a	J	suffix word 182 (J, lex J) merged
+word	181	g_prs		+J	suffix word 182 (J, lex J) merged
+word	181	g_prs_utf8		+י	suffix word 182 (J, lex J) merged
+word	181	prs_ps	NA	p1	suffix word 182 (J, lex J) merged
+word	181	prs_nu	NA	sg	suffix word 182 (J, lex J) merged
+word	181	prs_gn	NA	unknown	suffix word 182 (J, lex J) merged
+word	181	suffix_person	NA	p1	suffix word 182 (J, lex J) merged
+word	181	suffix_number	NA	sg	suffix word 182 (J, lex J) merged
+word	181	suffix_gender	NA	unknown	suffix word 182 (J, lex J) merged
+word	182	*	J		merged into word 181
+word	193	g_word	>T	>TK	suffix word 194 (K, lex K) merged
+word	193	g_cons	>T	>TK	suffix word 194 (K, lex K) merged
+word	193	g_suffix		 	suffix word 194 (K, lex K) merged
+word	193	g_suffix_utf8		 	suffix word 194 (K, lex K) merged
+word	193	prs	n/a	K	suffix word 194 (K, lex K) merged
+word	193	g_prs		+K	suffix word 194 (K, lex K) merged
+word	193	g_prs_utf8		+ך	suffix word 194 (K, lex K) merged
+word	193	prs_ps	NA	p2	suffix word 194 (K, lex K) merged
+word	193	prs_nu	NA	sg	suffix word 194 (K, lex K) merged
+word	193	prs_gn	NA	m	suffix word 194 (K, lex K) merged
+word	193	suffix_person	NA	p2	suffix word 194 (K, lex K) merged
+word	193	suffix_number	NA	sg	suffix word 194 (K, lex K) merged
+word	193	suffix_gender	NA	m	suffix word 194 (K, lex K) merged
+word	194	*	K		merged into word 193
+word	199	g_word	L	LHM	suffix word 200 (HM, lex HM) merged
+word	199	g_cons	L	LHM	suffix word 200 (HM, lex HM) merged
+word	199	g_suffix		 	suffix word 200 (HM, lex HM) merged
+word	199	g_suffix_utf8		 	suffix word 200 (HM, lex HM) merged
+word	199	prs	n/a	HM	suffix word 200 (HM, lex HM) merged
+word	199	g_prs		+HM	suffix word 200 (HM, lex HM) merged
+word	199	g_prs_utf8		+הם	suffix word 200 (HM, lex HM) merged
+word	199	prs_ps	NA	p3	suffix word 200 (HM, lex HM) merged
+word	199	prs_nu	NA	pl	suffix word 200 (HM, lex HM) merged
+word	199	prs_gn	NA	m	suffix word 200 (HM, lex HM) merged
+word	199	suffix_person	NA	p3	suffix word 200 (HM, lex HM) merged
+word	199	suffix_number	NA	pl	suffix word 200 (HM, lex HM) merged
+word	199	suffix_gender	NA	m	suffix word 200 (HM, lex HM) merged
+word	200	*	HM		merged into word 199
+word	208	g_word	NTT	NTTM	suffix word 209 (M, lex M) merged
+word	208	g_cons	NTT	NTTM	suffix word 209 (M, lex M) merged
+word	208	g_suffix		 	suffix word 209 (M, lex M) merged
+word	208	g_suffix_utf8		 	suffix word 209 (M, lex M) merged
+word	208	prs	n/a	M	suffix word 209 (M, lex M) merged
+word	208	g_prs		+M	suffix word 209 (M, lex M) merged
+word	208	g_prs_utf8		+ם	suffix word 209 (M, lex M) merged
+word	208	prs_ps	NA	p3	suffix word 209 (M, lex M) merged
+word	208	prs_nu	NA	pl	suffix word 209 (M, lex M) merged
+word	208	prs_gn	NA	m	suffix word 209 (M, lex M) merged
+word	208	suffix_person	NA	p3	suffix word 209 (M, lex M) merged
+word	208	suffix_number	NA	pl	suffix word 209 (M, lex M) merged
+word	208	suffix_gender	NA	m	suffix word 209 (M, lex M) merged
+word	209	*	M		merged into word 208
+word	211	g_word	>DN	>DNJ	suffix word 212 (J, lex J) merged
+word	211	g_cons	>DN	>DNJ	suffix word 212 (J, lex J) merged
+word	211	g_suffix		 	suffix word 212 (J, lex J) merged
+word	211	g_suffix_utf8		 	suffix word 212 (J, lex J) merged
+word	211	prs	n/a	J	suffix word 212 (J, lex J) merged
+word	211	g_prs		+J	suffix word 212 (J, lex J) merged
+word	211	g_prs_utf8		+י	suffix word 212 (J, lex J) merged
+word	211	prs_ps	NA	p1	suffix word 212 (J, lex J) merged
+word	211	prs_nu	NA	sg	suffix word 212 (J, lex J) merged
+word	211	prs_gn	NA	unknown	suffix word 212 (J, lex J) merged
+word	211	suffix_person	NA	p1	suffix word 212 (J, lex J) merged
+word	211	suffix_number	NA	sg	suffix word 212 (J, lex J) merged
+word	211	suffix_gender	NA	unknown	suffix word 212 (J, lex J) merged
+word	212	*	J		merged into word 211
+word	221	g_word	BJT	BJTJ	suffix word 222 (J, lex J) merged
+word	221	g_cons	BJT	BJTJ	suffix word 222 (J, lex J) merged
+word	221	g_suffix		 	suffix word 222 (J, lex J) merged
+word	221	g_suffix_utf8		 	suffix word 222 (J, lex J) merged
+word	221	prs	n/a	J	suffix word 222 (J, lex J) merged
+word	221	g_prs		+J	suffix word 222 (J, lex J) merged
+word	221	g_prs_utf8		+י	suffix word 222 (J, lex J) merged
+word	221	prs_ps	NA	p1	suffix word 222 (J, lex J) merged
+word	221	prs_nu	NA	sg	suffix word 222 (J, lex J) merged
+word	221	prs_gn	NA	unknown	suffix word 222 (J, lex J) merged
+word	221	suffix_person	NA	p1	suffix word 222 (J, lex J) merged
+word	221	suffix_number	NA	sg	suffix word 222 (J, lex J) merged
+word	221	suffix_gender	NA	unknown	suffix word 222 (J, lex J) merged
+word	222	*	J		merged into word 221
+word	235	g_word	>JN	>JNNW	suffix word 236 (NW, lex NW) merged
+word	235	g_cons	>JN	>JNNW	suffix word 236 (NW, lex NW) merged
+word	235	g_suffix		 	suffix word 236 (NW, lex NW) merged
+word	235	g_suffix_utf8		 	suffix word 236 (NW, lex NW) merged
+word	235	prs	n/a	NW	suffix word 236 (NW, lex NW) merged
+word	235	g_prs		+NW	suffix word 236 (NW, lex NW) merged
+word	235	g_prs_utf8		+נו	suffix word 236 (NW, lex NW) merged
+word	235	prs_ps	NA	p1	suffix word 236 (NW, lex NW) merged
+word	235	prs_nu	NA	pl	suffix word 236 (NW, lex NW) merged
+word	235	prs_gn	NA	unknown	suffix word 236 (NW, lex NW) merged
+word	235	suffix_person	NA	p1	suffix word 236 (NW, lex NW) merged
+word	235	suffix_number	NA	pl	suffix word 236 (NW, lex NW) merged
+word	235	suffix_gender	NA	unknown	suffix word 236 (NW, lex NW) merged
+word	236	*	NW		merged into word 235
+word	260	prs		WH	suffix spelling WH not in the BHSA
+word	260	g_word	>L	>LWH	suffix word 261 (WH, lex W=) merged
+word	260	g_cons	>L	>LWH	suffix word 261 (WH, lex W=) merged
+word	260	g_suffix		 	suffix word 261 (WH, lex W=) merged
+word	260	g_suffix_utf8		 	suffix word 261 (WH, lex W=) merged
+word	260	prs	n/a	WH	suffix word 261 (WH, lex W=) merged
+word	260	g_prs		+WH	suffix word 261 (WH, lex W=) merged
+word	260	g_prs_utf8		+וה	suffix word 261 (WH, lex W=) merged
+word	260	prs_ps	NA	p3	suffix word 261 (WH, lex W=) merged
+word	260	prs_nu	NA	sg	suffix word 261 (WH, lex W=) merged
+word	260	prs_gn	NA	m	suffix word 261 (WH, lex W=) merged
+word	260	suffix_person	NA	p3	suffix word 261 (WH, lex W=) merged
+word	260	suffix_number	NA	sg	suffix word 261 (WH, lex W=) merged
+word	260	suffix_gender	NA	m	suffix word 261 (WH, lex W=) merged
+word	261	*	WH		merged into word 260
+word	307	g_word	<M	<MH	suffix word 308 (H, lex W=) merged
+word	307	g_cons	<M	<MH	suffix word 308 (H, lex W=) merged
+word	307	g_suffix		 	suffix word 308 (H, lex W=) merged
+word	307	g_suffix_utf8		 	suffix word 308 (H, lex W=) merged
+word	307	prs	n/a	H=	suffix word 308 (H, lex W=) merged
+word	307	g_prs		+H	suffix word 308 (H, lex W=) merged
+word	307	g_prs_utf8		+ה	suffix word 308 (H, lex W=) merged
+word	307	prs_ps	NA	p3	suffix word 308 (H, lex W=) merged
+word	307	prs_nu	NA	sg	suffix word 308 (H, lex W=) merged
+word	307	prs_gn	NA	m	suffix word 308 (H, lex W=) merged
+word	307	suffix_person	NA	p3	suffix word 308 (H, lex W=) merged
+word	307	suffix_number	NA	sg	suffix word 308 (H, lex W=) merged
+word	307	suffix_gender	NA	m	suffix word 308 (H, lex W=) merged
+word	308	*	H		merged into word 307
+word	309	prs		WH	suffix spelling WH not in the BHSA
+word	309	g_word	>L	>LWH	suffix word 310 (WH, lex W=) merged
+word	309	g_cons	>L	>LWH	suffix word 310 (WH, lex W=) merged
+word	309	g_suffix		 	suffix word 310 (WH, lex W=) merged
+word	309	g_suffix_utf8		 	suffix word 310 (WH, lex W=) merged
+word	309	prs	n/a	WH	suffix word 310 (WH, lex W=) merged
+word	309	g_prs		+WH	suffix word 310 (WH, lex W=) merged
+word	309	g_prs_utf8		+וה	suffix word 310 (WH, lex W=) merged
+word	309	prs_ps	NA	p3	suffix word 310 (WH, lex W=) merged
+word	309	prs_nu	NA	sg	suffix word 310 (WH, lex W=) merged
+word	309	prs_gn	NA	m	suffix word 310 (WH, lex W=) merged
+word	309	suffix_person	NA	p3	suffix word 310 (WH, lex W=) merged
+word	309	suffix_number	NA	sg	suffix word 310 (WH, lex W=) merged
+word	309	suffix_gender	NA	m	suffix word 310 (WH, lex W=) merged
+word	310	*	WH		merged into word 309
+word	323	g_word	L	LHM	suffix word 324 (HM, lex HM) merged
+word	323	g_cons	L	LHM	suffix word 324 (HM, lex HM) merged
+word	323	g_suffix		 	suffix word 324 (HM, lex HM) merged
+word	323	g_suffix_utf8		 	suffix word 324 (HM, lex HM) merged
+word	323	prs	n/a	HM	suffix word 324 (HM, lex HM) merged
+word	323	g_prs		+HM	suffix word 324 (HM, lex HM) merged
+word	323	g_prs_utf8		+הם	suffix word 324 (HM, lex HM) merged
+word	323	prs_ps	NA	p3	suffix word 324 (HM, lex HM) merged
+word	323	prs_nu	NA	pl	suffix word 324 (HM, lex HM) merged
+word	323	prs_gn	NA	m	suffix word 324 (HM, lex HM) merged
+word	323	suffix_person	NA	p3	suffix word 324 (HM, lex HM) merged
+word	323	suffix_number	NA	pl	suffix word 324 (HM, lex HM) merged
+word	323	suffix_gender	NA	m	suffix word 324 (HM, lex HM) merged
+word	324	*	HM		merged into word 323
+word	326	g_word	>XW	>XWKM	suffix word 327 (KM, lex KM) merged
+word	326	g_cons	>XW	>XWKM	suffix word 327 (KM, lex KM) merged
+word	326	g_suffix		 	suffix word 327 (KM, lex KM) merged
+word	326	g_suffix_utf8		 	suffix word 327 (KM, lex KM) merged
+word	326	prs	n/a	KM	suffix word 327 (KM, lex KM) merged
+word	326	g_prs		+KM	suffix word 327 (KM, lex KM) merged
+word	326	g_prs_utf8		+כם	suffix word 327 (KM, lex KM) merged
+word	326	prs_ps	NA	p2	suffix word 327 (KM, lex KM) merged
+word	326	prs_nu	NA	pl	suffix word 327 (KM, lex KM) merged
+word	326	prs_gn	NA	m	suffix word 327 (KM, lex KM) merged
+word	326	suffix_person	NA	p2	suffix word 327 (KM, lex KM) merged
+word	326	suffix_number	NA	pl	suffix word 327 (KM, lex KM) merged
+word	326	suffix_gender	NA	m	suffix word 327 (KM, lex KM) merged
+word	327	*	KM		merged into word 326
+word	351	prs		KJ	suffix spelling KJ not in the BHSA
+word	351	g_word	<B	<BKJ	suffix word 352 (KJ, lex K) merged
+word	351	g_cons	<B	<BKJ	suffix word 352 (KJ, lex K) merged
+word	351	g_suffix		 	suffix word 352 (KJ, lex K) merged
+word	351	g_suffix_utf8		 	suffix word 352 (KJ, lex K) merged
+word	351	prs	n/a	KJ	suffix word 352 (KJ, lex K) merged
+word	351	g_prs		+KJ	suffix word 352 (KJ, lex K) merged
+word	351	g_prs_utf8		+כי	suffix word 352 (KJ, lex K) merged
+word	351	prs_ps	NA	p2	suffix word 352 (KJ, lex K) merged
+word	351	prs_nu	NA	sg	suffix word 352 (KJ, lex K) merged
+word	351	prs_gn	NA	m	suffix word 352 (KJ, lex K) merged
+word	351	suffix_person	NA	p2	suffix word 352 (KJ, lex K) merged
+word	351	suffix_number	NA	sg	suffix word 352 (KJ, lex K) merged
+word	351	suffix_gender	NA	m	suffix word 352 (KJ, lex K) merged
+word	352	*	KJ		merged into word 351
+word	361	prs		KJ	suffix spelling KJ not in the BHSA
+word	361	g_word	SKR	SKRKJ	suffix word 362 (KJ, lex K) merged
+word	361	g_cons	SKR	SKRKJ	suffix word 362 (KJ, lex K) merged
+word	361	g_suffix		 	suffix word 362 (KJ, lex K) merged
+word	361	g_suffix_utf8		 	suffix word 362 (KJ, lex K) merged
+word	361	prs	n/a	KJ	suffix word 362 (KJ, lex K) merged
+word	361	g_prs		+KJ	suffix word 362 (KJ, lex K) merged
+word	361	g_prs_utf8		+כי	suffix word 362 (KJ, lex K) merged
+word	361	prs_ps	NA	p2	suffix word 362 (KJ, lex K) merged
+word	361	prs_nu	NA	sg	suffix word 362 (KJ, lex K) merged
+word	361	prs_gn	NA	m	suffix word 362 (KJ, lex K) merged
+word	361	suffix_person	NA	p2	suffix word 362 (KJ, lex K) merged
+word	361	suffix_number	NA	sg	suffix word 362 (KJ, lex K) merged
+word	361	suffix_gender	NA	m	suffix word 362 (KJ, lex K) merged
+word	362	*	KJ		merged into word 361
+word	464	g_word	L	LM	suffix word 465 (M, lex MW) merged
+word	464	g_cons	L	LM	suffix word 465 (M, lex MW) merged
+word	464	g_suffix		 	suffix word 465 (M, lex MW) merged
+word	464	g_suffix_utf8		 	suffix word 465 (M, lex MW) merged
+word	464	prs	n/a	M	suffix word 465 (M, lex MW) merged
+word	464	g_prs		+M	suffix word 465 (M, lex MW) merged
+word	464	g_prs_utf8		+ם	suffix word 465 (M, lex MW) merged
+word	464	prs_ps	NA	p3	suffix word 465 (M, lex MW) merged
+word	464	prs_nu	NA	pl	suffix word 465 (M, lex MW) merged
+word	464	prs_gn	NA	m	suffix word 465 (M, lex MW) merged
+word	464	suffix_person	NA	p3	suffix word 465 (M, lex MW) merged
+word	464	suffix_number	NA	pl	suffix word 465 (M, lex MW) merged
+word	464	suffix_gender	NA	m	suffix word 465 (M, lex MW) merged
+word	465	*	M		merged into word 464
+word	505	g_word	B	BK	suffix word 506 (K, lex K) merged
+word	505	g_cons	B	BK	suffix word 506 (K, lex K) merged
+word	505	g_suffix		 	suffix word 506 (K, lex K) merged
+word	505	g_suffix_utf8		 	suffix word 506 (K, lex K) merged
+word	505	prs	n/a	K	suffix word 506 (K, lex K) merged
+word	505	g_prs		+K	suffix word 506 (K, lex K) merged
+word	505	g_prs_utf8		+ך	suffix word 506 (K, lex K) merged
+word	505	prs_ps	NA	p2	suffix word 506 (K, lex K) merged
+word	505	prs_nu	NA	sg	suffix word 506 (K, lex K) merged
+word	505	prs_gn	NA	m	suffix word 506 (K, lex K) merged
+word	505	suffix_person	NA	p2	suffix word 506 (K, lex K) merged
+word	505	suffix_number	NA	sg	suffix word 506 (K, lex K) merged
+word	505	suffix_gender	NA	m	suffix word 506 (K, lex K) merged
+word	506	*	K		merged into word 505
+word	528	g_word	R>C	R>CK	suffix word 529 (K, lex K) merged
+word	528	g_cons	R>C	R>CK	suffix word 529 (K, lex K) merged
+word	528	g_suffix		 	suffix word 529 (K, lex K) merged
+word	528	g_suffix_utf8		 	suffix word 529 (K, lex K) merged
+word	528	prs	n/a	K	suffix word 529 (K, lex K) merged
+word	528	g_prs		+K	suffix word 529 (K, lex K) merged
+word	528	g_prs_utf8		+ך	suffix word 529 (K, lex K) merged
+word	528	prs_ps	NA	p2	suffix word 529 (K, lex K) merged
+word	528	prs_nu	NA	sg	suffix word 529 (K, lex K) merged
+word	528	prs_gn	NA	m	suffix word 529 (K, lex K) merged
+word	528	suffix_person	NA	p2	suffix word 529 (K, lex K) merged
+word	528	suffix_number	NA	sg	suffix word 529 (K, lex K) merged
+word	528	suffix_gender	NA	m	suffix word 529 (K, lex K) merged
+word	529	*	K		merged into word 528
+word	532	g_word	<LMJ	<LMJK	suffix word 533 (K, lex K) merged
+word	532	g_cons	<LMJ	<LMJK	suffix word 533 (K, lex K) merged
+word	532	g_suffix		 	suffix word 533 (K, lex K) merged
+word	532	g_suffix_utf8		 	suffix word 533 (K, lex K) merged
+word	532	prs	n/a	K	suffix word 533 (K, lex K) merged
+word	532	g_prs		+K	suffix word 533 (K, lex K) merged
+word	532	g_prs_utf8		+ך	suffix word 533 (K, lex K) merged
+word	532	prs_ps	NA	p2	suffix word 533 (K, lex K) merged
+word	532	prs_nu	NA	sg	suffix word 533 (K, lex K) merged
+word	532	prs_gn	NA	m	suffix word 533 (K, lex K) merged
+word	532	suffix_person	NA	p2	suffix word 533 (K, lex K) merged
+word	532	suffix_number	NA	sg	suffix word 533 (K, lex K) merged
+word	532	suffix_gender	NA	m	suffix word 533 (K, lex K) merged
+word	533	*	K		merged into word 532
+word	542	g_word	LBB	LBBM	suffix word 543 (M, lex M) merged
+word	542	g_cons	LBB	LBBM	suffix word 543 (M, lex M) merged
+word	542	g_suffix		 	suffix word 543 (M, lex M) merged
+word	542	g_suffix_utf8		 	suffix word 543 (M, lex M) merged
+word	542	prs	n/a	M	suffix word 543 (M, lex M) merged
+word	542	g_prs		+M	suffix word 543 (M, lex M) merged
+word	542	g_prs_utf8		+ם	suffix word 543 (M, lex M) merged
+word	542	prs_ps	NA	p3	suffix word 543 (M, lex M) merged
+word	542	prs_nu	NA	pl	suffix word 543 (M, lex M) merged
+word	542	prs_gn	NA	m	suffix word 543 (M, lex M) merged
+word	542	suffix_person	NA	p3	suffix word 543 (M, lex M) merged
+word	542	suffix_number	NA	pl	suffix word 543 (M, lex M) merged
+word	542	suffix_gender	NA	m	suffix word 543 (M, lex M) merged
+word	543	*	M		merged into word 542
+word	547	g_word	LBB	LBBH	suffix word 548 (H, lex W=) merged
+word	547	g_cons	LBB	LBBH	suffix word 548 (H, lex W=) merged
+word	547	g_suffix		 	suffix word 548 (H, lex W=) merged
+word	547	g_suffix_utf8		 	suffix word 548 (H, lex W=) merged
+word	547	prs	n/a	H=	suffix word 548 (H, lex W=) merged
+word	547	g_prs		+H	suffix word 548 (H, lex W=) merged
+word	547	g_prs_utf8		+ה	suffix word 548 (H, lex W=) merged
+word	547	prs_ps	NA	p3	suffix word 548 (H, lex W=) merged
+word	547	prs_nu	NA	sg	suffix word 548 (H, lex W=) merged
+word	547	prs_gn	NA	m	suffix word 548 (H, lex W=) merged
+word	547	suffix_person	NA	p3	suffix word 548 (H, lex W=) merged
+word	547	suffix_number	NA	sg	suffix word 548 (H, lex W=) merged
+word	547	suffix_gender	NA	m	suffix word 548 (H, lex W=) merged
+word	548	*	H		merged into word 547
+word	557	g_word	JCB	JCBM	suffix word 558 (M, lex M) merged
+word	557	g_cons	JCB	JCBM	suffix word 558 (M, lex M) merged
+word	557	g_suffix		 	suffix word 558 (M, lex M) merged
+word	557	g_suffix_utf8		 	suffix word 558 (M, lex M) merged
+word	557	prs	n/a	M	suffix word 558 (M, lex M) merged
+word	557	g_prs		+M	suffix word 558 (M, lex M) merged
+word	557	g_prs_utf8		+ם	suffix word 558 (M, lex M) merged
+word	557	prs_ps	NA	p3	suffix word 558 (M, lex M) merged
+word	557	prs_nu	NA	pl	suffix word 558 (M, lex M) merged
+word	557	prs_gn	NA	m	suffix word 558 (M, lex M) merged
+word	557	suffix_person	NA	p3	suffix word 558 (M, lex M) merged
+word	557	suffix_number	NA	pl	suffix word 558 (M, lex M) merged
+word	557	suffix_gender	NA	m	suffix word 558 (M, lex M) merged
+word	558	*	M		merged into word 557
+word	580	g_word	QY	QYH	suffix word 581 (H, lex W=) merged
+word	580	g_cons	QY	QYH	suffix word 581 (H, lex W=) merged
+word	580	g_suffix		 	suffix word 581 (H, lex W=) merged
+word	580	g_suffix_utf8		 	suffix word 581 (H, lex W=) merged
+word	580	prs	n/a	H=	suffix word 581 (H, lex W=) merged
+word	580	g_prs		+H	suffix word 581 (H, lex W=) merged
+word	580	g_prs_utf8		+ה	suffix word 581 (H, lex W=) merged
+word	580	prs_ps	NA	p3	suffix word 581 (H, lex W=) merged
+word	580	prs_nu	NA	sg	suffix word 581 (H, lex W=) merged
+word	580	prs_gn	NA	m	suffix word 581 (H, lex W=) merged
+word	580	suffix_person	NA	p3	suffix word 581 (H, lex W=) merged
+word	580	suffix_number	NA	sg	suffix word 581 (H, lex W=) merged
+word	580	suffix_gender	NA	m	suffix word 581 (H, lex W=) merged
+word	581	*	H		merged into word 580
+word	589	g_word	SS	SSH	suffix word 590 (H, lex W=) merged
+word	589	g_cons	SS	SSH	suffix word 590 (H, lex W=) merged
+word	589	g_suffix		 	suffix word 590 (H, lex W=) merged
+word	589	g_suffix_utf8		 	suffix word 590 (H, lex W=) merged
+word	589	prs	n/a	H=	suffix word 590 (H, lex W=) merged
+word	589	g_prs		+H	suffix word 590 (H, lex W=) merged
+word	589	g_prs_utf8		+ה	suffix word 590 (H, lex W=) merged
+word	589	prs_ps	NA	p3	suffix word 590 (H, lex W=) merged
+word	589	prs_nu	NA	sg	suffix word 590 (H, lex W=) merged
+word	589	prs_gn	NA	m	suffix word 590 (H, lex W=) merged
+word	589	suffix_person	NA	p3	suffix word 590 (H, lex W=) merged
+word	589	suffix_number	NA	sg	suffix word 590 (H, lex W=) merged
+word	589	suffix_gender	NA	m	suffix word 590 (H, lex W=) merged
+word	590	*	H		merged into word 589
+word	596	g_word	MM	MMK	suffix word 597 (K, lex K) merged
+word	596	g_cons	MM	MMK	suffix word 597 (K, lex K) merged
+word	596	g_suffix		 	suffix word 597 (K, lex K) merged
+word	596	g_suffix_utf8		 	suffix word 597 (K, lex K) merged
+word	596	prs	n/a	K	suffix word 597 (K, lex K) merged
+word	596	g_prs		+K	suffix word 597 (K, lex K) merged
+word	596	g_prs_utf8		+ך	suffix word 597 (K, lex K) merged
+word	596	prs_ps	NA	p2	suffix word 597 (K, lex K) merged
+word	596	prs_nu	NA	sg	suffix word 597 (K, lex K) merged
+word	596	prs_gn	NA	m	suffix word 597 (K, lex K) merged
+word	596	suffix_person	NA	p2	suffix word 597 (K, lex K) merged
+word	596	suffix_number	NA	sg	suffix word 597 (K, lex K) merged
+word	596	suffix_gender	NA	m	suffix word 597 (K, lex K) merged
+word	597	*	K		merged into word 596
+word	598	g_word	C>LT	C>LTK	suffix word 599 (K, lex K) merged
+word	598	g_cons	C>LT	C>LTK	suffix word 599 (K, lex K) merged
+word	598	g_suffix		 	suffix word 599 (K, lex K) merged
+word	598	g_suffix_utf8		 	suffix word 599 (K, lex K) merged
+word	598	prs	n/a	K	suffix word 599 (K, lex K) merged
+word	598	g_prs		+K	suffix word 599 (K, lex K) merged
+word	598	g_prs_utf8		+ך	suffix word 599 (K, lex K) merged
+word	598	prs_ps	NA	p2	suffix word 599 (K, lex K) merged
+word	598	prs_nu	NA	sg	suffix word 599 (K, lex K) merged
+word	598	prs_gn	NA	m	suffix word 599 (K, lex K) merged
+word	598	suffix_person	NA	p2	suffix word 599 (K, lex K) merged
+word	598	suffix_number	NA	sg	suffix word 599 (K, lex K) merged
+word	598	suffix_gender	NA	m	suffix word 599 (K, lex K) merged
+word	599	*	K		merged into word 598
+word	606	g_word	<M	<MH	suffix word 607 (H, lex W=) merged
+word	606	g_cons	<M	<MH	suffix word 607 (H, lex W=) merged
+word	606	g_suffix		 	suffix word 607 (H, lex W=) merged
+word	606	g_suffix_utf8		 	suffix word 607 (H, lex W=) merged
+word	606	prs	n/a	H=	suffix word 607 (H, lex W=) merged
+word	606	g_prs		+H	suffix word 607 (H, lex W=) merged
+word	606	g_prs_utf8		+ה	suffix word 607 (H, lex W=) merged
+word	606	prs_ps	NA	p3	suffix word 607 (H, lex W=) merged
+word	606	prs_nu	NA	sg	suffix word 607 (H, lex W=) merged
+word	606	prs_gn	NA	m	suffix word 607 (H, lex W=) merged
+word	606	suffix_person	NA	p3	suffix word 607 (H, lex W=) merged
+word	606	suffix_number	NA	sg	suffix word 607 (H, lex W=) merged
+word	606	suffix_gender	NA	m	suffix word 607 (H, lex W=) merged
+word	607	*	H		merged into word 606
+word	610	g_word	L	LK	suffix word 611 (K, lex K) merged
+word	610	g_cons	L	LK	suffix word 611 (K, lex K) merged
+word	610	g_suffix		 	suffix word 611 (K, lex K) merged
+word	610	g_suffix_utf8		 	suffix word 611 (K, lex K) merged
+word	610	prs	n/a	K	suffix word 611 (K, lex K) merged
+word	610	g_prs		+K	suffix word 611 (K, lex K) merged
+word	610	g_prs_utf8		+ך	suffix word 611 (K, lex K) merged
+word	610	prs_ps	NA	p2	suffix word 611 (K, lex K) merged
+word	610	prs_nu	NA	sg	suffix word 611 (K, lex K) merged
+word	610	prs_gn	NA	m	suffix word 611 (K, lex K) merged
+word	610	suffix_person	NA	p2	suffix word 611 (K, lex K) merged
+word	610	suffix_number	NA	sg	suffix word 611 (K, lex K) merged
+word	610	suffix_gender	NA	m	suffix word 611 (K, lex K) merged
+word	611	*	K		merged into word 610
+word	634	g_word	>HB	>HBW	suffix word 635 (W, lex W=) merged
+word	634	g_cons	>HB	>HBW	suffix word 635 (W, lex W=) merged
+word	634	g_suffix		 	suffix word 635 (W, lex W=) merged
+word	634	g_suffix_utf8		 	suffix word 635 (W, lex W=) merged
+word	634	prs	n/a	W	suffix word 635 (W, lex W=) merged
+word	634	g_prs		+W	suffix word 635 (W, lex W=) merged
+word	634	g_prs_utf8		+ו	suffix word 635 (W, lex W=) merged
+word	634	prs_ps	NA	p3	suffix word 635 (W, lex W=) merged
+word	634	prs_nu	NA	sg	suffix word 635 (W, lex W=) merged
+word	634	prs_gn	NA	m	suffix word 635 (W, lex W=) merged
+word	634	suffix_person	NA	p3	suffix word 635 (W, lex W=) merged
+word	634	suffix_number	NA	sg	suffix word 635 (W, lex W=) merged
+word	634	suffix_gender	NA	m	suffix word 635 (W, lex W=) merged
+word	635	*	W		merged into word 634
+word	638	g_word	MYWT	MYWTW	suffix word 639 (W, lex W=) merged
+word	638	g_cons	MYWT	MYWTW	suffix word 639 (W, lex W=) merged
+word	638	g_suffix		 	suffix word 639 (W, lex W=) merged
+word	638	g_suffix_utf8		 	suffix word 639 (W, lex W=) merged
+word	638	prs	n/a	W	suffix word 639 (W, lex W=) merged
+word	638	g_prs		+W	suffix word 639 (W, lex W=) merged
+word	638	g_prs_utf8		+ו	suffix word 639 (W, lex W=) merged
+word	638	prs_ps	NA	p3	suffix word 639 (W, lex W=) merged
+word	638	prs_nu	NA	sg	suffix word 639 (W, lex W=) merged
+word	638	prs_gn	NA	m	suffix word 639 (W, lex W=) merged
+word	638	suffix_person	NA	p3	suffix word 639 (W, lex W=) merged
+word	638	suffix_number	NA	sg	suffix word 639 (W, lex W=) merged
+word	638	suffix_gender	NA	m	suffix word 639 (W, lex W=) merged
+word	639	*	W		merged into word 638
+word	657	g_word	B	BW	suffix word 658 (W, lex W=) merged
+word	657	g_cons	B	BW	suffix word 658 (W, lex W=) merged
+word	657	g_suffix		 	suffix word 658 (W, lex W=) merged
+word	657	g_suffix_utf8		 	suffix word 658 (W, lex W=) merged
+word	657	prs	n/a	W	suffix word 658 (W, lex W=) merged
+word	657	g_prs		+W	suffix word 658 (W, lex W=) merged
+word	657	g_prs_utf8		+ו	suffix word 658 (W, lex W=) merged
+word	657	prs_ps	NA	p3	suffix word 658 (W, lex W=) merged
+word	657	prs_nu	NA	sg	suffix word 658 (W, lex W=) merged
+word	657	prs_gn	NA	m	suffix word 658 (W, lex W=) merged
+word	657	suffix_person	NA	p3	suffix word 658 (W, lex W=) merged
+word	657	suffix_number	NA	sg	suffix word 658 (W, lex W=) merged
+word	657	suffix_gender	NA	m	suffix word 658 (W, lex W=) merged
+word	658	*	W		merged into word 657
+word	662	g_word	JCJB	JCJBNW	suffix word 663 (NW, lex NW) merged
+word	662	g_cons	JCJB	JCJBNW	suffix word 663 (NW, lex NW) merged
+word	662	g_suffix		 	suffix word 663 (NW, lex NW) merged
+word	662	g_suffix_utf8		 	suffix word 663 (NW, lex NW) merged
+word	662	prs	n/a	NW	suffix word 663 (NW, lex NW) merged
+word	662	g_prs		+NW	suffix word 663 (NW, lex NW) merged
+word	662	g_prs_utf8		+נו	suffix word 663 (NW, lex NW) merged
+word	662	prs_ps	NA	p1	suffix word 663 (NW, lex NW) merged
+word	662	prs_nu	NA	pl	suffix word 663 (NW, lex NW) merged
+word	662	prs_gn	NA	unknown	suffix word 663 (NW, lex NW) merged
+word	662	suffix_person	NA	p1	suffix word 663 (NW, lex NW) merged
+word	662	suffix_number	NA	pl	suffix word 663 (NW, lex NW) merged
+word	662	suffix_gender	NA	unknown	suffix word 663 (NW, lex NW) merged
+word	663	*	NW		merged into word 662
+word	666	g_word	JBR	JBRK	suffix word 667 (K, lex K) merged
+word	666	g_cons	JBR	JBRK	suffix word 667 (K, lex K) merged
+word	666	g_suffix		 	suffix word 667 (K, lex K) merged
+word	666	g_suffix_utf8		 	suffix word 667 (K, lex K) merged
+word	666	prs	n/a	K	suffix word 667 (K, lex K) merged
+word	666	g_prs		+K	suffix word 667 (K, lex K) merged
+word	666	g_prs_utf8		+ך	suffix word 667 (K, lex K) merged
+word	666	prs_ps	NA	p2	suffix word 667 (K, lex K) merged
+word	666	prs_nu	NA	sg	suffix word 667 (K, lex K) merged
+word	666	prs_gn	NA	m	suffix word 667 (K, lex K) merged
+word	666	suffix_person	NA	p2	suffix word 667 (K, lex K) merged
+word	666	suffix_number	NA	sg	suffix word 667 (K, lex K) merged
+word	666	suffix_gender	NA	m	suffix word 667 (K, lex K) merged
+word	667	*	K		merged into word 666
+word	670	g_word	JCMR	JCMRK	suffix word 671 (K, lex K) merged
+word	670	g_cons	JCMR	JCMRK	suffix word 671 (K, lex K) merged
+word	670	g_suffix		 	suffix word 671 (K, lex K) merged
+word	670	g_suffix_utf8		 	suffix word 671 (K, lex K) merged
+word	670	prs	n/a	K	suffix word 671 (K, lex K) merged
+word	670	g_prs		+K	suffix word 671 (K, lex K) merged
+word	670	g_prs_utf8		+ך	suffix word 671 (K, lex K) merged
+word	670	prs_ps	NA	p2	suffix word 671 (K, lex K) merged
+word	670	prs_nu	NA	sg	suffix word 671 (K, lex K) merged
+word	670	prs_gn	NA	m	suffix word 671 (K, lex K) merged
+word	670	suffix_person	NA	p2	suffix word 671 (K, lex K) merged
+word	670	suffix_number	NA	sg	suffix word 671 (K, lex K) merged
+word	670	suffix_gender	NA	m	suffix word 671 (K, lex K) merged
+word	671	*	K		merged into word 670
+word	674	g_word	PNJ	PNJW	suffix word 675 (W, lex W=) merged
+word	674	g_cons	PNJ	PNJW	suffix word 675 (W, lex W=) merged
+word	674	g_suffix		 	suffix word 675 (W, lex W=) merged
+word	674	g_suffix_utf8		 	suffix word 675 (W, lex W=) merged
+word	674	prs	n/a	W	suffix word 675 (W, lex W=) merged
+word	674	g_prs		+W	suffix word 675 (W, lex W=) merged
+word	674	g_prs_utf8		+ו	suffix word 675 (W, lex W=) merged
+word	674	prs_ps	NA	p3	suffix word 675 (W, lex W=) merged
+word	674	prs_nu	NA	sg	suffix word 675 (W, lex W=) merged
+word	674	prs_gn	NA	m	suffix word 675 (W, lex W=) merged
+word	674	suffix_person	NA	p3	suffix word 675 (W, lex W=) merged
+word	674	suffix_number	NA	sg	suffix word 675 (W, lex W=) merged
+word	674	suffix_gender	NA	m	suffix word 675 (W, lex W=) merged
+word	675	*	W		merged into word 674
+word	676	g_word	>LJ	>LJK	suffix word 677 (K, lex K) merged
+word	676	g_cons	>LJ	>LJK	suffix word 677 (K, lex K) merged
+word	676	g_suffix		 	suffix word 677 (K, lex K) merged
+word	676	g_suffix_utf8		 	suffix word 677 (K, lex K) merged
+word	676	prs	n/a	K	suffix word 677 (K, lex K) merged
+word	676	g_prs		+K	suffix word 677 (K, lex K) merged
+word	676	g_prs_utf8		+ך	suffix word 677 (K, lex K) merged
+word	676	prs_ps	NA	p2	suffix word 677 (K, lex K) merged
+word	676	prs_nu	NA	sg	suffix word 677 (K, lex K) merged
+word	676	prs_gn	NA	m	suffix word 677 (K, lex K) merged
+word	676	suffix_person	NA	p2	suffix word 677 (K, lex K) merged
+word	676	suffix_number	NA	sg	suffix word 677 (K, lex K) merged
+word	676	suffix_gender	NA	m	suffix word 677 (K, lex K) merged
+word	677	*	K		merged into word 676
+word	679	g_word	JXNN	JXNNK	suffix word 680 (K, lex K) merged
+word	679	g_cons	JXNN	JXNNK	suffix word 680 (K, lex K) merged
+word	679	g_suffix		 	suffix word 680 (K, lex K) merged
+word	679	g_suffix_utf8		 	suffix word 680 (K, lex K) merged
+word	679	prs	n/a	K	suffix word 680 (K, lex K) merged
+word	679	g_prs		+K	suffix word 680 (K, lex K) merged
+word	679	g_prs_utf8		+ך	suffix word 680 (K, lex K) merged
+word	679	prs_ps	NA	p2	suffix word 680 (K, lex K) merged
+word	679	prs_nu	NA	sg	suffix word 680 (K, lex K) merged
+word	679	prs_gn	NA	m	suffix word 680 (K, lex K) merged
+word	679	suffix_person	NA	p2	suffix word 680 (K, lex K) merged
+word	679	suffix_number	NA	sg	suffix word 680 (K, lex K) merged
+word	679	suffix_gender	NA	m	suffix word 680 (K, lex K) merged
+word	680	*	K		merged into word 679
+word	694	g_word	JBR	JBRK	suffix word 695 (K, lex K) merged
+word	694	g_cons	JBR	JBRK	suffix word 695 (K, lex K) merged
+word	694	g_suffix		 	suffix word 695 (K, lex K) merged
+word	694	g_suffix_utf8		 	suffix word 695 (K, lex K) merged
+word	694	prs	n/a	K	suffix word 695 (K, lex K) merged
+word	694	g_prs		+K	suffix word 695 (K, lex K) merged
+word	694	g_prs_utf8		+ך	suffix word 695 (K, lex K) merged
+word	694	prs_ps	NA	p2	suffix word 695 (K, lex K) merged
+word	694	prs_nu	NA	sg	suffix word 695 (K, lex K) merged
+word	694	prs_gn	NA	m	suffix word 695 (K, lex K) merged
+word	694	suffix_person	NA	p2	suffix word 695 (K, lex K) merged
+word	694	suffix_number	NA	sg	suffix word 695 (K, lex K) merged
+word	694	suffix_gender	NA	m	suffix word 695 (K, lex K) merged
+word	695	*	K		merged into word 694
+word	697	g_word	JCMR	JCMRK	suffix word 698 (K, lex K) merged
+word	697	g_cons	JCMR	JCMRK	suffix word 698 (K, lex K) merged
+word	697	g_suffix		 	suffix word 698 (K, lex K) merged
+word	697	g_suffix_utf8		 	suffix word 698 (K, lex K) merged
+word	697	prs	n/a	K	suffix word 698 (K, lex K) merged
+word	697	g_prs		+K	suffix word 698 (K, lex K) merged
+word	697	g_prs_utf8		+ך	suffix word 698 (K, lex K) merged
+word	697	prs_ps	NA	p2	suffix word 698 (K, lex K) merged
+word	697	prs_nu	NA	sg	suffix word 698 (K, lex K) merged
+word	697	prs_gn	NA	m	suffix word 698 (K, lex K) merged
+word	697	suffix_person	NA	p2	suffix word 698 (K, lex K) merged
+word	697	suffix_number	NA	sg	suffix word 698 (K, lex K) merged
+word	697	suffix_gender	NA	m	suffix word 698 (K, lex K) merged
+word	698	*	K		merged into word 697
+word	701	g_word	PNJ	PNJW	suffix word 702 (W, lex W=) merged
+word	701	g_cons	PNJ	PNJW	suffix word 702 (W, lex W=) merged
+word	701	g_suffix		 	suffix word 702 (W, lex W=) merged
+word	701	g_suffix_utf8		 	suffix word 702 (W, lex W=) merged
+word	701	prs	n/a	W	suffix word 702 (W, lex W=) merged
+word	701	g_prs		+W	suffix word 702 (W, lex W=) merged
+word	701	g_prs_utf8		+ו	suffix word 702 (W, lex W=) merged
+word	701	prs_ps	NA	p3	suffix word 702 (W, lex W=) merged
+word	701	prs_nu	NA	sg	suffix word 702 (W, lex W=) merged
+word	701	prs_gn	NA	m	suffix word 702 (W, lex W=) merged
+word	701	suffix_person	NA	p3	suffix word 702 (W, lex W=) merged
+word	701	suffix_number	NA	sg	suffix word 702 (W, lex W=) merged
+word	701	suffix_gender	NA	m	suffix word 702 (W, lex W=) merged
+word	702	*	W		merged into word 701
+word	703	g_word	>LJ	>LJK	suffix word 704 (K, lex K) merged
+word	703	g_cons	>LJ	>LJK	suffix word 704 (K, lex K) merged
+word	703	g_suffix		 	suffix word 704 (K, lex K) merged
+word	703	g_suffix_utf8		 	suffix word 704 (K, lex K) merged
+word	703	prs	n/a	K	suffix word 704 (K, lex K) merged
+word	703	g_prs		+K	suffix word 704 (K, lex K) merged
+word	703	g_prs_utf8		+ך	suffix word 704 (K, lex K) merged
+word	703	prs_ps	NA	p2	suffix word 704 (K, lex K) merged
+word	703	prs_nu	NA	sg	suffix word 704 (K, lex K) merged
+word	703	prs_gn	NA	m	suffix word 704 (K, lex K) merged
+word	703	suffix_person	NA	p2	suffix word 704 (K, lex K) merged
+word	703	suffix_number	NA	sg	suffix word 704 (K, lex K) merged
+word	703	suffix_gender	NA	m	suffix word 704 (K, lex K) merged
+word	704	*	K		merged into word 703
+word	707	g_word	L	LK	suffix word 708 (K, lex K) merged
+word	707	g_cons	L	LK	suffix word 708 (K, lex K) merged
+word	707	g_suffix		 	suffix word 708 (K, lex K) merged
+word	707	g_suffix_utf8		 	suffix word 708 (K, lex K) merged
+word	707	prs	n/a	K	suffix word 708 (K, lex K) merged
+word	707	g_prs		+K	suffix word 708 (K, lex K) merged
+word	707	g_prs_utf8		+ך	suffix word 708 (K, lex K) merged
+word	707	prs_ps	NA	p2	suffix word 708 (K, lex K) merged
+word	707	prs_nu	NA	sg	suffix word 708 (K, lex K) merged
+word	707	prs_gn	NA	m	suffix word 708 (K, lex K) merged
+word	707	suffix_person	NA	p2	suffix word 708 (K, lex K) merged
+word	707	suffix_number	NA	sg	suffix word 708 (K, lex K) merged
+word	707	suffix_gender	NA	m	suffix word 708 (K, lex K) merged
+word	708	*	K		merged into word 707
+word	710	g_word	<BD	<BDK	suffix word 711 (K, lex K) merged
+word	710	g_cons	<BD	<BDK	suffix word 711 (K, lex K) merged
+word	710	g_suffix		 	suffix word 711 (K, lex K) merged
+word	710	g_suffix_utf8		 	suffix word 711 (K, lex K) merged
+word	710	prs	n/a	K	suffix word 711 (K, lex K) merged
+word	710	g_prs		+K	suffix word 711 (K, lex K) merged
+word	710	g_prs_utf8		+ך	suffix word 711 (K, lex K) merged
+word	710	prs_ps	NA	p2	suffix word 711 (K, lex K) merged
+word	710	prs_nu	NA	sg	suffix word 711 (K, lex K) merged
+word	710	prs_gn	NA	m	suffix word 711 (K, lex K) merged
+word	710	suffix_person	NA	p2	suffix word 711 (K, lex K) merged
+word	710	suffix_number	NA	sg	suffix word 711 (K, lex K) merged
+word	710	suffix_gender	NA	m	suffix word 711 (K, lex K) merged
+word	711	*	K		merged into word 710
+word	717	g_word	>DN	>DNJ	suffix word 718 (J, lex J) merged
+word	717	g_cons	>DN	>DNJ	suffix word 718 (J, lex J) merged
+word	717	g_suffix		 	suffix word 718 (J, lex J) merged
+word	717	g_suffix_utf8		 	suffix word 718 (J, lex J) merged
+word	717	prs	n/a	J	suffix word 718 (J, lex J) merged
+word	717	g_prs		+J	suffix word 718 (J, lex J) merged
+word	717	g_prs_utf8		+י	suffix word 718 (J, lex J) merged
+word	717	prs_ps	NA	p1	suffix word 718 (J, lex J) merged
+word	717	prs_nu	NA	sg	suffix word 718 (J, lex J) merged
+word	717	prs_gn	NA	unknown	suffix word 718 (J, lex J) merged
+word	717	suffix_person	NA	p1	suffix word 718 (J, lex J) merged
+word	717	suffix_number	NA	sg	suffix word 718 (J, lex J) merged
+word	717	suffix_gender	NA	unknown	suffix word 718 (J, lex J) merged
+word	718	*	J		merged into word 717
+word	723	g_word	>DN	>DNJ	suffix word 724 (J, lex J) merged
+word	723	g_cons	>DN	>DNJ	suffix word 724 (J, lex J) merged
+word	723	g_suffix		 	suffix word 724 (J, lex J) merged
+word	723	g_suffix_utf8		 	suffix word 724 (J, lex J) merged
+word	723	prs	n/a	J	suffix word 724 (J, lex J) merged
+word	723	g_prs		+J	suffix word 724 (J, lex J) merged
+word	723	g_prs_utf8		+י	suffix word 724 (J, lex J) merged
+word	723	prs_ps	NA	p1	suffix word 724 (J, lex J) merged
+word	723	prs_nu	NA	sg	suffix word 724 (J, lex J) merged
+word	723	prs_gn	NA	unknown	suffix word 724 (J, lex J) merged
+word	723	suffix_person	NA	p1	suffix word 724 (J, lex J) merged
+word	723	suffix_number	NA	sg	suffix word 724 (J, lex J) merged
+word	723	suffix_gender	NA	unknown	suffix word 724 (J, lex J) merged
+word	724	*	J		merged into word 723
+word	736	g_word	<BD	<BDK	suffix word 737 (K, lex K) merged
+word	736	g_cons	<BD	<BDK	suffix word 737 (K, lex K) merged
+word	736	g_suffix		 	suffix word 737 (K, lex K) merged
+word	736	g_suffix_utf8		 	suffix word 737 (K, lex K) merged
+word	736	prs	n/a	K	suffix word 737 (K, lex K) merged
+word	736	g_prs		+K	suffix word 737 (K, lex K) merged
+word	736	g_prs_utf8		+ך	suffix word 737 (K, lex K) merged
+word	736	prs_ps	NA	p2	suffix word 737 (K, lex K) merged
+word	736	prs_nu	NA	sg	suffix word 737 (K, lex K) merged
+word	736	prs_gn	NA	m	suffix word 737 (K, lex K) merged
+word	736	suffix_person	NA	p2	suffix word 737 (K, lex K) merged
+word	736	suffix_number	NA	sg	suffix word 737 (K, lex K) merged
+word	736	suffix_gender	NA	m	suffix word 737 (K, lex K) merged
+word	737	*	K		merged into word 736
+word	744	g_word	<BD	<BDK	suffix word 745 (K, lex K) merged
+word	744	g_cons	<BD	<BDK	suffix word 745 (K, lex K) merged
+word	744	g_suffix		 	suffix word 745 (K, lex K) merged
+word	744	g_suffix_utf8		 	suffix word 745 (K, lex K) merged
+word	744	prs	n/a	K	suffix word 745 (K, lex K) merged
+word	744	g_prs		+K	suffix word 745 (K, lex K) merged
+word	744	g_prs_utf8		+ך	suffix word 745 (K, lex K) merged
+word	744	prs_ps	NA	p2	suffix word 745 (K, lex K) merged
+word	744	prs_nu	NA	sg	suffix word 745 (K, lex K) merged
+word	744	prs_gn	NA	m	suffix word 745 (K, lex K) merged
+word	744	suffix_person	NA	p2	suffix word 745 (K, lex K) merged
+word	744	suffix_number	NA	sg	suffix word 745 (K, lex K) merged
+word	744	suffix_gender	NA	m	suffix word 745 (K, lex K) merged
+word	745	*	K		merged into word 744
+word	749	g_word	<BD	<BDK	suffix word 750 (K, lex K) merged
+word	749	g_cons	<BD	<BDK	suffix word 750 (K, lex K) merged
+word	749	g_suffix		 	suffix word 750 (K, lex K) merged
+word	749	g_suffix_utf8		 	suffix word 750 (K, lex K) merged
+word	749	prs	n/a	K	suffix word 750 (K, lex K) merged
+word	749	g_prs		+K	suffix word 750 (K, lex K) merged
+word	749	g_prs_utf8		+ך	suffix word 750 (K, lex K) merged
+word	749	prs_ps	NA	p2	suffix word 750 (K, lex K) merged
+word	749	prs_nu	NA	sg	suffix word 750 (K, lex K) merged
+word	749	prs_gn	NA	m	suffix word 750 (K, lex K) merged
+word	749	suffix_person	NA	p2	suffix word 750 (K, lex K) merged
+word	749	suffix_number	NA	sg	suffix word 750 (K, lex K) merged
+word	749	suffix_gender	NA	m	suffix word 750 (K, lex K) merged
+word	750	*	K		merged into word 749
+word	754	g_word	CLX	CLXK	suffix word 755 (K, lex K) merged
+word	754	g_cons	CLX	CLXK	suffix word 755 (K, lex K) merged
+word	754	g_suffix		 	suffix word 755 (K, lex K) merged
+word	754	g_suffix_utf8		 	suffix word 755 (K, lex K) merged
+word	754	prs	n/a	K	suffix word 755 (K, lex K) merged
+word	754	g_prs		+K	suffix word 755 (K, lex K) merged
+word	754	g_prs_utf8		+ך	suffix word 755 (K, lex K) merged
+word	754	prs_ps	NA	p2	suffix word 755 (K, lex K) merged
+word	754	prs_nu	NA	sg	suffix word 755 (K, lex K) merged
+word	754	prs_gn	NA	m	suffix word 755 (K, lex K) merged
+word	754	suffix_person	NA	p2	suffix word 755 (K, lex K) merged
+word	754	suffix_number	NA	sg	suffix word 755 (K, lex K) merged
+word	754	suffix_gender	NA	m	suffix word 755 (K, lex K) merged
+word	755	*	K		merged into word 754
+word	757	g_word	<BD	<BDK	suffix word 758 (K, lex K) merged
+word	757	g_cons	<BD	<BDK	suffix word 758 (K, lex K) merged
+word	757	g_suffix		 	suffix word 758 (K, lex K) merged
+word	757	g_suffix_utf8		 	suffix word 758 (K, lex K) merged
+word	757	prs	n/a	K	suffix word 758 (K, lex K) merged
+word	757	g_prs		+K	suffix word 758 (K, lex K) merged
+word	757	g_prs_utf8		+ך	suffix word 758 (K, lex K) merged
+word	757	prs_ps	NA	p2	suffix word 758 (K, lex K) merged
+word	757	prs_nu	NA	sg	suffix word 758 (K, lex K) merged
+word	757	prs_gn	NA	m	suffix word 758 (K, lex K) merged
+word	757	suffix_person	NA	p2	suffix word 758 (K, lex K) merged
+word	757	suffix_number	NA	sg	suffix word 758 (K, lex K) merged
+word	757	suffix_gender	NA	m	suffix word 758 (K, lex K) merged
+word	758	*	K		merged into word 757
+word	762	g_word	>DN	>DNJ	suffix word 763 (J, lex J) merged
+word	762	g_cons	>DN	>DNJ	suffix word 763 (J, lex J) merged
+word	762	g_suffix		 	suffix word 763 (J, lex J) merged
+word	762	g_suffix_utf8		 	suffix word 763 (J, lex J) merged
+word	762	prs	n/a	J	suffix word 763 (J, lex J) merged
+word	762	g_prs		+J	suffix word 763 (J, lex J) merged
+word	762	g_prs_utf8		+י	suffix word 763 (J, lex J) merged
+word	762	prs_ps	NA	p1	suffix word 763 (J, lex J) merged
+word	762	prs_nu	NA	sg	suffix word 763 (J, lex J) merged
+word	762	prs_gn	NA	unknown	suffix word 763 (J, lex J) merged
+word	762	suffix_person	NA	p1	suffix word 763 (J, lex J) merged
+word	762	suffix_number	NA	sg	suffix word 763 (J, lex J) merged
+word	762	suffix_gender	NA	unknown	suffix word 763 (J, lex J) merged
+word	763	*	J		merged into word 762
+word	775	g_word	L	LJ	suffix word 776 (J, lex J) merged
+word	775	g_cons	L	LJ	suffix word 776 (J, lex J) merged
+word	775	g_suffix		 	suffix word 776 (J, lex J) merged
+word	775	g_suffix_utf8		 	suffix word 776 (J, lex J) merged
+word	775	prs	n/a	J	suffix word 776 (J, lex J) merged
+word	775	g_prs		+J	suffix word 776 (J, lex J) merged
+word	775	g_prs_utf8		+י	suffix word 776 (J, lex J) merged
+word	775	prs_ps	NA	p1	suffix word 776 (J, lex J) merged
+word	775	prs_nu	NA	sg	suffix word 776 (J, lex J) merged
+word	775	prs_gn	NA	unknown	suffix word 776 (J, lex J) merged
+word	775	suffix_person	NA	p1	suffix word 776 (J, lex J) merged
+word	775	suffix_number	NA	sg	suffix word 776 (J, lex J) merged
+word	775	suffix_gender	NA	unknown	suffix word 776 (J, lex J) merged
+word	776	*	J		merged into word 775
+word	786	g_suffix		 	suffix word 787 (*, lex J) merged
+word	786	g_suffix_utf8		 	suffix word 787 (*, lex J) merged
+word	786	prs	n/a	J	suffix word 787 (*, lex J) merged
+word	786	g_prs		+	suffix word 787 (*, lex J) merged
+word	786	g_prs_utf8		+	suffix word 787 (*, lex J) merged
+word	786	prs_ps	NA	p1	suffix word 787 (*, lex J) merged
+word	786	prs_nu	NA	sg	suffix word 787 (*, lex J) merged
+word	786	prs_gn	NA	unknown	suffix word 787 (*, lex J) merged
+word	786	suffix_person	NA	p1	suffix word 787 (*, lex J) merged
+word	786	suffix_number	NA	sg	suffix word 787 (*, lex J) merged
+word	786	suffix_gender	NA	unknown	suffix word 787 (*, lex J) merged
+word	787	*	*		merged into word 786
+word	790	g_word	>T	>TH	suffix word 791 (H, lex W=) merged
+word	790	g_cons	>T	>TH	suffix word 791 (H, lex W=) merged
+word	790	g_suffix		 	suffix word 791 (H, lex W=) merged
+word	790	g_suffix_utf8		 	suffix word 791 (H, lex W=) merged
+word	790	prs	n/a	H=	suffix word 791 (H, lex W=) merged
+word	790	g_prs		+H	suffix word 791 (H, lex W=) merged
+word	790	g_prs_utf8		+ה	suffix word 791 (H, lex W=) merged
+word	790	prs_ps	NA	p3	suffix word 791 (H, lex W=) merged
+word	790	prs_nu	NA	sg	suffix word 791 (H, lex W=) merged
+word	790	prs_gn	NA	m	suffix word 791 (H, lex W=) merged
+word	790	suffix_person	NA	p3	suffix word 791 (H, lex W=) merged
+word	790	suffix_number	NA	sg	suffix word 791 (H, lex W=) merged
+word	790	suffix_gender	NA	m	suffix word 791 (H, lex W=) merged
+word	791	*	H		merged into word 790
+word	794	g_word	>TNN	>TNNHW	suffix word 795 (HW, lex HW) merged
+word	794	g_cons	>TNN	>TNNHW	suffix word 795 (HW, lex HW) merged
+word	794	g_suffix		 	suffix word 795 (HW, lex HW) merged
+word	794	g_suffix_utf8		 	suffix word 795 (HW, lex HW) merged
+word	794	prs	n/a	HW	suffix word 795 (HW, lex HW) merged
+word	794	g_prs		+HW	suffix word 795 (HW, lex HW) merged
+word	794	g_prs_utf8		+הו	suffix word 795 (HW, lex HW) merged
+word	794	prs_ps	NA	p3	suffix word 795 (HW, lex HW) merged
+word	794	prs_nu	NA	sg	suffix word 795 (HW, lex HW) merged
+word	794	prs_gn	NA	m	suffix word 795 (HW, lex HW) merged
+word	794	suffix_person	NA	p3	suffix word 795 (HW, lex HW) merged
+word	794	suffix_number	NA	sg	suffix word 795 (HW, lex HW) merged
+word	794	suffix_gender	NA	m	suffix word 795 (HW, lex HW) merged
+word	795	*	HW		merged into word 794
+word	800	g_word	<BD	<BDK	suffix word 801 (K, lex K) merged
+word	800	g_cons	<BD	<BDK	suffix word 801 (K, lex K) merged
+word	800	g_suffix		 	suffix word 801 (K, lex K) merged
+word	800	g_suffix_utf8		 	suffix word 801 (K, lex K) merged
+word	800	prs	n/a	K	suffix word 801 (K, lex K) merged
+word	800	g_prs		+K	suffix word 801 (K, lex K) merged
+word	800	g_prs_utf8		+ך	suffix word 801 (K, lex K) merged
+word	800	prs_ps	NA	p2	suffix word 801 (K, lex K) merged
+word	800	prs_nu	NA	sg	suffix word 801 (K, lex K) merged
+word	800	prs_gn	NA	m	suffix word 801 (K, lex K) merged
+word	800	suffix_person	NA	p2	suffix word 801 (K, lex K) merged
+word	800	suffix_number	NA	sg	suffix word 801 (K, lex K) merged
+word	800	suffix_gender	NA	m	suffix word 801 (K, lex K) merged
+word	801	*	K		merged into word 800
+word	821	g_word	>NC	>NCW	suffix word 822 (W, lex W=) merged
+word	821	g_cons	>NC	>NCW	suffix word 822 (W, lex W=) merged
+word	821	g_suffix		 	suffix word 822 (W, lex W=) merged
+word	821	g_suffix_utf8		 	suffix word 822 (W, lex W=) merged
+word	821	prs	n/a	W	suffix word 822 (W, lex W=) merged
+word	821	g_prs		+W	suffix word 822 (W, lex W=) merged
+word	821	g_prs_utf8		+ו	suffix word 822 (W, lex W=) merged
+word	821	prs_ps	NA	p3	suffix word 822 (W, lex W=) merged
+word	821	prs_nu	NA	sg	suffix word 822 (W, lex W=) merged
+word	821	prs_gn	NA	m	suffix word 822 (W, lex W=) merged
+word	821	suffix_person	NA	p3	suffix word 822 (W, lex W=) merged
+word	821	suffix_number	NA	sg	suffix word 822 (W, lex W=) merged
+word	821	suffix_gender	NA	m	suffix word 822 (W, lex W=) merged
+word	822	*	W		merged into word 821
+word	847	g_word	CLX	CLXH	suffix word 848 (H, lex W=) merged
+word	847	g_cons	CLX	CLXH	suffix word 848 (H, lex W=) merged
+word	847	g_suffix		 	suffix word 848 (H, lex W=) merged
+word	847	g_suffix_utf8		 	suffix word 848 (H, lex W=) merged
+word	847	prs	n/a	H=	suffix word 848 (H, lex W=) merged
+word	847	g_prs		+H	suffix word 848 (H, lex W=) merged
+word	847	g_prs_utf8		+ה	suffix word 848 (H, lex W=) merged
+word	847	prs_ps	NA	p3	suffix word 848 (H, lex W=) merged
+word	847	prs_nu	NA	sg	suffix word 848 (H, lex W=) merged
+word	847	prs_gn	NA	m	suffix word 848 (H, lex W=) merged
+word	847	suffix_person	NA	p3	suffix word 848 (H, lex W=) merged
+word	847	suffix_number	NA	sg	suffix word 848 (H, lex W=) merged
+word	847	suffix_gender	NA	m	suffix word 848 (H, lex W=) merged
+word	848	*	H		merged into word 847
+word	849	g_word	<B	<BK	suffix word 850 (K, lex K) merged
+word	849	g_cons	<B	<BK	suffix word 850 (K, lex K) merged
+word	849	g_suffix		 	suffix word 850 (K, lex K) merged
+word	849	g_suffix_utf8		 	suffix word 850 (K, lex K) merged
+word	849	prs	n/a	K	suffix word 850 (K, lex K) merged
+word	849	g_prs		+K	suffix word 850 (K, lex K) merged
+word	849	g_prs_utf8		+ך	suffix word 850 (K, lex K) merged
+word	849	prs_ps	NA	p2	suffix word 850 (K, lex K) merged
+word	849	prs_nu	NA	sg	suffix word 850 (K, lex K) merged
+word	849	prs_gn	NA	m	suffix word 850 (K, lex K) merged
+word	849	suffix_person	NA	p2	suffix word 850 (K, lex K) merged
+word	849	suffix_number	NA	sg	suffix word 850 (K, lex K) merged
+word	849	suffix_gender	NA	m	suffix word 850 (K, lex K) merged
+word	850	*	K		merged into word 849
+word	852	g_word	>DN	>DNJ	suffix word 853 (J, lex J) merged
+word	852	g_cons	>DN	>DNJ	suffix word 853 (J, lex J) merged
+word	852	g_suffix		 	suffix word 853 (J, lex J) merged
+word	852	g_suffix_utf8		 	suffix word 853 (J, lex J) merged
+word	852	prs	n/a	J	suffix word 853 (J, lex J) merged
+word	852	g_prs		+J	suffix word 853 (J, lex J) merged
+word	852	g_prs_utf8		+י	suffix word 853 (J, lex J) merged
+word	852	prs_ps	NA	p1	suffix word 853 (J, lex J) merged
+word	852	prs_nu	NA	sg	suffix word 853 (J, lex J) merged
+word	852	prs_gn	NA	unknown	suffix word 853 (J, lex J) merged
+word	852	suffix_person	NA	p1	suffix word 853 (J, lex J) merged
+word	852	suffix_number	NA	sg	suffix word 853 (J, lex J) merged
+word	852	suffix_gender	NA	unknown	suffix word 853 (J, lex J) merged
+word	853	*	J		merged into word 852
+word	857	g_word	>DN	>DNJ	suffix word 858 (J, lex J) merged
+word	857	g_cons	>DN	>DNJ	suffix word 858 (J, lex J) merged
+word	857	g_suffix		 	suffix word 858 (J, lex J) merged
+word	857	g_suffix_utf8		 	suffix word 858 (J, lex J) merged
+word	857	prs	n/a	J	suffix word 858 (J, lex J) merged
+word	857	g_prs		+J	suffix word 858 (J, lex J) merged
+word	857	g_prs_utf8		+י	suffix word 858 (J, lex J) merged
+word	857	prs_ps	NA	p1	suffix word 858 (J, lex J) merged
+word	857	prs_nu	NA	sg	suffix word 858 (J, lex J) merged
+word	857	prs_gn	NA	unknown	suffix word 858 (J, lex J) merged
+word	857	suffix_person	NA	p1	suffix word 858 (J, lex J) merged
+word	857	suffix_number	NA	sg	suffix word 858 (J, lex J) merged
+word	857	suffix_gender	NA	unknown	suffix word 858 (J, lex J) merged
+word	858	*	J		merged into word 857
+word	871	g_word	>DN	>DNJ	suffix word 872 (J, lex J) merged
+word	871	g_cons	>DN	>DNJ	suffix word 872 (J, lex J) merged
+word	871	g_suffix		 	suffix word 872 (J, lex J) merged
+word	871	g_suffix_utf8		 	suffix word 872 (J, lex J) merged
+word	871	prs	n/a	J	suffix word 872 (J, lex J) merged
+word	871	g_prs		+J	suffix word 872 (J, lex J) merged
+word	871	g_prs_utf8		+י	suffix word 872 (J, lex J) merged
+word	871	prs_ps	NA	p1	suffix word 872 (J, lex J) merged
+word	871	prs_nu	NA	sg	suffix word 872 (J, lex J) merged
+word	871	prs_gn	NA	unknown	suffix word 872 (J, lex J) merged
+word	871	suffix_person	NA	p1	suffix word 872 (J, lex J) merged
+word	871	suffix_number	NA	sg	suffix word 872 (J, lex J) merged
+word	871	suffix_gender	NA	unknown	suffix word 872 (J, lex J) merged
+word	872	*	J		merged into word 871
+word	875	g_word	<BD	<BDK	suffix word 876 (K, lex K) merged
+word	875	g_cons	<BD	<BDK	suffix word 876 (K, lex K) merged
+word	875	g_suffix		 	suffix word 876 (K, lex K) merged
+word	875	g_suffix_utf8		 	suffix word 876 (K, lex K) merged
+word	875	prs	n/a	K	suffix word 876 (K, lex K) merged
+word	875	g_prs		+K	suffix word 876 (K, lex K) merged
+word	875	g_prs_utf8		+ך	suffix word 876 (K, lex K) merged
+word	875	prs_ps	NA	p2	suffix word 876 (K, lex K) merged
+word	875	prs_nu	NA	sg	suffix word 876 (K, lex K) merged
+word	875	prs_gn	NA	m	suffix word 876 (K, lex K) merged
+word	875	suffix_person	NA	p2	suffix word 876 (K, lex K) merged
+word	875	suffix_number	NA	sg	suffix word 876 (K, lex K) merged
+word	875	suffix_gender	NA	m	suffix word 876 (K, lex K) merged
+word	876	*	K		merged into word 875
+word	885	g_suffix		 	suffix word 886 (*, lex J) merged
+word	885	g_suffix_utf8		 	suffix word 886 (*, lex J) merged
+word	885	prs	n/a	J	suffix word 886 (*, lex J) merged
+word	885	g_prs		+	suffix word 886 (*, lex J) merged
+word	885	g_prs_utf8		+	suffix word 886 (*, lex J) merged
+word	885	prs_ps	NA	p1	suffix word 886 (*, lex J) merged
+word	885	prs_nu	NA	sg	suffix word 886 (*, lex J) merged
+word	885	prs_gn	NA	unknown	suffix word 886 (*, lex J) merged
+word	885	suffix_person	NA	p1	suffix word 886 (*, lex J) merged
+word	885	suffix_number	NA	sg	suffix word 886 (*, lex J) merged
+word	885	suffix_gender	NA	unknown	suffix word 886 (*, lex J) merged
+word	886	*	*		merged into word 885
+word	890	g_word	>DN	>DNJ	suffix word 891 (J, lex J) merged
+word	890	g_cons	>DN	>DNJ	suffix word 891 (J, lex J) merged
+word	890	g_suffix		 	suffix word 891 (J, lex J) merged
+word	890	g_suffix_utf8		 	suffix word 891 (J, lex J) merged
+word	890	prs	n/a	J	suffix word 891 (J, lex J) merged
+word	890	g_prs		+J	suffix word 891 (J, lex J) merged
+word	890	g_prs_utf8		+י	suffix word 891 (J, lex J) merged
+word	890	prs_ps	NA	p1	suffix word 891 (J, lex J) merged
+word	890	prs_nu	NA	sg	suffix word 891 (J, lex J) merged
+word	890	prs_gn	NA	unknown	suffix word 891 (J, lex J) merged
+word	890	suffix_person	NA	p1	suffix word 891 (J, lex J) merged
+word	890	suffix_number	NA	sg	suffix word 891 (J, lex J) merged
+word	890	suffix_gender	NA	unknown	suffix word 891 (J, lex J) merged
+word	891	*	J		merged into word 890
+word	902	g_word	LQX	LQXH	suffix word 903 (H, lex W=) merged
+word	902	g_cons	LQX	LQXH	suffix word 903 (H, lex W=) merged
+word	902	g_suffix		 	suffix word 903 (H, lex W=) merged
+word	902	g_suffix_utf8		 	suffix word 903 (H, lex W=) merged
+word	902	prs	n/a	H=	suffix word 903 (H, lex W=) merged
+word	902	g_prs		+H	suffix word 903 (H, lex W=) merged
+word	902	g_prs_utf8		+ה	suffix word 903 (H, lex W=) merged
+word	902	prs_ps	NA	p3	suffix word 903 (H, lex W=) merged
+word	902	prs_nu	NA	sg	suffix word 903 (H, lex W=) merged
+word	902	prs_gn	NA	m	suffix word 903 (H, lex W=) merged
+word	902	suffix_person	NA	p3	suffix word 903 (H, lex W=) merged
+word	902	suffix_number	NA	sg	suffix word 903 (H, lex W=) merged
+word	902	suffix_gender	NA	m	suffix word 903 (H, lex W=) merged
+word	903	*	H		merged into word 902
+word	906	g_word	J<L	J<LHW	suffix word 907 (HW, lex HW) merged
+word	906	g_cons	J<L	J<LHW	suffix word 907 (HW, lex HW) merged
+word	906	g_suffix		 	suffix word 907 (HW, lex HW) merged
+word	906	g_suffix_utf8		 	suffix word 907 (HW, lex HW) merged
+word	906	prs	n/a	HW	suffix word 907 (HW, lex HW) merged
+word	906	g_prs		+HW	suffix word 907 (HW, lex HW) merged
+word	906	g_prs_utf8		+הו	suffix word 907 (HW, lex HW) merged
+word	906	prs_ps	NA	p3	suffix word 907 (HW, lex HW) merged
+word	906	prs_nu	NA	sg	suffix word 907 (HW, lex HW) merged
+word	906	prs_gn	NA	m	suffix word 907 (HW, lex HW) merged
+word	906	suffix_person	NA	p3	suffix word 907 (HW, lex HW) merged
+word	906	suffix_number	NA	sg	suffix word 907 (HW, lex HW) merged
+word	906	suffix_gender	NA	m	suffix word 907 (HW, lex HW) merged
+word	907	*	HW		merged into word 906
+word	911	g_word	<BD	<BDK	suffix word 912 (K, lex K) merged
+word	911	g_cons	<BD	<BDK	suffix word 912 (K, lex K) merged
+word	911	g_suffix		 	suffix word 912 (K, lex K) merged
+word	911	g_suffix_utf8		 	suffix word 912 (K, lex K) merged
+word	911	prs	n/a	K	suffix word 912 (K, lex K) merged
+word	911	g_prs		+K	suffix word 912 (K, lex K) merged
+word	911	g_prs_utf8		+ך	suffix word 912 (K, lex K) merged
+word	911	prs_ps	NA	p2	suffix word 912 (K, lex K) merged
+word	911	prs_nu	NA	sg	suffix word 912 (K, lex K) merged
+word	911	prs_gn	NA	m	suffix word 912 (K, lex K) merged
+word	911	suffix_person	NA	p2	suffix word 912 (K, lex K) merged
+word	911	suffix_number	NA	sg	suffix word 912 (K, lex K) merged
+word	911	suffix_gender	NA	m	suffix word 912 (K, lex K) merged
+word	912	*	K		merged into word 911
+word	913	g_word	>JNN	>JNNJ	suffix word 914 (J, lex NJ) merged
+word	913	g_cons	>JNN	>JNNJ	suffix word 914 (J, lex NJ) merged
+word	913	g_suffix		 	suffix word 914 (J, lex NJ) merged
+word	913	g_suffix_utf8		 	suffix word 914 (J, lex NJ) merged
+word	913	prs	n/a	J	suffix word 914 (J, lex NJ) merged
+word	913	g_prs		+J	suffix word 914 (J, lex NJ) merged
+word	913	g_prs_utf8		+י	suffix word 914 (J, lex NJ) merged
+word	913	prs_ps	NA	p1	suffix word 914 (J, lex NJ) merged
+word	913	prs_nu	NA	sg	suffix word 914 (J, lex NJ) merged
+word	913	prs_gn	NA	unknown	suffix word 914 (J, lex NJ) merged
+word	913	suffix_person	NA	p1	suffix word 914 (J, lex NJ) merged
+word	913	suffix_number	NA	sg	suffix word 914 (J, lex NJ) merged
+word	913	suffix_gender	NA	unknown	suffix word 914 (J, lex NJ) merged
+word	914	*	J		merged into word 913
+word	943	g_word	>DN	>DNJ	suffix word 944 (J, lex J) merged
+word	943	g_cons	>DN	>DNJ	suffix word 944 (J, lex J) merged
+word	943	g_suffix		 	suffix word 944 (J, lex J) merged
+word	943	g_suffix_utf8		 	suffix word 944 (J, lex J) merged
+word	943	prs	n/a	J	suffix word 944 (J, lex J) merged
+word	943	g_prs		+J	suffix word 944 (J, lex J) merged
+word	943	g_prs_utf8		+י	suffix word 944 (J, lex J) merged
+word	943	prs_ps	NA	p1	suffix word 944 (J, lex J) merged
+word	943	prs_nu	NA	sg	suffix word 944 (J, lex J) merged
+word	943	prs_gn	NA	unknown	suffix word 944 (J, lex J) merged
+word	943	suffix_person	NA	p1	suffix word 944 (J, lex J) merged
+word	943	suffix_number	NA	sg	suffix word 944 (J, lex J) merged
+word	943	suffix_gender	NA	unknown	suffix word 944 (J, lex J) merged
+word	944	*	J		merged into word 943
+word	953	g_word	>DN	>DNJ	suffix word 954 (J, lex J) merged
+word	953	g_cons	>DN	>DNJ	suffix word 954 (J, lex J) merged
+word	953	g_suffix		 	suffix word 954 (J, lex J) merged
+word	953	g_suffix_utf8		 	suffix word 954 (J, lex J) merged
+word	953	prs	n/a	J	suffix word 954 (J, lex J) merged
+word	953	g_prs		+J	suffix word 954 (J, lex J) merged
+word	953	g_prs_utf8		+י	suffix word 954 (J, lex J) merged
+word	953	prs_ps	NA	p1	suffix word 954 (J, lex J) merged
+word	953	prs_nu	NA	sg	suffix word 954 (J, lex J) merged
+word	953	prs_gn	NA	unknown	suffix word 954 (J, lex J) merged
+word	953	suffix_person	NA	p1	suffix word 954 (J, lex J) merged
+word	953	suffix_number	NA	sg	suffix word 954 (J, lex J) merged
+word	953	suffix_gender	NA	unknown	suffix word 954 (J, lex J) merged
+word	954	*	J		merged into word 953
+word	968	g_word	<BD	<BDK	suffix word 969 (K, lex K) merged
+word	968	g_cons	<BD	<BDK	suffix word 969 (K, lex K) merged
+word	968	g_suffix		 	suffix word 969 (K, lex K) merged
+word	968	g_suffix_utf8		 	suffix word 969 (K, lex K) merged
+word	968	prs	n/a	K	suffix word 969 (K, lex K) merged
+word	968	g_prs		+K	suffix word 969 (K, lex K) merged
+word	968	g_prs_utf8		+ך	suffix word 969 (K, lex K) merged
+word	968	prs_ps	NA	p2	suffix word 969 (K, lex K) merged
+word	968	prs_nu	NA	sg	suffix word 969 (K, lex K) merged
+word	968	prs_gn	NA	m	suffix word 969 (K, lex K) merged
+word	968	suffix_person	NA	p2	suffix word 969 (K, lex K) merged
+word	968	suffix_number	NA	sg	suffix word 969 (K, lex K) merged
+word	968	suffix_gender	NA	m	suffix word 969 (K, lex K) merged
+word	969	*	K		merged into word 968
+word	974	g_word	<BD	<BDK	suffix word 975 (K, lex K) merged
+word	974	g_cons	<BD	<BDK	suffix word 975 (K, lex K) merged
+word	974	g_suffix		 	suffix word 975 (K, lex K) merged
+word	974	g_suffix_utf8		 	suffix word 975 (K, lex K) merged
+word	974	prs	n/a	K	suffix word 975 (K, lex K) merged
+word	974	g_prs		+K	suffix word 975 (K, lex K) merged
+word	974	g_prs_utf8		+ך	suffix word 975 (K, lex K) merged
+word	974	prs_ps	NA	p2	suffix word 975 (K, lex K) merged
+word	974	prs_nu	NA	sg	suffix word 975 (K, lex K) merged
+word	974	prs_gn	NA	m	suffix word 975 (K, lex K) merged
+word	974	suffix_person	NA	p2	suffix word 975 (K, lex K) merged
+word	974	suffix_number	NA	sg	suffix word 975 (K, lex K) merged
+word	974	suffix_gender	NA	m	suffix word 975 (K, lex K) merged
+word	975	*	K		merged into word 974
+word	982	g_word	<BD	<BDK	suffix word 983 (K, lex K) merged
+word	982	g_cons	<BD	<BDK	suffix word 983 (K, lex K) merged
+word	982	g_suffix		 	suffix word 983 (K, lex K) merged
+word	982	g_suffix_utf8		 	suffix word 983 (K, lex K) merged
+word	982	prs	n/a	K	suffix word 983 (K, lex K) merged
+word	982	g_prs		+K	suffix word 983 (K, lex K) merged
+word	982	g_prs_utf8		+ך	suffix word 983 (K, lex K) merged
+word	982	prs_ps	NA	p2	suffix word 983 (K, lex K) merged
+word	982	prs_nu	NA	sg	suffix word 983 (K, lex K) merged
+word	982	prs_gn	NA	m	suffix word 983 (K, lex K) merged
+word	982	suffix_person	NA	p2	suffix word 983 (K, lex K) merged
+word	982	suffix_number	NA	sg	suffix word 983 (K, lex K) merged
+word	982	suffix_gender	NA	m	suffix word 983 (K, lex K) merged
+word	983	*	K		merged into word 982
+word	987	g_word	>DN	>DNJ	suffix word 988 (J, lex J) merged
+word	987	g_cons	>DN	>DNJ	suffix word 988 (J, lex J) merged
+word	987	g_suffix		 	suffix word 988 (J, lex J) merged
+word	987	g_suffix_utf8		 	suffix word 988 (J, lex J) merged
+word	987	prs	n/a	J	suffix word 988 (J, lex J) merged
+word	987	g_prs		+J	suffix word 988 (J, lex J) merged
+word	987	g_prs_utf8		+י	suffix word 988 (J, lex J) merged
+word	987	prs_ps	NA	p1	suffix word 988 (J, lex J) merged
+word	987	prs_nu	NA	sg	suffix word 988 (J, lex J) merged
+word	987	prs_gn	NA	unknown	suffix word 988 (J, lex J) merged
+word	987	suffix_person	NA	p1	suffix word 988 (J, lex J) merged
+word	987	suffix_number	NA	sg	suffix word 988 (J, lex J) merged
+word	987	suffix_gender	NA	unknown	suffix word 988 (J, lex J) merged
+word	988	*	J		merged into word 987
+word	989	g_word	JR>	JR>K	suffix word 990 (K, lex K) merged
+word	989	g_cons	JR>	JR>K	suffix word 990 (K, lex K) merged
+word	989	g_suffix		 	suffix word 990 (K, lex K) merged
+word	989	g_suffix_utf8		 	suffix word 990 (K, lex K) merged
+word	989	prs	n/a	K	suffix word 990 (K, lex K) merged
+word	989	g_prs		+K	suffix word 990 (K, lex K) merged
+word	989	g_prs_utf8		+ך	suffix word 990 (K, lex K) merged
+word	989	prs_ps	NA	p2	suffix word 990 (K, lex K) merged
+word	989	prs_nu	NA	sg	suffix word 990 (K, lex K) merged
+word	989	prs_gn	NA	m	suffix word 990 (K, lex K) merged
+word	989	suffix_person	NA	p2	suffix word 990 (K, lex K) merged
+word	989	suffix_number	NA	sg	suffix word 990 (K, lex K) merged
+word	989	suffix_gender	NA	m	suffix word 990 (K, lex K) merged
+word	990	*	K		merged into word 989
+word	1000	g_word	<BD	<BDK	suffix word 1001 (K, lex K) merged
+word	1000	g_cons	<BD	<BDK	suffix word 1001 (K, lex K) merged
+word	1000	g_suffix		 	suffix word 1001 (K, lex K) merged
+word	1000	g_suffix_utf8		 	suffix word 1001 (K, lex K) merged
+word	1000	prs	n/a	K	suffix word 1001 (K, lex K) merged
+word	1000	g_prs		+K	suffix word 1001 (K, lex K) merged
+word	1000	g_prs_utf8		+ך	suffix word 1001 (K, lex K) merged
+word	1000	prs_ps	NA	p2	suffix word 1001 (K, lex K) merged
+word	1000	prs_nu	NA	sg	suffix word 1001 (K, lex K) merged
+word	1000	prs_gn	NA	m	suffix word 1001 (K, lex K) merged
+word	1000	suffix_person	NA	p2	suffix word 1001 (K, lex K) merged
+word	1000	suffix_number	NA	sg	suffix word 1001 (K, lex K) merged
+word	1000	suffix_gender	NA	m	suffix word 1001 (K, lex K) merged
+word	1001	*	K		merged into word 1000
+word	1009	g_word	>DN	>DNJ	suffix word 1010 (J, lex J) merged
+word	1009	g_cons	>DN	>DNJ	suffix word 1010 (J, lex J) merged
+word	1009	g_suffix		 	suffix word 1010 (J, lex J) merged
+word	1009	g_suffix_utf8		 	suffix word 1010 (J, lex J) merged
+word	1009	prs	n/a	J	suffix word 1010 (J, lex J) merged
+word	1009	g_prs		+J	suffix word 1010 (J, lex J) merged
+word	1009	g_prs_utf8		+י	suffix word 1010 (J, lex J) merged
+word	1009	prs_ps	NA	p1	suffix word 1010 (J, lex J) merged
+word	1009	prs_nu	NA	sg	suffix word 1010 (J, lex J) merged
+word	1009	prs_gn	NA	unknown	suffix word 1010 (J, lex J) merged
+word	1009	suffix_person	NA	p1	suffix word 1010 (J, lex J) merged
+word	1009	suffix_number	NA	sg	suffix word 1010 (J, lex J) merged
+word	1009	suffix_gender	NA	unknown	suffix word 1010 (J, lex J) merged
+word	1010	*	J		merged into word 1009
+word	1015	g_word	>DN	>DNJ	suffix word 1016 (J, lex J) merged
+word	1015	g_cons	>DN	>DNJ	suffix word 1016 (J, lex J) merged
+word	1015	g_suffix		 	suffix word 1016 (J, lex J) merged
+word	1015	g_suffix_utf8		 	suffix word 1016 (J, lex J) merged
+word	1015	prs	n/a	J	suffix word 1016 (J, lex J) merged
+word	1015	g_prs		+J	suffix word 1016 (J, lex J) merged
+word	1015	g_prs_utf8		+י	suffix word 1016 (J, lex J) merged
+word	1015	prs_ps	NA	p1	suffix word 1016 (J, lex J) merged
+word	1015	prs_nu	NA	sg	suffix word 1016 (J, lex J) merged
+word	1015	prs_gn	NA	unknown	suffix word 1016 (J, lex J) merged
+word	1015	suffix_person	NA	p1	suffix word 1016 (J, lex J) merged
+word	1015	suffix_number	NA	sg	suffix word 1016 (J, lex J) merged
+word	1015	suffix_gender	NA	unknown	suffix word 1016 (J, lex J) merged
+word	1016	*	J		merged into word 1015
+word	1024	g_word	<BD	<BDK	suffix word 1025 (K, lex K) merged
+word	1024	g_cons	<BD	<BDK	suffix word 1025 (K, lex K) merged
+word	1024	g_suffix		 	suffix word 1025 (K, lex K) merged
+word	1024	g_suffix_utf8		 	suffix word 1025 (K, lex K) merged
+word	1024	prs	n/a	K	suffix word 1025 (K, lex K) merged
+word	1024	g_prs		+K	suffix word 1025 (K, lex K) merged
+word	1024	g_prs_utf8		+ך	suffix word 1025 (K, lex K) merged
+word	1024	prs_ps	NA	p2	suffix word 1025 (K, lex K) merged
+word	1024	prs_nu	NA	sg	suffix word 1025 (K, lex K) merged
+word	1024	prs_gn	NA	m	suffix word 1025 (K, lex K) merged
+word	1024	suffix_person	NA	p2	suffix word 1025 (K, lex K) merged
+word	1024	suffix_number	NA	sg	suffix word 1025 (K, lex K) merged
+word	1024	suffix_gender	NA	m	suffix word 1025 (K, lex K) merged
+word	1025	*	K		merged into word 1024
+word	1029	g_word	>DN	>DNJ	suffix word 1030 (J, lex J) merged
+word	1029	g_cons	>DN	>DNJ	suffix word 1030 (J, lex J) merged
+word	1029	g_suffix		 	suffix word 1030 (J, lex J) merged
+word	1029	g_suffix_utf8		 	suffix word 1030 (J, lex J) merged
+word	1029	prs	n/a	J	suffix word 1030 (J, lex J) merged
+word	1029	g_prs		+J	suffix word 1030 (J, lex J) merged
+word	1029	g_prs_utf8		+י	suffix word 1030 (J, lex J) merged
+word	1029	prs_ps	NA	p1	suffix word 1030 (J, lex J) merged
+word	1029	prs_nu	NA	sg	suffix word 1030 (J, lex J) merged
+word	1029	prs_gn	NA	unknown	suffix word 1030 (J, lex J) merged
+word	1029	suffix_person	NA	p1	suffix word 1030 (J, lex J) merged
+word	1029	suffix_number	NA	sg	suffix word 1030 (J, lex J) merged
+word	1029	suffix_gender	NA	unknown	suffix word 1030 (J, lex J) merged
+word	1030	*	J		merged into word 1029
+word	1053	g_word	JDJ	JDJK	suffix word 1054 (K, lex K) merged
+word	1053	g_cons	JDJ	JDJK	suffix word 1054 (K, lex K) merged
+word	1053	g_suffix		 	suffix word 1054 (K, lex K) merged
+word	1053	g_suffix_utf8		 	suffix word 1054 (K, lex K) merged
+word	1053	prs	n/a	K	suffix word 1054 (K, lex K) merged
+word	1053	g_prs		+K	suffix word 1054 (K, lex K) merged
+word	1053	g_prs_utf8		+ך	suffix word 1054 (K, lex K) merged
+word	1053	prs_ps	NA	p2	suffix word 1054 (K, lex K) merged
+word	1053	prs_nu	NA	sg	suffix word 1054 (K, lex K) merged
+word	1053	prs_gn	NA	m	suffix word 1054 (K, lex K) merged
+word	1053	suffix_person	NA	p2	suffix word 1054 (K, lex K) merged
+word	1053	suffix_number	NA	sg	suffix word 1054 (K, lex K) merged
+word	1053	suffix_gender	NA	m	suffix word 1054 (K, lex K) merged
+word	1054	*	K		merged into word 1053
+word	1063	g_word	>DN	>DNJ	suffix word 1064 (J, lex J) merged
+word	1063	g_cons	>DN	>DNJ	suffix word 1064 (J, lex J) merged
+word	1063	g_suffix		 	suffix word 1064 (J, lex J) merged
+word	1063	g_suffix_utf8		 	suffix word 1064 (J, lex J) merged
+word	1063	prs	n/a	J	suffix word 1064 (J, lex J) merged
+word	1063	g_prs		+J	suffix word 1064 (J, lex J) merged
+word	1063	g_prs_utf8		+י	suffix word 1064 (J, lex J) merged
+word	1063	prs_ps	NA	p1	suffix word 1064 (J, lex J) merged
+word	1063	prs_nu	NA	sg	suffix word 1064 (J, lex J) merged
+word	1063	prs_gn	NA	unknown	suffix word 1064 (J, lex J) merged
+word	1063	suffix_person	NA	p1	suffix word 1064 (J, lex J) merged
+word	1063	suffix_number	NA	sg	suffix word 1064 (J, lex J) merged
+word	1063	suffix_gender	NA	unknown	suffix word 1064 (J, lex J) merged
+word	1064	*	J		merged into word 1063
+word	1068	g_word	>LJ	>LJHM	suffix word 1069 (HM, lex HM) merged
+word	1068	g_cons	>LJ	>LJHM	suffix word 1069 (HM, lex HM) merged
+word	1068	g_suffix		 	suffix word 1069 (HM, lex HM) merged
+word	1068	g_suffix_utf8		 	suffix word 1069 (HM, lex HM) merged
+word	1068	prs	n/a	HM	suffix word 1069 (HM, lex HM) merged
+word	1068	g_prs		+HM	suffix word 1069 (HM, lex HM) merged
+word	1068	g_prs_utf8		+הם	suffix word 1069 (HM, lex HM) merged
+word	1068	prs_ps	NA	p3	suffix word 1069 (HM, lex HM) merged
+word	1068	prs_nu	NA	pl	suffix word 1069 (HM, lex HM) merged
+word	1068	prs_gn	NA	m	suffix word 1069 (HM, lex HM) merged
+word	1068	suffix_person	NA	p3	suffix word 1069 (HM, lex HM) merged
+word	1068	suffix_number	NA	pl	suffix word 1069 (HM, lex HM) merged
+word	1068	suffix_gender	NA	m	suffix word 1069 (HM, lex HM) merged
+word	1069	*	HM		merged into word 1068
+word	1084	g_word	>LHJ	>LHJK	suffix word 1085 (K, lex K) merged
+word	1084	g_cons	>LHJ	>LHJK	suffix word 1085 (K, lex K) merged
+word	1084	g_suffix		 	suffix word 1085 (K, lex K) merged
+word	1084	g_suffix_utf8		 	suffix word 1085 (K, lex K) merged
+word	1084	prs	n/a	K	suffix word 1085 (K, lex K) merged
+word	1084	g_prs		+K	suffix word 1085 (K, lex K) merged
+word	1084	g_prs_utf8		+ך	suffix word 1085 (K, lex K) merged
+word	1084	prs_ps	NA	p2	suffix word 1085 (K, lex K) merged
+word	1084	prs_nu	NA	sg	suffix word 1085 (K, lex K) merged
+word	1084	prs_gn	NA	m	suffix word 1085 (K, lex K) merged
+word	1084	suffix_person	NA	p2	suffix word 1085 (K, lex K) merged
+word	1084	suffix_number	NA	sg	suffix word 1085 (K, lex K) merged
+word	1084	suffix_gender	NA	m	suffix word 1085 (K, lex K) merged
+word	1085	*	K		merged into word 1084
+word	1090	g_word	<BD	<BDK	suffix word 1091 (K, lex K) merged
+word	1090	g_cons	<BD	<BDK	suffix word 1091 (K, lex K) merged
+word	1090	g_suffix		 	suffix word 1091 (K, lex K) merged
+word	1090	g_suffix_utf8		 	suffix word 1091 (K, lex K) merged
+word	1090	prs	n/a	K	suffix word 1091 (K, lex K) merged
+word	1090	g_prs		+K	suffix word 1091 (K, lex K) merged
+word	1090	g_prs_utf8		+ך	suffix word 1091 (K, lex K) merged
+word	1090	prs_ps	NA	p2	suffix word 1091 (K, lex K) merged
+word	1090	prs_nu	NA	sg	suffix word 1091 (K, lex K) merged
+word	1090	prs_gn	NA	m	suffix word 1091 (K, lex K) merged
+word	1090	suffix_person	NA	p2	suffix word 1091 (K, lex K) merged
+word	1090	suffix_number	NA	sg	suffix word 1091 (K, lex K) merged
+word	1090	suffix_gender	NA	m	suffix word 1091 (K, lex K) merged
+word	1091	*	K		merged into word 1090
+word	1098	g_word	<BD	<BDK	suffix word 1099 (K, lex K) merged
+word	1098	g_cons	<BD	<BDK	suffix word 1099 (K, lex K) merged
+word	1098	g_suffix		 	suffix word 1099 (K, lex K) merged
+word	1098	g_suffix_utf8		 	suffix word 1099 (K, lex K) merged
+word	1098	prs	n/a	K	suffix word 1099 (K, lex K) merged
+word	1098	g_prs		+K	suffix word 1099 (K, lex K) merged
+word	1098	g_prs_utf8		+ך	suffix word 1099 (K, lex K) merged
+word	1098	prs_ps	NA	p2	suffix word 1099 (K, lex K) merged
+word	1098	prs_nu	NA	sg	suffix word 1099 (K, lex K) merged
+word	1098	prs_gn	NA	m	suffix word 1099 (K, lex K) merged
+word	1098	suffix_person	NA	p2	suffix word 1099 (K, lex K) merged
+word	1098	suffix_number	NA	sg	suffix word 1099 (K, lex K) merged
+word	1098	suffix_gender	NA	m	suffix word 1099 (K, lex K) merged
+word	1099	*	K		merged into word 1098
+word	1109	g_word	>B	>BJ	suffix word 1110 (J, lex J) merged
+word	1109	g_cons	>B	>BJ	suffix word 1110 (J, lex J) merged
+word	1109	g_suffix		 	suffix word 1110 (J, lex J) merged
+word	1109	g_suffix_utf8		 	suffix word 1110 (J, lex J) merged
+word	1109	prs	n/a	J	suffix word 1110 (J, lex J) merged
+word	1109	g_prs		+J	suffix word 1110 (J, lex J) merged
+word	1109	g_prs_utf8		+י	suffix word 1110 (J, lex J) merged
+word	1109	prs_ps	NA	p1	suffix word 1110 (J, lex J) merged
+word	1109	prs_nu	NA	sg	suffix word 1110 (J, lex J) merged
+word	1109	prs_gn	NA	unknown	suffix word 1110 (J, lex J) merged
+word	1109	suffix_person	NA	p1	suffix word 1110 (J, lex J) merged
+word	1109	suffix_number	NA	sg	suffix word 1110 (J, lex J) merged
+word	1109	suffix_gender	NA	unknown	suffix word 1110 (J, lex J) merged
+word	1110	*	J		merged into word 1109
+word	1120	g_word	>B	>BJ	suffix word 1121 (J, lex J) merged
+word	1120	g_cons	>B	>BJ	suffix word 1121 (J, lex J) merged
+word	1120	g_suffix		 	suffix word 1121 (J, lex J) merged
+word	1120	g_suffix_utf8		 	suffix word 1121 (J, lex J) merged
+word	1120	prs	n/a	J	suffix word 1121 (J, lex J) merged
+word	1120	g_prs		+J	suffix word 1121 (J, lex J) merged
+word	1120	g_prs_utf8		+י	suffix word 1121 (J, lex J) merged
+word	1120	prs_ps	NA	p1	suffix word 1121 (J, lex J) merged
+word	1120	prs_nu	NA	sg	suffix word 1121 (J, lex J) merged
+word	1120	prs_gn	NA	unknown	suffix word 1121 (J, lex J) merged
+word	1120	suffix_person	NA	p1	suffix word 1121 (J, lex J) merged
+word	1120	suffix_number	NA	sg	suffix word 1121 (J, lex J) merged
+word	1120	suffix_gender	NA	unknown	suffix word 1121 (J, lex J) merged
+word	1121	*	J		merged into word 1120
+word	1134	g_word	HC<	HC<NJ	suffix word 1135 (NJ, lex NJ) merged
+word	1134	g_cons	HC<	HC<NJ	suffix word 1135 (NJ, lex NJ) merged
+word	1134	g_suffix		 	suffix word 1135 (NJ, lex NJ) merged
+word	1134	g_suffix_utf8		 	suffix word 1135 (NJ, lex NJ) merged
+word	1134	prs	n/a	NJ	suffix word 1135 (NJ, lex NJ) merged
+word	1134	g_prs		+NJ	suffix word 1135 (NJ, lex NJ) merged
+word	1134	g_prs_utf8		+ני	suffix word 1135 (NJ, lex NJ) merged
+word	1134	prs_ps	NA	p1	suffix word 1135 (NJ, lex NJ) merged
+word	1134	prs_nu	NA	sg	suffix word 1135 (NJ, lex NJ) merged
+word	1134	prs_gn	NA	unknown	suffix word 1135 (NJ, lex NJ) merged
+word	1134	suffix_person	NA	p1	suffix word 1135 (NJ, lex NJ) merged
+word	1134	suffix_number	NA	sg	suffix word 1135 (NJ, lex NJ) merged
+word	1134	suffix_gender	NA	unknown	suffix word 1135 (NJ, lex NJ) merged
+word	1135	*	NJ		merged into word 1134
+word	1142	g_word	HR>	HR>NJ	suffix word 1143 (NJ, lex NJ) merged
+word	1142	g_cons	HR>	HR>NJ	suffix word 1143 (NJ, lex NJ) merged
+word	1142	g_suffix		 	suffix word 1143 (NJ, lex NJ) merged
+word	1142	g_suffix_utf8		 	suffix word 1143 (NJ, lex NJ) merged
+word	1142	prs	n/a	NJ	suffix word 1143 (NJ, lex NJ) merged
+word	1142	g_prs		+NJ	suffix word 1143 (NJ, lex NJ) merged
+word	1142	g_prs_utf8		+ני	suffix word 1143 (NJ, lex NJ) merged
+word	1142	prs_ps	NA	p1	suffix word 1143 (NJ, lex NJ) merged
+word	1142	prs_nu	NA	sg	suffix word 1143 (NJ, lex NJ) merged
+word	1142	prs_gn	NA	unknown	suffix word 1143 (NJ, lex NJ) merged
+word	1142	suffix_person	NA	p1	suffix word 1143 (NJ, lex NJ) merged
+word	1142	suffix_number	NA	sg	suffix word 1143 (NJ, lex NJ) merged
+word	1142	suffix_gender	NA	unknown	suffix word 1143 (NJ, lex NJ) merged
+word	1143	*	NJ		merged into word 1142
+word	1146	g_word	FN>	FN>J	suffix word 1147 (J, lex J) merged
+word	1146	g_cons	FN>	FN>J	suffix word 1147 (J, lex J) merged
+word	1146	g_suffix		 	suffix word 1147 (J, lex J) merged
+word	1146	g_suffix_utf8		 	suffix word 1147 (J, lex J) merged
+word	1146	prs	n/a	J	suffix word 1147 (J, lex J) merged
+word	1146	g_prs		+J	suffix word 1147 (J, lex J) merged
+word	1146	g_prs_utf8		+י	suffix word 1147 (J, lex J) merged
+word	1146	prs_ps	NA	p1	suffix word 1147 (J, lex J) merged
+word	1146	prs_nu	NA	sg	suffix word 1147 (J, lex J) merged
+word	1146	prs_gn	NA	unknown	suffix word 1147 (J, lex J) merged
+word	1146	suffix_person	NA	p1	suffix word 1147 (J, lex J) merged
+word	1146	suffix_number	NA	sg	suffix word 1147 (J, lex J) merged
+word	1146	suffix_gender	NA	unknown	suffix word 1147 (J, lex J) merged
+word	1147	*	J		merged into word 1146
+word	1161	g_word	>RY	>RYH	suffix word 1162 (H, lex W=) merged
+word	1161	g_cons	>RY	>RYH	suffix word 1162 (H, lex W=) merged
+word	1161	g_suffix		 	suffix word 1162 (H, lex W=) merged
+word	1161	g_suffix_utf8		 	suffix word 1162 (H, lex W=) merged
+word	1161	prs	n/a	H=	suffix word 1162 (H, lex W=) merged
+word	1161	g_prs		+H	suffix word 1162 (H, lex W=) merged
+word	1161	g_prs_utf8		+ה	suffix word 1162 (H, lex W=) merged
+word	1161	prs_ps	NA	p3	suffix word 1162 (H, lex W=) merged
+word	1161	prs_nu	NA	sg	suffix word 1162 (H, lex W=) merged
+word	1161	prs_gn	NA	m	suffix word 1162 (H, lex W=) merged
+word	1161	suffix_person	NA	p3	suffix word 1162 (H, lex W=) merged
+word	1161	suffix_number	NA	sg	suffix word 1162 (H, lex W=) merged
+word	1161	suffix_gender	NA	m	suffix word 1162 (H, lex W=) merged
+word	1162	*	H		merged into word 1161
+word	1164	g_word	JXLP	JXLPH	suffix word 1165 (H, lex W=) merged
+word	1164	g_cons	JXLP	JXLPH	suffix word 1165 (H, lex W=) merged
+word	1164	g_suffix		 	suffix word 1165 (H, lex W=) merged
+word	1164	g_suffix_utf8		 	suffix word 1165 (H, lex W=) merged
+word	1164	prs	n/a	H=	suffix word 1165 (H, lex W=) merged
+word	1164	g_prs		+H	suffix word 1165 (H, lex W=) merged
+word	1164	g_prs_utf8		+ה	suffix word 1165 (H, lex W=) merged
+word	1164	prs_ps	NA	p3	suffix word 1165 (H, lex W=) merged
+word	1164	prs_nu	NA	sg	suffix word 1165 (H, lex W=) merged
+word	1164	prs_gn	NA	m	suffix word 1165 (H, lex W=) merged
+word	1164	suffix_person	NA	p3	suffix word 1165 (H, lex W=) merged
+word	1164	suffix_number	NA	sg	suffix word 1165 (H, lex W=) merged
+word	1164	suffix_gender	NA	m	suffix word 1165 (H, lex W=) merged
+word	1165	*	H		merged into word 1164
+word	1166	g_word	BN	BNH	suffix word 1167 (H, lex W=) merged
+word	1166	g_cons	BN	BNH	suffix word 1167 (H, lex W=) merged
+word	1166	g_suffix		 	suffix word 1167 (H, lex W=) merged
+word	1166	g_suffix_utf8		 	suffix word 1167 (H, lex W=) merged
+word	1166	prs	n/a	H=	suffix word 1167 (H, lex W=) merged
+word	1166	g_prs		+H	suffix word 1167 (H, lex W=) merged
+word	1166	g_prs_utf8		+ה	suffix word 1167 (H, lex W=) merged
+word	1166	prs_ps	NA	p3	suffix word 1167 (H, lex W=) merged
+word	1166	prs_nu	NA	sg	suffix word 1167 (H, lex W=) merged
+word	1166	prs_gn	NA	m	suffix word 1167 (H, lex W=) merged
+word	1166	suffix_person	NA	p3	suffix word 1167 (H, lex W=) merged
+word	1166	suffix_number	NA	sg	suffix word 1167 (H, lex W=) merged
+word	1166	suffix_gender	NA	m	suffix word 1167 (H, lex W=) merged
+word	1167	*	H		merged into word 1166
+word	1176	g_suffix		 	suffix word 1177 (*, lex J) merged
+word	1176	g_suffix_utf8		 	suffix word 1177 (*, lex J) merged
+word	1176	prs	n/a	J	suffix word 1177 (*, lex J) merged
+word	1176	g_prs		+	suffix word 1177 (*, lex J) merged
+word	1176	g_prs_utf8		+	suffix word 1177 (*, lex J) merged
+word	1176	prs_ps	NA	p1	suffix word 1177 (*, lex J) merged
+word	1176	prs_nu	NA	sg	suffix word 1177 (*, lex J) merged
+word	1176	prs_gn	NA	unknown	suffix word 1177 (*, lex J) merged
+word	1176	suffix_person	NA	p1	suffix word 1177 (*, lex J) merged
+word	1176	suffix_number	NA	sg	suffix word 1177 (*, lex J) merged
+word	1176	suffix_gender	NA	unknown	suffix word 1177 (*, lex J) merged
+word	1177	*	*		merged into word 1176
+word	1182	g_word	B	BH	suffix word 1183 (H, lex W=) merged
+word	1182	g_cons	B	BH	suffix word 1183 (H, lex W=) merged
+word	1182	g_suffix		 	suffix word 1183 (H, lex W=) merged
+word	1182	g_suffix_utf8		 	suffix word 1183 (H, lex W=) merged
+word	1182	prs	n/a	H=	suffix word 1183 (H, lex W=) merged
+word	1182	g_prs		+H	suffix word 1183 (H, lex W=) merged
+word	1182	g_prs_utf8		+ה	suffix word 1183 (H, lex W=) merged
+word	1182	prs_ps	NA	p3	suffix word 1183 (H, lex W=) merged
+word	1182	prs_nu	NA	sg	suffix word 1183 (H, lex W=) merged
+word	1182	prs_gn	NA	m	suffix word 1183 (H, lex W=) merged
+word	1182	suffix_person	NA	p3	suffix word 1183 (H, lex W=) merged
+word	1182	suffix_number	NA	sg	suffix word 1183 (H, lex W=) merged
+word	1182	suffix_gender	NA	m	suffix word 1183 (H, lex W=) merged
+word	1183	*	H		merged into word 1182
+word	1186	g_word	BT	BTH	suffix word 1187 (H, lex W=) merged
+word	1186	g_cons	BT	BTH	suffix word 1187 (H, lex W=) merged
+word	1186	g_suffix		 	suffix word 1187 (H, lex W=) merged
+word	1186	g_suffix_utf8		 	suffix word 1187 (H, lex W=) merged
+word	1186	prs	n/a	H=	suffix word 1187 (H, lex W=) merged
+word	1186	g_prs		+H	suffix word 1187 (H, lex W=) merged
+word	1186	g_prs_utf8		+ה	suffix word 1187 (H, lex W=) merged
+word	1186	prs_ps	NA	p3	suffix word 1187 (H, lex W=) merged
+word	1186	prs_nu	NA	sg	suffix word 1187 (H, lex W=) merged
+word	1186	prs_gn	NA	m	suffix word 1187 (H, lex W=) merged
+word	1186	suffix_person	NA	p3	suffix word 1187 (H, lex W=) merged
+word	1186	suffix_number	NA	sg	suffix word 1187 (H, lex W=) merged
+word	1186	suffix_gender	NA	m	suffix word 1187 (H, lex W=) merged
+word	1187	*	H		merged into word 1186
+word	1202	g_word	B	BH	suffix word 1203 (H, lex H=) merged
+word	1202	g_cons	B	BH	suffix word 1203 (H, lex H=) merged
+word	1202	g_suffix		 	suffix word 1203 (H, lex H=) merged
+word	1202	g_suffix_utf8		 	suffix word 1203 (H, lex H=) merged
+word	1202	prs	n/a	H	suffix word 1203 (H, lex H=) merged
+word	1202	g_prs		+H	suffix word 1203 (H, lex H=) merged
+word	1202	g_prs_utf8		+ה	suffix word 1203 (H, lex H=) merged
+word	1202	prs_ps	NA	p3	suffix word 1203 (H, lex H=) merged
+word	1202	prs_nu	NA	sg	suffix word 1203 (H, lex H=) merged
+word	1202	prs_gn	NA	f	suffix word 1203 (H, lex H=) merged
+word	1202	suffix_person	NA	p3	suffix word 1203 (H, lex H=) merged
+word	1202	suffix_number	NA	sg	suffix word 1203 (H, lex H=) merged
+word	1202	suffix_gender	NA	f	suffix word 1203 (H, lex H=) merged
+word	1203	*	H		merged into word 1202
+word	1204	g_word	JM	JMH	suffix word 1205 (H, lex HW) merged
+word	1204	g_cons	JM	JMH	suffix word 1205 (H, lex HW) merged
+word	1204	g_suffix		 	suffix word 1205 (H, lex HW) merged
+word	1204	g_suffix_utf8		 	suffix word 1205 (H, lex HW) merged
+word	1204	prs	n/a	H=	suffix word 1205 (H, lex HW) merged
+word	1204	g_prs		+H	suffix word 1205 (H, lex HW) merged
+word	1204	g_prs_utf8		+ה	suffix word 1205 (H, lex HW) merged
+word	1204	prs_ps	NA	p3	suffix word 1205 (H, lex HW) merged
+word	1204	prs_nu	NA	sg	suffix word 1205 (H, lex HW) merged
+word	1204	prs_gn	NA	m	suffix word 1205 (H, lex HW) merged
+word	1204	suffix_person	NA	p3	suffix word 1205 (H, lex HW) merged
+word	1204	suffix_number	NA	sg	suffix word 1205 (H, lex HW) merged
+word	1204	suffix_gender	NA	m	suffix word 1205 (H, lex HW) merged
+word	1205	*	H		merged into word 1204
+word	1209	g_word	BN	BNH	suffix word 1210 (H, lex W=) merged
+word	1209	g_cons	BN	BNH	suffix word 1210 (H, lex W=) merged
+word	1209	g_suffix		 	suffix word 1210 (H, lex W=) merged
+word	1209	g_suffix_utf8		 	suffix word 1210 (H, lex W=) merged
+word	1209	prs	n/a	H=	suffix word 1210 (H, lex W=) merged
+word	1209	g_prs		+H	suffix word 1210 (H, lex W=) merged
+word	1209	g_prs_utf8		+ה	suffix word 1210 (H, lex W=) merged
+word	1209	prs_ps	NA	p3	suffix word 1210 (H, lex W=) merged
+word	1209	prs_nu	NA	sg	suffix word 1210 (H, lex W=) merged
+word	1209	prs_gn	NA	m	suffix word 1210 (H, lex W=) merged
+word	1209	suffix_person	NA	p3	suffix word 1210 (H, lex W=) merged
+word	1209	suffix_number	NA	sg	suffix word 1210 (H, lex W=) merged
+word	1209	suffix_gender	NA	m	suffix word 1210 (H, lex W=) merged
+word	1210	*	H		merged into word 1209
+word	1214	g_word	JCB	JCBH	suffix word 1215 (H, lex H=) merged
+word	1214	g_cons	JCB	JCBH	suffix word 1215 (H, lex H=) merged
+word	1214	g_suffix		 	suffix word 1215 (H, lex H=) merged
+word	1214	g_suffix_utf8		 	suffix word 1215 (H, lex H=) merged
+word	1214	prs	n/a	H	suffix word 1215 (H, lex H=) merged
+word	1214	g_prs		+H	suffix word 1215 (H, lex H=) merged
+word	1214	g_prs_utf8		+ה	suffix word 1215 (H, lex H=) merged
+word	1214	prs_ps	NA	p3	suffix word 1215 (H, lex H=) merged
+word	1214	prs_nu	NA	sg	suffix word 1215 (H, lex H=) merged
+word	1214	prs_gn	NA	f	suffix word 1215 (H, lex H=) merged
+word	1214	suffix_person	NA	p3	suffix word 1215 (H, lex H=) merged
+word	1214	suffix_number	NA	sg	suffix word 1215 (H, lex H=) merged
+word	1214	suffix_gender	NA	f	suffix word 1215 (H, lex H=) merged
+word	1215	*	H		merged into word 1214
+word	1218	g_suffix		 	suffix word 1219 (*, lex J) merged
+word	1218	g_suffix_utf8		 	suffix word 1219 (*, lex J) merged
+word	1218	prs	n/a	J	suffix word 1219 (*, lex J) merged
+word	1218	g_prs		+	suffix word 1219 (*, lex J) merged
+word	1218	g_prs_utf8		+	suffix word 1219 (*, lex J) merged
+word	1218	prs_ps	NA	p1	suffix word 1219 (*, lex J) merged
+word	1218	prs_nu	NA	sg	suffix word 1219 (*, lex J) merged
+word	1218	prs_gn	NA	unknown	suffix word 1219 (*, lex J) merged
+word	1218	suffix_person	NA	p1	suffix word 1219 (*, lex J) merged
+word	1218	suffix_number	NA	sg	suffix word 1219 (*, lex J) merged
+word	1218	suffix_gender	NA	unknown	suffix word 1219 (*, lex J) merged
+word	1219	*	*		merged into word 1218
+word	1226	g_word	B	BH	suffix word 1227 (H, lex H=) merged
+word	1226	g_cons	B	BH	suffix word 1227 (H, lex H=) merged
+word	1226	g_suffix		 	suffix word 1227 (H, lex H=) merged
+word	1226	g_suffix_utf8		 	suffix word 1227 (H, lex H=) merged
+word	1226	prs	n/a	H	suffix word 1227 (H, lex H=) merged
+word	1226	g_prs		+H	suffix word 1227 (H, lex H=) merged
+word	1226	g_prs_utf8		+ה	suffix word 1227 (H, lex H=) merged
+word	1226	prs_ps	NA	p3	suffix word 1227 (H, lex H=) merged
+word	1226	prs_nu	NA	sg	suffix word 1227 (H, lex H=) merged
+word	1226	prs_gn	NA	f	suffix word 1227 (H, lex H=) merged
+word	1226	suffix_person	NA	p3	suffix word 1227 (H, lex H=) merged
+word	1226	suffix_number	NA	sg	suffix word 1227 (H, lex H=) merged
+word	1226	suffix_gender	NA	f	suffix word 1227 (H, lex H=) merged
+word	1227	*	H		merged into word 1226
+word	1245	g_word	L	LH	suffix word 1246 (H, lex W=) merged
+word	1245	g_cons	L	LH	suffix word 1246 (H, lex W=) merged
+word	1245	g_suffix		 	suffix word 1246 (H, lex W=) merged
+word	1245	g_suffix_utf8		 	suffix word 1246 (H, lex W=) merged
+word	1245	prs	n/a	H=	suffix word 1246 (H, lex W=) merged
+word	1245	g_prs		+H	suffix word 1246 (H, lex W=) merged
+word	1245	g_prs_utf8		+ה	suffix word 1246 (H, lex W=) merged
+word	1245	prs_ps	NA	p3	suffix word 1246 (H, lex W=) merged
+word	1245	prs_nu	NA	sg	suffix word 1246 (H, lex W=) merged
+word	1245	prs_gn	NA	m	suffix word 1246 (H, lex W=) merged
+word	1245	suffix_person	NA	p3	suffix word 1246 (H, lex W=) merged
+word	1245	suffix_number	NA	sg	suffix word 1246 (H, lex W=) merged
+word	1245	suffix_gender	NA	m	suffix word 1246 (H, lex W=) merged
+word	1246	*	H		merged into word 1245
+word	1257	g_word	>XZ	>XZH	suffix word 1258 (H, lex H=) merged
+word	1257	g_cons	>XZ	>XZH	suffix word 1258 (H, lex H=) merged
+word	1257	g_suffix		 	suffix word 1258 (H, lex H=) merged
+word	1257	g_suffix_utf8		 	suffix word 1258 (H, lex H=) merged
+word	1257	prs	n/a	H	suffix word 1258 (H, lex H=) merged
+word	1257	g_prs		+H	suffix word 1258 (H, lex H=) merged
+word	1257	g_prs_utf8		+ה	suffix word 1258 (H, lex H=) merged
+word	1257	prs_ps	NA	p3	suffix word 1258 (H, lex H=) merged
+word	1257	prs_nu	NA	sg	suffix word 1258 (H, lex H=) merged
+word	1257	prs_gn	NA	f	suffix word 1258 (H, lex H=) merged
+word	1257	suffix_person	NA	p3	suffix word 1258 (H, lex H=) merged
+word	1257	suffix_number	NA	sg	suffix word 1258 (H, lex H=) merged
+word	1257	suffix_gender	NA	f	suffix word 1258 (H, lex H=) merged
+word	1258	*	H		merged into word 1257
+word	1282	g_word	>SXB	>SXBH	suffix word 1283 (H, lex HW) merged
+word	1282	g_cons	>SXB	>SXBH	suffix word 1283 (H, lex HW) merged
+word	1282	g_suffix		 	suffix word 1283 (H, lex HW) merged
+word	1282	g_suffix_utf8		 	suffix word 1283 (H, lex HW) merged
+word	1282	prs	n/a	H=	suffix word 1283 (H, lex HW) merged
+word	1282	g_prs		+H	suffix word 1283 (H, lex HW) merged
+word	1282	g_prs_utf8		+ה	suffix word 1283 (H, lex HW) merged
+word	1282	prs_ps	NA	p3	suffix word 1283 (H, lex HW) merged
+word	1282	prs_nu	NA	sg	suffix word 1283 (H, lex HW) merged
+word	1282	prs_gn	NA	m	suffix word 1283 (H, lex HW) merged
+word	1282	suffix_person	NA	p3	suffix word 1283 (H, lex HW) merged
+word	1282	suffix_number	NA	sg	suffix word 1283 (H, lex HW) merged
+word	1282	suffix_gender	NA	m	suffix word 1283 (H, lex HW) merged
+word	1283	*	H		merged into word 1282
+word	1291	g_word	B	BH	suffix word 1292 (H, lex H=) merged
+word	1291	g_cons	B	BH	suffix word 1292 (H, lex H=) merged
+word	1291	g_suffix		 	suffix word 1292 (H, lex H=) merged
+word	1291	g_suffix_utf8		 	suffix word 1292 (H, lex H=) merged
+word	1291	prs	n/a	H	suffix word 1292 (H, lex H=) merged
+word	1291	g_prs		+H	suffix word 1292 (H, lex H=) merged
+word	1291	g_prs_utf8		+ה	suffix word 1292 (H, lex H=) merged
+word	1291	prs_ps	NA	p3	suffix word 1292 (H, lex H=) merged
+word	1291	prs_nu	NA	sg	suffix word 1292 (H, lex H=) merged
+word	1291	prs_gn	NA	f	suffix word 1292 (H, lex H=) merged
+word	1291	suffix_person	NA	p3	suffix word 1292 (H, lex H=) merged
+word	1291	suffix_number	NA	sg	suffix word 1292 (H, lex H=) merged
+word	1291	suffix_gender	NA	f	suffix word 1292 (H, lex H=) merged
+word	1292	*	H		merged into word 1291
+word	1302	g_word	L	LJ	suffix word 1303 (J, lex J) merged
+word	1302	g_cons	L	LJ	suffix word 1303 (J, lex J) merged
+word	1302	g_suffix		 	suffix word 1303 (J, lex J) merged
+word	1302	g_suffix_utf8		 	suffix word 1303 (J, lex J) merged
+word	1302	prs	n/a	J	suffix word 1303 (J, lex J) merged
+word	1302	g_prs		+J	suffix word 1303 (J, lex J) merged
+word	1302	g_prs_utf8		+י	suffix word 1303 (J, lex J) merged
+word	1302	prs_ps	NA	p1	suffix word 1303 (J, lex J) merged
+word	1302	prs_nu	NA	sg	suffix word 1303 (J, lex J) merged
+word	1302	prs_gn	NA	unknown	suffix word 1303 (J, lex J) merged
+word	1302	suffix_person	NA	p1	suffix word 1303 (J, lex J) merged
+word	1302	suffix_number	NA	sg	suffix word 1303 (J, lex J) merged
+word	1302	suffix_gender	NA	unknown	suffix word 1303 (J, lex J) merged
+word	1303	*	J		merged into word 1302
+word	1318	g_word	B	BH	suffix word 1319 (H, lex H=) merged
+word	1318	g_cons	B	BH	suffix word 1319 (H, lex H=) merged
+word	1318	g_suffix		 	suffix word 1319 (H, lex H=) merged
+word	1318	g_suffix_utf8		 	suffix word 1319 (H, lex H=) merged
+word	1318	prs	n/a	H	suffix word 1319 (H, lex H=) merged
+word	1318	g_prs		+H	suffix word 1319 (H, lex H=) merged
+word	1318	g_prs_utf8		+ה	suffix word 1319 (H, lex H=) merged
+word	1318	prs_ps	NA	p3	suffix word 1319 (H, lex H=) merged
+word	1318	prs_nu	NA	sg	suffix word 1319 (H, lex H=) merged
+word	1318	prs_gn	NA	f	suffix word 1319 (H, lex H=) merged
+word	1318	suffix_person	NA	p3	suffix word 1319 (H, lex H=) merged
+word	1318	suffix_number	NA	sg	suffix word 1319 (H, lex H=) merged
+word	1318	suffix_gender	NA	f	suffix word 1319 (H, lex H=) merged
+word	1319	*	H		merged into word 1318
+word	1328	g_word	>XZ	>XZH	suffix word 1329 (H, lex H=) merged
+word	1328	g_cons	>XZ	>XZH	suffix word 1329 (H, lex H=) merged
+word	1328	g_suffix		 	suffix word 1329 (H, lex H=) merged
+word	1328	g_suffix_utf8		 	suffix word 1329 (H, lex H=) merged
+word	1328	prs	n/a	H	suffix word 1329 (H, lex H=) merged
+word	1328	g_prs		+H	suffix word 1329 (H, lex H=) merged
+word	1328	g_prs_utf8		+ה	suffix word 1329 (H, lex H=) merged
+word	1328	prs_ps	NA	p3	suffix word 1329 (H, lex H=) merged
+word	1328	prs_nu	NA	sg	suffix word 1329 (H, lex H=) merged
+word	1328	prs_gn	NA	f	suffix word 1329 (H, lex H=) merged
+word	1328	suffix_person	NA	p3	suffix word 1329 (H, lex H=) merged
+word	1328	suffix_number	NA	sg	suffix word 1329 (H, lex H=) merged
+word	1328	suffix_gender	NA	f	suffix word 1329 (H, lex H=) merged
+word	1329	*	H		merged into word 1328
+word	1332	g_word	KL	KLH	suffix word 1333 (H, lex H=) merged
+word	1332	g_cons	KL	KLH	suffix word 1333 (H, lex H=) merged
+word	1332	g_suffix		 	suffix word 1333 (H, lex H=) merged
+word	1332	g_suffix_utf8		 	suffix word 1333 (H, lex H=) merged
+word	1332	prs	n/a	H	suffix word 1333 (H, lex H=) merged
+word	1332	g_prs		+H	suffix word 1333 (H, lex H=) merged
+word	1332	g_prs_utf8		+ה	suffix word 1333 (H, lex H=) merged
+word	1332	prs_ps	NA	p3	suffix word 1333 (H, lex H=) merged
+word	1332	prs_nu	NA	sg	suffix word 1333 (H, lex H=) merged
+word	1332	prs_gn	NA	f	suffix word 1333 (H, lex H=) merged
+word	1332	suffix_person	NA	p3	suffix word 1333 (H, lex H=) merged
+word	1332	suffix_number	NA	sg	suffix word 1333 (H, lex H=) merged
+word	1332	suffix_gender	NA	f	suffix word 1333 (H, lex H=) merged
+word	1333	*	H		merged into word 1332
+word	1349	g_word	HXRMT	HXRMTH	suffix word 1350 (H, lex H=) merged
+word	1349	g_cons	HXRMT	HXRMTH	suffix word 1350 (H, lex H=) merged
+word	1349	g_suffix		 	suffix word 1350 (H, lex H=) merged
+word	1349	g_suffix_utf8		 	suffix word 1350 (H, lex H=) merged
+word	1349	prs	n/a	H	suffix word 1350 (H, lex H=) merged
+word	1349	g_prs		+H	suffix word 1350 (H, lex H=) merged
+word	1349	g_prs_utf8		+ה	suffix word 1350 (H, lex H=) merged
+word	1349	prs_ps	NA	p3	suffix word 1350 (H, lex H=) merged
+word	1349	prs_nu	NA	sg	suffix word 1350 (H, lex H=) merged
+word	1349	prs_gn	NA	f	suffix word 1350 (H, lex H=) merged
+word	1349	suffix_person	NA	p3	suffix word 1350 (H, lex H=) merged
+word	1349	suffix_number	NA	sg	suffix word 1350 (H, lex H=) merged
+word	1349	suffix_gender	NA	f	suffix word 1350 (H, lex H=) merged
+word	1350	*	H		merged into word 1349
+word	1372	g_word	B	BH	suffix word 1373 (H, lex H=) merged
+word	1372	g_cons	B	BH	suffix word 1373 (H, lex H=) merged
+word	1372	g_suffix		 	suffix word 1373 (H, lex H=) merged
+word	1372	g_suffix_utf8		 	suffix word 1373 (H, lex H=) merged
+word	1372	prs	n/a	H	suffix word 1373 (H, lex H=) merged
+word	1372	g_prs		+H	suffix word 1373 (H, lex H=) merged
+word	1372	g_prs_utf8		+ה	suffix word 1373 (H, lex H=) merged
+word	1372	prs_ps	NA	p3	suffix word 1373 (H, lex H=) merged
+word	1372	prs_nu	NA	sg	suffix word 1373 (H, lex H=) merged
+word	1372	prs_gn	NA	f	suffix word 1373 (H, lex H=) merged
+word	1372	suffix_person	NA	p3	suffix word 1373 (H, lex H=) merged
+word	1372	suffix_number	NA	sg	suffix word 1373 (H, lex H=) merged
+word	1372	suffix_gender	NA	f	suffix word 1373 (H, lex H=) merged
+word	1373	*	H		merged into word 1372
+word	1375	g_word	HLTXM	HLTXMH	suffix word 1376 (H, lex W=) merged
+word	1375	g_cons	HLTXM	HLTXMH	suffix word 1376 (H, lex W=) merged
+word	1375	g_suffix		 	suffix word 1376 (H, lex W=) merged
+word	1375	g_suffix_utf8		 	suffix word 1376 (H, lex W=) merged
+word	1375	prs	n/a	H=	suffix word 1376 (H, lex W=) merged
+word	1375	g_prs		+H	suffix word 1376 (H, lex W=) merged
+word	1375	g_prs_utf8		+ה	suffix word 1376 (H, lex W=) merged
+word	1375	prs_ps	NA	p3	suffix word 1376 (H, lex W=) merged
+word	1375	prs_nu	NA	sg	suffix word 1376 (H, lex W=) merged
+word	1375	prs_gn	NA	m	suffix word 1376 (H, lex W=) merged
+word	1375	suffix_person	NA	p3	suffix word 1376 (H, lex W=) merged
+word	1375	suffix_number	NA	sg	suffix word 1376 (H, lex W=) merged
+word	1375	suffix_gender	NA	m	suffix word 1376 (H, lex W=) merged
+word	1376	*	H		merged into word 1375
+word	1377	g_word	B	BJ	suffix word 1378 (J, lex J) merged
+word	1377	g_cons	B	BJ	suffix word 1378 (J, lex J) merged
+word	1377	g_suffix		 	suffix word 1378 (J, lex J) merged
+word	1377	g_suffix_utf8		 	suffix word 1378 (J, lex J) merged
+word	1377	prs	n/a	J	suffix word 1378 (J, lex J) merged
+word	1377	g_prs		+J	suffix word 1378 (J, lex J) merged
+word	1377	g_prs_utf8		+י	suffix word 1378 (J, lex J) merged
+word	1377	prs_ps	NA	p1	suffix word 1378 (J, lex J) merged
+word	1377	prs_nu	NA	sg	suffix word 1378 (J, lex J) merged
+word	1377	prs_gn	NA	unknown	suffix word 1378 (J, lex J) merged
+word	1377	suffix_person	NA	p1	suffix word 1378 (J, lex J) merged
+word	1377	suffix_number	NA	sg	suffix word 1378 (J, lex J) merged
+word	1377	suffix_gender	NA	unknown	suffix word 1378 (J, lex J) merged
+word	1378	*	J		merged into word 1377
+word	1380	g_word	JGRC	JGRCH	suffix word 1381 (H, lex HW) merged
+word	1380	g_cons	JGRC	JGRCH	suffix word 1381 (H, lex HW) merged
+word	1380	g_suffix		 	suffix word 1381 (H, lex HW) merged
+word	1380	g_suffix_utf8		 	suffix word 1381 (H, lex HW) merged
+word	1380	prs	n/a	H=	suffix word 1381 (H, lex HW) merged
+word	1380	g_prs		+H	suffix word 1381 (H, lex HW) merged
+word	1380	g_prs_utf8		+ה	suffix word 1381 (H, lex HW) merged
+word	1380	prs_ps	NA	p3	suffix word 1381 (H, lex HW) merged
+word	1380	prs_nu	NA	sg	suffix word 1381 (H, lex HW) merged
+word	1380	prs_gn	NA	m	suffix word 1381 (H, lex HW) merged
+word	1380	suffix_person	NA	p3	suffix word 1381 (H, lex HW) merged
+word	1380	suffix_number	NA	sg	suffix word 1381 (H, lex HW) merged
+word	1380	suffix_gender	NA	m	suffix word 1381 (H, lex HW) merged
+word	1381	*	H		merged into word 1380
+word	1384	g_suffix		 	suffix word 1385 (*, lex J) merged
+word	1384	g_suffix_utf8		 	suffix word 1385 (*, lex J) merged
+word	1384	prs	n/a	J	suffix word 1385 (*, lex J) merged
+word	1384	g_prs		+	suffix word 1385 (*, lex J) merged
+word	1384	g_prs_utf8		+	suffix word 1385 (*, lex J) merged
+word	1384	prs_ps	NA	p1	suffix word 1385 (*, lex J) merged
+word	1384	prs_nu	NA	sg	suffix word 1385 (*, lex J) merged
+word	1384	prs_gn	NA	unknown	suffix word 1385 (*, lex J) merged
+word	1384	suffix_person	NA	p1	suffix word 1385 (*, lex J) merged
+word	1384	suffix_number	NA	sg	suffix word 1385 (*, lex J) merged
+word	1384	suffix_gender	NA	unknown	suffix word 1385 (*, lex J) merged
+word	1385	*	*		merged into word 1384
+word	1393	g_word	RC	RCH	suffix word 1394 (H, lex H=) merged
+word	1393	g_cons	RC	RCH	suffix word 1394 (H, lex H=) merged
+word	1393	g_suffix		 	suffix word 1394 (H, lex H=) merged
+word	1393	g_suffix_utf8		 	suffix word 1394 (H, lex H=) merged
+word	1393	prs	n/a	H	suffix word 1394 (H, lex H=) merged
+word	1393	g_prs		+H	suffix word 1394 (H, lex H=) merged
+word	1393	g_prs_utf8		+ה	suffix word 1394 (H, lex H=) merged
+word	1393	prs_ps	NA	p3	suffix word 1394 (H, lex H=) merged
+word	1393	prs_nu	NA	sg	suffix word 1394 (H, lex H=) merged
+word	1393	prs_gn	NA	f	suffix word 1394 (H, lex H=) merged
+word	1393	suffix_person	NA	p3	suffix word 1394 (H, lex H=) merged
+word	1393	suffix_number	NA	sg	suffix word 1394 (H, lex H=) merged
+word	1393	suffix_gender	NA	f	suffix word 1394 (H, lex H=) merged
+word	1394	*	H		merged into word 1393
+word	1396	g_word	>F>	>F>H	suffix word 1397 (H, lex HW) merged
+word	1396	g_cons	>F>	>F>H	suffix word 1397 (H, lex HW) merged
+word	1396	g_suffix		 	suffix word 1397 (H, lex HW) merged
+word	1396	g_suffix_utf8		 	suffix word 1397 (H, lex HW) merged
+word	1396	prs	n/a	H=	suffix word 1397 (H, lex HW) merged
+word	1396	g_prs		+H	suffix word 1397 (H, lex HW) merged
+word	1396	g_prs_utf8		+ה	suffix word 1397 (H, lex HW) merged
+word	1396	prs_ps	NA	p3	suffix word 1397 (H, lex HW) merged
+word	1396	prs_nu	NA	sg	suffix word 1397 (H, lex HW) merged
+word	1396	prs_gn	NA	m	suffix word 1397 (H, lex HW) merged
+word	1396	suffix_person	NA	p3	suffix word 1397 (H, lex HW) merged
+word	1396	suffix_number	NA	sg	suffix word 1397 (H, lex HW) merged
+word	1396	suffix_gender	NA	m	suffix word 1397 (H, lex HW) merged
+word	1397	*	H		merged into word 1396
+word	1401	g_word	>XZ	>XZH	suffix word 1402 (H, lex H=) merged
+word	1401	g_cons	>XZ	>XZH	suffix word 1402 (H, lex H=) merged
+word	1401	g_suffix		 	suffix word 1402 (H, lex H=) merged
+word	1401	g_suffix_utf8		 	suffix word 1402 (H, lex H=) merged
+word	1401	prs	n/a	H	suffix word 1402 (H, lex H=) merged
+word	1401	g_prs		+H	suffix word 1402 (H, lex H=) merged
+word	1401	g_prs_utf8		+ה	suffix word 1402 (H, lex H=) merged
+word	1401	prs_ps	NA	p3	suffix word 1402 (H, lex H=) merged
+word	1401	prs_nu	NA	sg	suffix word 1402 (H, lex H=) merged
+word	1401	prs_gn	NA	f	suffix word 1402 (H, lex H=) merged
+word	1401	suffix_person	NA	p3	suffix word 1402 (H, lex H=) merged
+word	1401	suffix_number	NA	sg	suffix word 1402 (H, lex H=) merged
+word	1401	suffix_gender	NA	f	suffix word 1402 (H, lex H=) merged
+word	1402	*	H		merged into word 1401
+word	1420	g_word	C<RJ	C<RJH	suffix word 1421 (H, lex H=) merged
+word	1420	g_cons	C<RJ	C<RJH	suffix word 1421 (H, lex H=) merged
+word	1420	g_suffix		 	suffix word 1421 (H, lex H=) merged
+word	1420	g_suffix_utf8		 	suffix word 1421 (H, lex H=) merged
+word	1420	prs	n/a	H	suffix word 1421 (H, lex H=) merged
+word	1420	g_prs		+H	suffix word 1421 (H, lex H=) merged
+word	1420	g_prs_utf8		+ה	suffix word 1421 (H, lex H=) merged
+word	1420	prs_ps	NA	p3	suffix word 1421 (H, lex H=) merged
+word	1420	prs_nu	NA	sg	suffix word 1421 (H, lex H=) merged
+word	1420	prs_gn	NA	f	suffix word 1421 (H, lex H=) merged
+word	1420	suffix_person	NA	p3	suffix word 1421 (H, lex H=) merged
+word	1420	suffix_number	NA	sg	suffix word 1421 (H, lex H=) merged
+word	1420	suffix_gender	NA	f	suffix word 1421 (H, lex H=) merged
+word	1421	*	H		merged into word 1420
+word	1425	g_word	MGDLT	MGDLTH	suffix word 1426 (H, lex H=) merged
+word	1425	g_cons	MGDLT	MGDLTH	suffix word 1426 (H, lex H=) merged
+word	1425	g_suffix		 	suffix word 1426 (H, lex H=) merged
+word	1425	g_suffix_utf8		 	suffix word 1426 (H, lex H=) merged
+word	1425	prs	n/a	H	suffix word 1426 (H, lex H=) merged
+word	1425	g_prs		+H	suffix word 1426 (H, lex H=) merged
+word	1425	g_prs_utf8		+ה	suffix word 1426 (H, lex H=) merged
+word	1425	prs_ps	NA	p3	suffix word 1426 (H, lex H=) merged
+word	1425	prs_nu	NA	sg	suffix word 1426 (H, lex H=) merged
+word	1425	prs_gn	NA	f	suffix word 1426 (H, lex H=) merged
+word	1425	suffix_person	NA	p3	suffix word 1426 (H, lex H=) merged
+word	1425	suffix_number	NA	sg	suffix word 1426 (H, lex H=) merged
+word	1425	suffix_gender	NA	f	suffix word 1426 (H, lex H=) merged
+word	1426	*	H		merged into word 1425
+word	1461	g_word	L	LKM	suffix word 1462 (KM, lex KM) merged
+word	1461	g_cons	L	LKM	suffix word 1462 (KM, lex KM) merged
+word	1461	g_suffix		 	suffix word 1462 (KM, lex KM) merged
+word	1461	g_suffix_utf8		 	suffix word 1462 (KM, lex KM) merged
+word	1461	prs	n/a	KM	suffix word 1462 (KM, lex KM) merged
+word	1461	g_prs		+KM	suffix word 1462 (KM, lex KM) merged
+word	1461	g_prs_utf8		+כם	suffix word 1462 (KM, lex KM) merged
+word	1461	prs_ps	NA	p2	suffix word 1462 (KM, lex KM) merged
+word	1461	prs_nu	NA	pl	suffix word 1462 (KM, lex KM) merged
+word	1461	prs_gn	NA	m	suffix word 1462 (KM, lex KM) merged
+word	1461	suffix_person	NA	p2	suffix word 1462 (KM, lex KM) merged
+word	1461	suffix_number	NA	pl	suffix word 1462 (KM, lex KM) merged
+word	1461	suffix_gender	NA	m	suffix word 1462 (KM, lex KM) merged
+word	1462	*	KM		merged into word 1461
+word	1466	g_word	BJT	BJTH	suffix word 1467 (H, lex W=) merged
+word	1466	g_cons	BJT	BJTH	suffix word 1467 (H, lex W=) merged
+word	1466	g_suffix		 	suffix word 1467 (H, lex W=) merged
+word	1466	g_suffix_utf8		 	suffix word 1467 (H, lex W=) merged
+word	1466	prs	n/a	H=	suffix word 1467 (H, lex W=) merged
+word	1466	g_prs		+H	suffix word 1467 (H, lex W=) merged
+word	1466	g_prs_utf8		+ה	suffix word 1467 (H, lex W=) merged
+word	1466	prs_ps	NA	p3	suffix word 1467 (H, lex W=) merged
+word	1466	prs_nu	NA	sg	suffix word 1467 (H, lex W=) merged
+word	1466	prs_gn	NA	m	suffix word 1467 (H, lex W=) merged
+word	1466	suffix_person	NA	p3	suffix word 1467 (H, lex W=) merged
+word	1466	suffix_number	NA	sg	suffix word 1467 (H, lex W=) merged
+word	1466	suffix_gender	NA	m	suffix word 1467 (H, lex W=) merged
+word	1467	*	H		merged into word 1466
+word	1558	g_word	L	LJ	suffix word 1559 (J, lex J) merged
+word	1558	g_cons	L	LJ	suffix word 1559 (J, lex J) merged
+word	1558	g_suffix		 	suffix word 1559 (J, lex J) merged
+word	1558	g_suffix_utf8		 	suffix word 1559 (J, lex J) merged
+word	1558	prs	n/a	J	suffix word 1559 (J, lex J) merged
+word	1558	g_prs		+J	suffix word 1559 (J, lex J) merged
+word	1558	g_prs_utf8		+י	suffix word 1559 (J, lex J) merged
+word	1558	prs_ps	NA	p1	suffix word 1559 (J, lex J) merged
+word	1558	prs_nu	NA	sg	suffix word 1559 (J, lex J) merged
+word	1558	prs_gn	NA	unknown	suffix word 1559 (J, lex J) merged
+word	1558	suffix_person	NA	p1	suffix word 1559 (J, lex J) merged
+word	1558	suffix_number	NA	sg	suffix word 1559 (J, lex J) merged
+word	1558	suffix_gender	NA	unknown	suffix word 1559 (J, lex J) merged
+word	1559	*	J		merged into word 1558
+word	1573	g_word	>XZ	>XZH	suffix word 1574 (H, lex H=) merged
+word	1573	g_cons	>XZ	>XZH	suffix word 1574 (H, lex H=) merged
+word	1573	g_suffix		 	suffix word 1574 (H, lex H=) merged
+word	1573	g_suffix_utf8		 	suffix word 1574 (H, lex H=) merged
+word	1573	prs	n/a	H	suffix word 1574 (H, lex H=) merged
+word	1573	g_prs		+H	suffix word 1574 (H, lex H=) merged
+word	1573	g_prs_utf8		+ה	suffix word 1574 (H, lex H=) merged
+word	1573	prs_ps	NA	p3	suffix word 1574 (H, lex H=) merged
+word	1573	prs_nu	NA	sg	suffix word 1574 (H, lex H=) merged
+word	1573	prs_gn	NA	f	suffix word 1574 (H, lex H=) merged
+word	1573	suffix_person	NA	p3	suffix word 1574 (H, lex H=) merged
+word	1573	suffix_number	NA	sg	suffix word 1574 (H, lex H=) merged
+word	1573	suffix_gender	NA	f	suffix word 1574 (H, lex H=) merged
+word	1574	*	H		merged into word 1573
+word	1577	g_word	B	BH	suffix word 1578 (H, lex H=) merged
+word	1577	g_cons	B	BH	suffix word 1578 (H, lex H=) merged
+word	1577	g_suffix		 	suffix word 1578 (H, lex H=) merged
+word	1577	g_suffix_utf8		 	suffix word 1578 (H, lex H=) merged
+word	1577	prs	n/a	H	suffix word 1578 (H, lex H=) merged
+word	1577	g_prs		+H	suffix word 1578 (H, lex H=) merged
+word	1577	g_prs_utf8		+ה	suffix word 1578 (H, lex H=) merged
+word	1577	prs_ps	NA	p3	suffix word 1578 (H, lex H=) merged
+word	1577	prs_nu	NA	sg	suffix word 1578 (H, lex H=) merged
+word	1577	prs_gn	NA	f	suffix word 1578 (H, lex H=) merged
+word	1577	suffix_person	NA	p3	suffix word 1578 (H, lex H=) merged
+word	1577	suffix_number	NA	sg	suffix word 1578 (H, lex H=) merged
+word	1577	suffix_gender	NA	f	suffix word 1578 (H, lex H=) merged
+word	1578	*	H		merged into word 1577
+word	1581	g_suffix		 	suffix word 1582 (*, lex J) merged
+word	1581	g_suffix_utf8		 	suffix word 1582 (*, lex J) merged
+word	1581	prs	n/a	J	suffix word 1582 (*, lex J) merged
+word	1581	g_prs		+	suffix word 1582 (*, lex J) merged
+word	1581	g_prs_utf8		+	suffix word 1582 (*, lex J) merged
+word	1581	prs_ps	NA	p1	suffix word 1582 (*, lex J) merged
+word	1581	prs_nu	NA	sg	suffix word 1582 (*, lex J) merged
+word	1581	prs_gn	NA	unknown	suffix word 1582 (*, lex J) merged
+word	1581	suffix_person	NA	p1	suffix word 1582 (*, lex J) merged
+word	1581	suffix_number	NA	sg	suffix word 1582 (*, lex J) merged
+word	1581	suffix_gender	NA	unknown	suffix word 1582 (*, lex J) merged
+word	1582	*	*		merged into word 1581
+word	1594	g_word	>DN	>DNJ	suffix word 1595 (J, lex J) merged
+word	1594	g_cons	>DN	>DNJ	suffix word 1595 (J, lex J) merged
+word	1594	g_suffix		 	suffix word 1595 (J, lex J) merged
+word	1594	g_suffix_utf8		 	suffix word 1595 (J, lex J) merged
+word	1594	prs	n/a	J	suffix word 1595 (J, lex J) merged
+word	1594	g_prs		+J	suffix word 1595 (J, lex J) merged
+word	1594	g_prs_utf8		+י	suffix word 1595 (J, lex J) merged
+word	1594	prs_ps	NA	p1	suffix word 1595 (J, lex J) merged
+word	1594	prs_nu	NA	sg	suffix word 1595 (J, lex J) merged
+word	1594	prs_gn	NA	unknown	suffix word 1595 (J, lex J) merged
+word	1594	suffix_person	NA	p1	suffix word 1595 (J, lex J) merged
+word	1594	suffix_number	NA	sg	suffix word 1595 (J, lex J) merged
+word	1594	suffix_gender	NA	unknown	suffix word 1595 (J, lex J) merged
+word	1595	*	J		merged into word 1594
+word	1600	g_word	<BD	<BDH	suffix word 1601 (H, lex W=) merged
+word	1600	g_cons	<BD	<BDH	suffix word 1601 (H, lex W=) merged
+word	1600	g_suffix		 	suffix word 1601 (H, lex W=) merged
+word	1600	g_suffix_utf8		 	suffix word 1601 (H, lex W=) merged
+word	1600	prs	n/a	H=	suffix word 1601 (H, lex W=) merged
+word	1600	g_prs		+H	suffix word 1601 (H, lex W=) merged
+word	1600	g_prs_utf8		+ה	suffix word 1601 (H, lex W=) merged
+word	1600	prs_ps	NA	p3	suffix word 1601 (H, lex W=) merged
+word	1600	prs_nu	NA	sg	suffix word 1601 (H, lex W=) merged
+word	1600	prs_gn	NA	m	suffix word 1601 (H, lex W=) merged
+word	1600	suffix_person	NA	p3	suffix word 1601 (H, lex W=) merged
+word	1600	suffix_number	NA	sg	suffix word 1601 (H, lex W=) merged
+word	1600	suffix_gender	NA	m	suffix word 1601 (H, lex W=) merged
+word	1601	*	H		merged into word 1600
+word	1602	g_word	<BD	<BDK	suffix word 1603 (K, lex K) merged
+word	1602	g_cons	<BD	<BDK	suffix word 1603 (K, lex K) merged
+word	1602	g_suffix		 	suffix word 1603 (K, lex K) merged
+word	1602	g_suffix_utf8		 	suffix word 1603 (K, lex K) merged
+word	1602	prs	n/a	K	suffix word 1603 (K, lex K) merged
+word	1602	g_prs		+K	suffix word 1603 (K, lex K) merged
+word	1602	g_prs_utf8		+ך	suffix word 1603 (K, lex K) merged
+word	1602	prs_ps	NA	p2	suffix word 1603 (K, lex K) merged
+word	1602	prs_nu	NA	sg	suffix word 1603 (K, lex K) merged
+word	1602	prs_gn	NA	m	suffix word 1603 (K, lex K) merged
+word	1602	suffix_person	NA	p2	suffix word 1603 (K, lex K) merged
+word	1602	suffix_number	NA	sg	suffix word 1603 (K, lex K) merged
+word	1602	suffix_gender	NA	m	suffix word 1603 (K, lex K) merged
+word	1603	*	K		merged into word 1602
+word	1606	g_word	<BD	<BDK	suffix word 1607 (K, lex K) merged
+word	1606	g_cons	<BD	<BDK	suffix word 1607 (K, lex K) merged
+word	1606	g_suffix		 	suffix word 1607 (K, lex K) merged
+word	1606	g_suffix_utf8		 	suffix word 1607 (K, lex K) merged
+word	1606	prs	n/a	K	suffix word 1607 (K, lex K) merged
+word	1606	g_prs		+K	suffix word 1607 (K, lex K) merged
+word	1606	g_prs_utf8		+ך	suffix word 1607 (K, lex K) merged
+word	1606	prs_ps	NA	p2	suffix word 1607 (K, lex K) merged
+word	1606	prs_nu	NA	sg	suffix word 1607 (K, lex K) merged
+word	1606	prs_gn	NA	m	suffix word 1607 (K, lex K) merged
+word	1606	suffix_person	NA	p2	suffix word 1607 (K, lex K) merged
+word	1606	suffix_number	NA	sg	suffix word 1607 (K, lex K) merged
+word	1606	suffix_gender	NA	m	suffix word 1607 (K, lex K) merged
+word	1607	*	K		merged into word 1606
+word	1613	g_word	<BD	<BDK	suffix word 1614 (K, lex K) merged
+word	1613	g_cons	<BD	<BDK	suffix word 1614 (K, lex K) merged
+word	1613	g_suffix		 	suffix word 1614 (K, lex K) merged
+word	1613	g_suffix_utf8		 	suffix word 1614 (K, lex K) merged
+word	1613	prs	n/a	K	suffix word 1614 (K, lex K) merged
+word	1613	g_prs		+K	suffix word 1614 (K, lex K) merged
+word	1613	g_prs_utf8		+ך	suffix word 1614 (K, lex K) merged
+word	1613	prs_ps	NA	p2	suffix word 1614 (K, lex K) merged
+word	1613	prs_nu	NA	sg	suffix word 1614 (K, lex K) merged
+word	1613	prs_gn	NA	m	suffix word 1614 (K, lex K) merged
+word	1613	suffix_person	NA	p2	suffix word 1614 (K, lex K) merged
+word	1613	suffix_number	NA	sg	suffix word 1614 (K, lex K) merged
+word	1613	suffix_gender	NA	m	suffix word 1614 (K, lex K) merged
+word	1614	*	K		merged into word 1613
+word	1627	g_word	<BD	<BDK	suffix word 1628 (K, lex K) merged
+word	1627	g_cons	<BD	<BDK	suffix word 1628 (K, lex K) merged
+word	1627	g_suffix		 	suffix word 1628 (K, lex K) merged
+word	1627	g_suffix_utf8		 	suffix word 1628 (K, lex K) merged
+word	1627	prs	n/a	K	suffix word 1628 (K, lex K) merged
+word	1627	g_prs		+K	suffix word 1628 (K, lex K) merged
+word	1627	g_prs_utf8		+ך	suffix word 1628 (K, lex K) merged
+word	1627	prs_ps	NA	p2	suffix word 1628 (K, lex K) merged
+word	1627	prs_nu	NA	sg	suffix word 1628 (K, lex K) merged
+word	1627	prs_gn	NA	m	suffix word 1628 (K, lex K) merged
+word	1627	suffix_person	NA	p2	suffix word 1628 (K, lex K) merged
+word	1627	suffix_number	NA	sg	suffix word 1628 (K, lex K) merged
+word	1627	suffix_gender	NA	m	suffix word 1628 (K, lex K) merged
+word	1628	*	K		merged into word 1627
+word	1644	g_word	<BD	<BDK	suffix word 1645 (K, lex K) merged
+word	1644	g_cons	<BD	<BDK	suffix word 1645 (K, lex K) merged
+word	1644	g_suffix		 	suffix word 1645 (K, lex K) merged
+word	1644	g_suffix_utf8		 	suffix word 1645 (K, lex K) merged
+word	1644	prs	n/a	K	suffix word 1645 (K, lex K) merged
+word	1644	g_prs		+K	suffix word 1645 (K, lex K) merged
+word	1644	g_prs_utf8		+ך	suffix word 1645 (K, lex K) merged
+word	1644	prs_ps	NA	p2	suffix word 1645 (K, lex K) merged
+word	1644	prs_nu	NA	sg	suffix word 1645 (K, lex K) merged
+word	1644	prs_gn	NA	m	suffix word 1645 (K, lex K) merged
+word	1644	suffix_person	NA	p2	suffix word 1645 (K, lex K) merged
+word	1644	suffix_number	NA	sg	suffix word 1645 (K, lex K) merged
+word	1644	suffix_gender	NA	m	suffix word 1645 (K, lex K) merged
+word	1645	*	K		merged into word 1644
+word	1650	g_word	QYR	QYRJ	suffix word 1651 (J, lex J) merged
+word	1650	g_cons	QYR	QYRJ	suffix word 1651 (J, lex J) merged
+word	1650	g_suffix		 	suffix word 1651 (J, lex J) merged
+word	1650	g_suffix_utf8		 	suffix word 1651 (J, lex J) merged
+word	1650	prs	n/a	J	suffix word 1651 (J, lex J) merged
+word	1650	g_prs		+J	suffix word 1651 (J, lex J) merged
+word	1650	g_prs_utf8		+י	suffix word 1651 (J, lex J) merged
+word	1650	prs_ps	NA	p1	suffix word 1651 (J, lex J) merged
+word	1650	prs_nu	NA	sg	suffix word 1651 (J, lex J) merged
+word	1650	prs_gn	NA	unknown	suffix word 1651 (J, lex J) merged
+word	1650	suffix_person	NA	p1	suffix word 1651 (J, lex J) merged
+word	1650	suffix_number	NA	sg	suffix word 1651 (J, lex J) merged
+word	1650	suffix_gender	NA	unknown	suffix word 1651 (J, lex J) merged
+word	1651	*	J		merged into word 1650
+word	1657	g_word	<BD	<BDK	suffix word 1658 (K, lex K) merged
+word	1657	g_cons	<BD	<BDK	suffix word 1658 (K, lex K) merged
+word	1657	g_suffix		 	suffix word 1658 (K, lex K) merged
+word	1657	g_suffix_utf8		 	suffix word 1658 (K, lex K) merged
+word	1657	prs	n/a	K	suffix word 1658 (K, lex K) merged
+word	1657	g_prs		+K	suffix word 1658 (K, lex K) merged
+word	1657	g_prs_utf8		+ך	suffix word 1658 (K, lex K) merged
+word	1657	prs_ps	NA	p2	suffix word 1658 (K, lex K) merged
+word	1657	prs_nu	NA	sg	suffix word 1658 (K, lex K) merged
+word	1657	prs_gn	NA	m	suffix word 1658 (K, lex K) merged
+word	1657	suffix_person	NA	p2	suffix word 1658 (K, lex K) merged
+word	1657	suffix_number	NA	sg	suffix word 1658 (K, lex K) merged
+word	1657	suffix_gender	NA	m	suffix word 1658 (K, lex K) merged
+word	1658	*	K		merged into word 1657
+word	1661	g_word	>X	>XJ	suffix word 1662 (J, lex J) merged
+word	1661	g_cons	>X	>XJ	suffix word 1662 (J, lex J) merged
+word	1661	g_suffix		 	suffix word 1662 (J, lex J) merged
+word	1661	g_suffix_utf8		 	suffix word 1662 (J, lex J) merged
+word	1661	prs	n/a	J	suffix word 1662 (J, lex J) merged
+word	1661	g_prs		+J	suffix word 1662 (J, lex J) merged
+word	1661	g_prs_utf8		+י	suffix word 1662 (J, lex J) merged
+word	1661	prs_ps	NA	p1	suffix word 1662 (J, lex J) merged
+word	1661	prs_nu	NA	sg	suffix word 1662 (J, lex J) merged
+word	1661	prs_gn	NA	unknown	suffix word 1662 (J, lex J) merged
+word	1661	suffix_person	NA	p1	suffix word 1662 (J, lex J) merged
+word	1661	suffix_number	NA	sg	suffix word 1662 (J, lex J) merged
+word	1661	suffix_gender	NA	unknown	suffix word 1662 (J, lex J) merged
+word	1662	*	J		merged into word 1661
+word	1664	g_word	L	LJ	suffix word 1665 (J, lex J) merged
+word	1664	g_cons	L	LJ	suffix word 1665 (J, lex J) merged
+word	1664	g_suffix		 	suffix word 1665 (J, lex J) merged
+word	1664	g_suffix_utf8		 	suffix word 1665 (J, lex J) merged
+word	1664	prs	n/a	J	suffix word 1665 (J, lex J) merged
+word	1664	g_prs		+J	suffix word 1665 (J, lex J) merged
+word	1664	g_prs_utf8		+י	suffix word 1665 (J, lex J) merged
+word	1664	prs_ps	NA	p1	suffix word 1665 (J, lex J) merged
+word	1664	prs_nu	NA	sg	suffix word 1665 (J, lex J) merged
+word	1664	prs_gn	NA	unknown	suffix word 1665 (J, lex J) merged
+word	1664	suffix_person	NA	p1	suffix word 1665 (J, lex J) merged
+word	1664	suffix_number	NA	sg	suffix word 1665 (J, lex J) merged
+word	1664	suffix_gender	NA	unknown	suffix word 1665 (J, lex J) merged
+word	1665	*	J		merged into word 1664
+word	1668	g_word	>T	>TJ	suffix word 1669 (J, lex J) merged
+word	1668	g_cons	>T	>TJ	suffix word 1669 (J, lex J) merged
+word	1668	g_suffix		 	suffix word 1669 (J, lex J) merged
+word	1668	g_suffix_utf8		 	suffix word 1669 (J, lex J) merged
+word	1668	prs	n/a	J	suffix word 1669 (J, lex J) merged
+word	1668	g_prs		+J	suffix word 1669 (J, lex J) merged
+word	1668	g_prs_utf8		+י	suffix word 1669 (J, lex J) merged
+word	1668	prs_ps	NA	p1	suffix word 1669 (J, lex J) merged
+word	1668	prs_nu	NA	sg	suffix word 1669 (J, lex J) merged
+word	1668	prs_gn	NA	unknown	suffix word 1669 (J, lex J) merged
+word	1668	suffix_person	NA	p1	suffix word 1669 (J, lex J) merged
+word	1668	suffix_number	NA	sg	suffix word 1669 (J, lex J) merged
+word	1668	suffix_gender	NA	unknown	suffix word 1669 (J, lex J) merged
+word	1669	*	J		merged into word 1668
+word	1674	g_word	>X	>XJ	suffix word 1675 (J, lex J) merged
+word	1674	g_cons	>X	>XJ	suffix word 1675 (J, lex J) merged
+word	1674	g_suffix		 	suffix word 1675 (J, lex J) merged
+word	1674	g_suffix_utf8		 	suffix word 1675 (J, lex J) merged
+word	1674	prs	n/a	J	suffix word 1675 (J, lex J) merged
+word	1674	g_prs		+J	suffix word 1675 (J, lex J) merged
+word	1674	g_prs_utf8		+י	suffix word 1675 (J, lex J) merged
+word	1674	prs_ps	NA	p1	suffix word 1675 (J, lex J) merged
+word	1674	prs_nu	NA	sg	suffix word 1675 (J, lex J) merged
+word	1674	prs_gn	NA	unknown	suffix word 1675 (J, lex J) merged
+word	1674	suffix_person	NA	p1	suffix word 1675 (J, lex J) merged
+word	1674	suffix_number	NA	sg	suffix word 1675 (J, lex J) merged
+word	1674	suffix_gender	NA	unknown	suffix word 1675 (J, lex J) merged
+word	1675	*	J		merged into word 1674
+word	1677	g_word	L	LJ	suffix word 1678 (J, lex J) merged
+word	1677	g_cons	L	LJ	suffix word 1678 (J, lex J) merged
+word	1677	g_suffix		 	suffix word 1678 (J, lex J) merged
+word	1677	g_suffix_utf8		 	suffix word 1678 (J, lex J) merged
+word	1677	prs	n/a	J	suffix word 1678 (J, lex J) merged
+word	1677	g_prs		+J	suffix word 1678 (J, lex J) merged
+word	1677	g_prs_utf8		+י	suffix word 1678 (J, lex J) merged
+word	1677	prs_ps	NA	p1	suffix word 1678 (J, lex J) merged
+word	1677	prs_nu	NA	sg	suffix word 1678 (J, lex J) merged
+word	1677	prs_gn	NA	unknown	suffix word 1678 (J, lex J) merged
+word	1677	suffix_person	NA	p1	suffix word 1678 (J, lex J) merged
+word	1677	suffix_number	NA	sg	suffix word 1678 (J, lex J) merged
+word	1677	suffix_gender	NA	unknown	suffix word 1678 (J, lex J) merged
+word	1678	*	J		merged into word 1677
+word	1688	g_word	BGD	BGDJ	suffix word 1689 (J, lex J) merged
+word	1688	g_cons	BGD	BGDJ	suffix word 1689 (J, lex J) merged
+word	1688	g_suffix		 	suffix word 1689 (J, lex J) merged
+word	1688	g_suffix_utf8		 	suffix word 1689 (J, lex J) merged
+word	1688	prs	n/a	J	suffix word 1689 (J, lex J) merged
+word	1688	g_prs		+J	suffix word 1689 (J, lex J) merged
+word	1688	g_prs_utf8		+י	suffix word 1689 (J, lex J) merged
+word	1688	prs_ps	NA	p1	suffix word 1689 (J, lex J) merged
+word	1688	prs_nu	NA	sg	suffix word 1689 (J, lex J) merged
+word	1688	prs_gn	NA	unknown	suffix word 1689 (J, lex J) merged
+word	1688	suffix_person	NA	p1	suffix word 1689 (J, lex J) merged
+word	1688	suffix_number	NA	sg	suffix word 1689 (J, lex J) merged
+word	1688	suffix_gender	NA	unknown	suffix word 1689 (J, lex J) merged
+word	1689	*	J		merged into word 1688
+word	1699	g_word	<BD	<BDK	suffix word 1700 (K, lex K) merged
+word	1699	g_cons	<BD	<BDK	suffix word 1700 (K, lex K) merged
+word	1699	g_suffix		 	suffix word 1700 (K, lex K) merged
+word	1699	g_suffix_utf8		 	suffix word 1700 (K, lex K) merged
+word	1699	prs	n/a	K	suffix word 1700 (K, lex K) merged
+word	1699	g_prs		+K	suffix word 1700 (K, lex K) merged
+word	1699	g_prs_utf8		+ך	suffix word 1700 (K, lex K) merged
+word	1699	prs_ps	NA	p2	suffix word 1700 (K, lex K) merged
+word	1699	prs_nu	NA	sg	suffix word 1700 (K, lex K) merged
+word	1699	prs_gn	NA	m	suffix word 1700 (K, lex K) merged
+word	1699	suffix_person	NA	p2	suffix word 1700 (K, lex K) merged
+word	1699	suffix_number	NA	sg	suffix word 1700 (K, lex K) merged
+word	1699	suffix_gender	NA	m	suffix word 1700 (K, lex K) merged
+word	1700	*	K		merged into word 1699
+word	1703	g_word	>L	>LW	suffix word 1704 (W, lex W=) merged
+word	1703	g_cons	>L	>LW	suffix word 1704 (W, lex W=) merged
+word	1703	g_suffix		 	suffix word 1704 (W, lex W=) merged
+word	1703	g_suffix_utf8		 	suffix word 1704 (W, lex W=) merged
+word	1703	prs	n/a	W	suffix word 1704 (W, lex W=) merged
+word	1703	g_prs		+W	suffix word 1704 (W, lex W=) merged
+word	1703	g_prs_utf8		+ו	suffix word 1704 (W, lex W=) merged
+word	1703	prs_ps	NA	p3	suffix word 1704 (W, lex W=) merged
+word	1703	prs_nu	NA	sg	suffix word 1704 (W, lex W=) merged
+word	1703	prs_gn	NA	m	suffix word 1704 (W, lex W=) merged
+word	1703	suffix_person	NA	p3	suffix word 1704 (W, lex W=) merged
+word	1703	suffix_number	NA	sg	suffix word 1704 (W, lex W=) merged
+word	1703	suffix_gender	NA	m	suffix word 1704 (W, lex W=) merged
+word	1704	*	W		merged into word 1703
+word	1710	g_word	<BD	<BDK	suffix word 1711 (K, lex K) merged
+word	1710	g_cons	<BD	<BDK	suffix word 1711 (K, lex K) merged
+word	1710	g_suffix		 	suffix word 1711 (K, lex K) merged
+word	1710	g_suffix_utf8		 	suffix word 1711 (K, lex K) merged
+word	1710	prs	n/a	K	suffix word 1711 (K, lex K) merged
+word	1710	g_prs		+K	suffix word 1711 (K, lex K) merged
+word	1710	g_prs_utf8		+ך	suffix word 1711 (K, lex K) merged
+word	1710	prs_ps	NA	p2	suffix word 1711 (K, lex K) merged
+word	1710	prs_nu	NA	sg	suffix word 1711 (K, lex K) merged
+word	1710	prs_gn	NA	m	suffix word 1711 (K, lex K) merged
+word	1710	suffix_person	NA	p2	suffix word 1711 (K, lex K) merged
+word	1710	suffix_number	NA	sg	suffix word 1711 (K, lex K) merged
+word	1710	suffix_gender	NA	m	suffix word 1711 (K, lex K) merged
+word	1711	*	K		merged into word 1710
+word	1714	g_word	TDHM	TDHMNJ	suffix word 1715 (NJ, lex NJ) merged
+word	1714	g_cons	TDHM	TDHMNJ	suffix word 1715 (NJ, lex NJ) merged
+word	1714	g_suffix		 	suffix word 1715 (NJ, lex NJ) merged
+word	1714	g_suffix_utf8		 	suffix word 1715 (NJ, lex NJ) merged
+word	1714	prs	n/a	NJ	suffix word 1715 (NJ, lex NJ) merged
+word	1714	g_prs		+NJ	suffix word 1715 (NJ, lex NJ) merged
+word	1714	g_prs_utf8		+ני	suffix word 1715 (NJ, lex NJ) merged
+word	1714	prs_ps	NA	p1	suffix word 1715 (NJ, lex NJ) merged
+word	1714	prs_nu	NA	sg	suffix word 1715 (NJ, lex NJ) merged
+word	1714	prs_gn	NA	unknown	suffix word 1715 (NJ, lex NJ) merged
+word	1714	suffix_person	NA	p1	suffix word 1715 (NJ, lex NJ) merged
+word	1714	suffix_number	NA	sg	suffix word 1715 (NJ, lex NJ) merged
+word	1714	suffix_gender	NA	unknown	suffix word 1715 (NJ, lex NJ) merged
+word	1715	*	NJ		merged into word 1714
+word	1734	g_word	R<	R<W	suffix word 1735 (W, lex W=) merged
+word	1734	g_cons	R<	R<W	suffix word 1735 (W, lex W=) merged
+word	1734	g_suffix		 	suffix word 1735 (W, lex W=) merged
+word	1734	g_suffix_utf8		 	suffix word 1735 (W, lex W=) merged
+word	1734	prs	n/a	W	suffix word 1735 (W, lex W=) merged
+word	1734	g_prs		+W	suffix word 1735 (W, lex W=) merged
+word	1734	g_prs_utf8		+ו	suffix word 1735 (W, lex W=) merged
+word	1734	prs_ps	NA	p3	suffix word 1735 (W, lex W=) merged
+word	1734	prs_nu	NA	sg	suffix word 1735 (W, lex W=) merged
+word	1734	prs_gn	NA	m	suffix word 1735 (W, lex W=) merged
+word	1734	suffix_person	NA	p3	suffix word 1735 (W, lex W=) merged
+word	1734	suffix_number	NA	sg	suffix word 1735 (W, lex W=) merged
+word	1734	suffix_gender	NA	m	suffix word 1735 (W, lex W=) merged
+word	1735	*	W		merged into word 1734
+word	1749	g_word	R<	R<W	suffix word 1750 (W, lex W=) merged
+word	1749	g_cons	R<	R<W	suffix word 1750 (W, lex W=) merged
+word	1749	g_suffix		 	suffix word 1750 (W, lex W=) merged
+word	1749	g_suffix_utf8		 	suffix word 1750 (W, lex W=) merged
+word	1749	prs	n/a	W	suffix word 1750 (W, lex W=) merged
+word	1749	g_prs		+W	suffix word 1750 (W, lex W=) merged
+word	1749	g_prs_utf8		+ו	suffix word 1750 (W, lex W=) merged
+word	1749	prs_ps	NA	p3	suffix word 1750 (W, lex W=) merged
+word	1749	prs_nu	NA	sg	suffix word 1750 (W, lex W=) merged
+word	1749	prs_gn	NA	m	suffix word 1750 (W, lex W=) merged
+word	1749	suffix_person	NA	p3	suffix word 1750 (W, lex W=) merged
+word	1749	suffix_number	NA	sg	suffix word 1750 (W, lex W=) merged
+word	1749	suffix_gender	NA	m	suffix word 1750 (W, lex W=) merged
+word	1750	*	W		merged into word 1749
+word	1773	g_word	R<	R<W	suffix word 1774 (W, lex W=) merged
+word	1773	g_cons	R<	R<W	suffix word 1774 (W, lex W=) merged
+word	1773	g_suffix		 	suffix word 1774 (W, lex W=) merged
+word	1773	g_suffix_utf8		 	suffix word 1774 (W, lex W=) merged
+word	1773	prs	n/a	W	suffix word 1774 (W, lex W=) merged
+word	1773	g_prs		+W	suffix word 1774 (W, lex W=) merged
+word	1773	g_prs_utf8		+ו	suffix word 1774 (W, lex W=) merged
+word	1773	prs_ps	NA	p3	suffix word 1774 (W, lex W=) merged
+word	1773	prs_nu	NA	sg	suffix word 1774 (W, lex W=) merged
+word	1773	prs_gn	NA	m	suffix word 1774 (W, lex W=) merged
+word	1773	suffix_person	NA	p3	suffix word 1774 (W, lex W=) merged
+word	1773	suffix_number	NA	sg	suffix word 1774 (W, lex W=) merged
+word	1773	suffix_gender	NA	m	suffix word 1774 (W, lex W=) merged
+word	1774	*	W		merged into word 1773
+word	1	lex	>MR=	>MR=/	lex_map: exact
+word	2	lex	=		unidentified letters
+word	2	sp	advb	unknown	unidentified letters
+word	2	pdp	advb	unknown	unidentified letters
+word	3	lex	=		unidentified letters
+word	3	sp	advb	unknown	unidentified letters
+word	3	pdp	advb	unknown	unidentified letters
+word	4	lex	=		unidentified letters
+word	4	sp	advb	unknown	unidentified letters
+word	4	pdp	advb	unknown	unidentified letters
+word	5	lex	=		unidentified letters
+word	5	sp	advb	unknown	unidentified letters
+word	5	pdp	advb	unknown	unidentified letters
+word	6	lex	>MR	>MR[	lex_map: exact
+word	8	lex	JHLJ	JHLJ/	lex_map: new
+word	11	lex	JW<FH	JW<FH/	lex_map: new
+word	13	lex	BRK	BRK[	lex_map: exact
+word	17	lex	JHWH	JHWH/	lex_map: exact
+word	18	lex	CMRWN	CMRWN/	lex_map: exact
+word	21	lex	>CRH	>CRH/	lex_map: exact
+word	23	lex	>MR=	>MR=/	lex_map: exact
+word	24	lex	>MRJW	>MRJW/	lex_map: new
+word	25	lex	>MR	>MR[	lex_map: exact
+word	27	lex	>DWN	>DWN/	lex_map: exact
+word	29	lex	H==	H=	lex_map: base
+word	30	lex	CLWM	CLWM/	lex_map: exact
+word	32	lex	BRK	BRK[	lex_map: exact
+word	35	lex	JHWH	JHWH/	lex_map: exact
+word	36	lex	TJMN	TJMN/	lex_map: exact
+word	39	lex	>CRH	>CRH/	lex_map: exact
+word	41	lex	BRK	BRK[	lex_map: exact
+word	44	lex	CMR	CMR[	lex_map: exact
+word	47	lex	HJH	HJH[	lex_map: exact
+word	48	lex	<M=	<M	lex_map: base
+word	49	lex	>DWN	>DWN/	lex_map: exact
+word	52	lex	JHWH	JHWH/	lex_map: exact
+word	54	lex	TJMN	TJMN/	lex_map: exact
+word	57	lex	>CRH	>CRH/	lex_map: exact
+word	59	lex	KL	KL/	lex_map: exact
+word	61	lex	C>L	C>L[	lex_map: exact
+word	63	lex	>JC	>JC/	lex_map: exact
+word	64	lex	XNN	XNN[	lex_map: exact
+word	68	lex	PTH	PTH[	lex_map: exact
+word	70	lex	NTN	NTN[	lex_map: exact
+word	73	lex	JHWH	JHWH/	lex_map: exact
+word	74	lex	K=	K	lex_map: base
+word	75	lex	LBB	LBB/	lex_map: exact
+word	78	lex	>LJCJB	>LJCJB/	lex_map: exact
+word	81	lex	NTN	NTN[	lex_map: exact
+word	84	lex	KTJ	KTJ/	lex_map: exact
+word	85	lex	JJN	JJN/	lex_map: exact
+word	86	lex	BT=	BT=/	lex_map: exact
+word	87	lex	>XD	>XD/	lex_map: exact
+word	88	lex	HJN	HJN/	lex_map: exact
+word	89	lex	CLC	CLC/	lex_map: exact
+word	91	lex	KTB	KTB[	lex_map: exact
+word	92	lex	CM	CM/	lex_map: exact
+word	94	lex	JWM	JWM/	lex_map: exact
+word	97	lex	<WD	<WD/	lex_map: exact
+word	99	lex	QMX	QMX/	lex_map: exact
+word	101	lex	R>CWN	R>CWN/	lex_map: exact
+word	102	lex	RKB=	RKB[	lex_map: base
+word	103	lex	KR=	KR=/	lex_map: exact
+word	104	lex	>XD	>XD/	lex_map: exact
+word	105	lex	QMX	QMX/	lex_map: exact
+word	107	lex	<FH	<FH[	lex_map: exact
+word	110	lex	LXM	LXM/	lex_map: exact
+word	112	lex	JJN	JJN/	lex_map: exact
+word	114	lex	>GN	>GN/	lex_map: exact
+word	115	lex	NTN	NTN[	lex_map: exact
+word	117	lex	>LJCJB	>LJCJB/	lex_map: exact
+word	120	lex	NTN	NTN[	lex_map: exact
+word	123	lex	KTJ	KTJ/	lex_map: exact
+word	124	lex	BT=	BT=/	lex_map: exact
+word	125	lex	>XD	>XD/	lex_map: exact
+word	126	lex	HJN	HJN/	lex_map: exact
+word	127	lex	CNJM	CNJM/	lex_map: exact
+word	128	lex	JJN	JJN/	lex_map: exact
+word	130	lex	>RB<	>RB</	lex_map: exact
+word	132	lex	JMM	JMM/	lex_map: exact
+word	134	lex	CLC	CLC/	lex_map: exact
+word	135	lex	M>H	M>H/	lex_map: exact
+word	136	lex	LXM	LXM/	lex_map: exact
+word	138	lex	ML>==	ML>=/	lex_map: base
+word	140	lex	XMR=	XMR=/	lex_map: exact
+word	141	lex	JJN	JJN/	lex_map: exact
+word	143	lex	SBB	SBB[	lex_map: exact
+word	144	lex	MXR	MXR/	lex_map: exact
+word	146	lex	>XR==	>XR[	lex_map: base
+word	149	lex	<WD	<WD/	lex_map: exact
+word	150	lex	XMY=	XMY=/	lex_map: exact
+word	152	lex	NTN	NTN[	lex_map: exact
+word	155	lex	BN	BN/	lex_map: exact
+word	157	lex	GMRJHW	GMRJHW/	lex_map: exact
+word	159	lex	NXMJHW	NXMJHW/	lex_map: new
+word	160	lex	CLX	CLX[	lex_map: exact
+word	162	lex	CLWM	CLWM/	lex_map: exact
+word	163	lex	MLKJHW	MLKJHW/	lex_map: exact
+word	164	lex	BRK	BRK[	lex_map: exact
+word	167	lex	JHWH	JHWH/	lex_map: exact
+word	170	lex	NVH	NVH[	lex_map: exact
+word	171	lex	<BD	<BD/	lex_map: exact
+word	173	lex	LB	LB/	lex_map: exact
+word	177	lex	>MR	>MR[	lex_map: exact
+word	179	lex	KTB	KTB[	lex_map: exact
+word	181	lex	>DWN	>DWN/	lex_map: exact
+word	184	lex	KL	KL/	lex_map: exact
+word	186	lex	RYH	RYH[	lex_map: exact
+word	188	lex	>JC	>JC/	lex_map: exact
+word	190	lex	>CJHW	>CJHW/	lex_map: new
+word	191	lex	BW>	BW>[	lex_map: exact
+word	193	lex	>T=	>T==	lex_map: manual
+word	196	lex	>JC	>JC/	lex_map: exact
+word	198	lex	NTN	NTN[	lex_map: exact
+word	202	lex	HN=	HN	lex_map: base
+word	203	lex	JD<	JD<[	lex_map: exact
+word	205	lex	MKTB	MKTB/	lex_map: exact
+word	207	lex	>DWM	>DWM/	lex_map: exact
+word	208	lex	NTN	NTN[	lex_map: exact
+word	211	lex	>DWN	>DWN/	lex_map: exact
+word	214	lex	VRM	VRM/	lex_map: exact
+word	215	lex	JRD	JRD[	lex_map: exact
+word	216	lex	JWM	JWM/	lex_map: exact
+word	218	lex	>CJHW	>CJHW/	lex_map: new
+word	219	lex	LJN	LJN[	lex_map: exact
+word	221	lex	BJT	BJT/	lex_map: exact
+word	226	lex	MKTB	MKTB/	lex_map: exact
+word	227	lex	BQC	BQC[	lex_map: exact
+word	230	lex	NTN	NTN[	lex_map: exact
+word	231	lex	JD<	JD<[	lex_map: exact
+word	232	lex	MLK	MLK/	lex_map: exact
+word	233	lex	JHWDH	JHWDH/	lex_map: exact
+word	235	lex	>JN	>JN/	lex_map: exact
+word	237	lex	JKL	JKL[	lex_map: exact
+word	239	lex	CLX	CLX[	lex_map: exact
+word	241	lex	=		unidentified letters
+word	241	sp	advb	unknown	unidentified letters
+word	241	pdp	advb	unknown	unidentified letters
+word	246	lex	R<H	R<H/	lex_map: exact
+word	248	lex	>DWM	>DWM/	lex_map: exact
+word	250	lex	SPR	SPR/	lex_map: exact
+word	251	lex	BL<M	BL<M/	lex_map: exact
+word	252	lex	BR===	BR===/	lex_map: exact
+word	253	lex	B<WR	B<WR/	lex_map: exact
+word	254	lex	>JC	>JC/	lex_map: exact
+word	255	lex	XZH	XZH[	lex_map: exact
+word	256	lex	>LHJM	>LHJM/	lex_map: exact
+word	259	lex	>TH=	>TH[	lex_map: base
+word	262	lex	>LHJM	>LHJM/	lex_map: exact
+word	265	lex	LJLH	LJLH/	lex_map: exact
+word	267	lex	XZH	XZH[	lex_map: exact
+word	268	lex	MXZH	MXZH/	lex_map: exact
+word	269	lex	K=	K	lex_map: base
+word	270	lex	MF>=	MF>=/	lex_map: exact
+word	271	lex	>L==	>L==/	lex_map: exact
+word	273	lex	>MR	>MR[	lex_map: exact
+word	275	lex	BL<M	BL<M/	lex_map: exact
+word	276	lex	BR===	BR===/	lex_map: exact
+word	277	lex	B<WR	B<WR/	lex_map: exact
+word	279	lex	P<L	P<L[	lex_map: exact
+word	282	lex	>XR>H	>XR>H/	lex_map: new
+word	283	lex	>JC	>JC/	lex_map: exact
+word	285	lex	R>H	R>H[	lex_map: exact
+word	287	lex	CM<	CM<[	lex_map: exact
+word	289	lex	QWM	QWM[	lex_map: exact
+word	290	lex	BL<M	BL<M/	lex_map: exact
+word	292	lex	MXRT	MXRT/	lex_map: exact
+word	293	lex	=		unidentified letters
+word	293	sp	advb	unknown	unidentified letters
+word	293	pdp	advb	unknown	unidentified letters
+word	294	lex	=		unidentified letters
+word	294	sp	advb	unknown	unidentified letters
+word	294	pdp	advb	unknown	unidentified letters
+word	295	lex	JWM	JWM/	lex_map: exact
+word	296	lex	RB	RB/	lex_map: exact
+word	297	lex	=		unidentified letters
+word	297	sp	advb	unknown	unidentified letters
+word	297	pdp	advb	unknown	unidentified letters
+word	300	lex	>KL	>KL[	lex_map: exact
+word	301	lex	LXM	LXM/	lex_map: exact
+word	303	lex	BKH	BKH[	lex_map: exact
+word	304	lex	BKH	BKH[	lex_map: exact
+word	306	lex	<LH	<LH[	lex_map: exact
+word	307	lex	<M	<M/	lex_map: exact
+word	312	lex	>MR	>MR[	lex_map: exact
+word	314	lex	BL<M	BL<M/	lex_map: exact
+word	315	lex	BR===	BR===/	lex_map: exact
+word	316	lex	B<WR	B<WR/	lex_map: exact
+word	318	lex	YWM=	YWM[	lex_map: base
+word	320	lex	BKH	BKH[	lex_map: exact
+word	322	lex	>MR	>MR[	lex_map: exact
+word	325	lex	JCB	JCB[	lex_map: exact
+word	326	lex	XWH	XWH[	lex_map: exact
+word	329	lex	CDJN	CDJN/	lex_map: new
+word	330	lex	P<L	P<L[	lex_map: exact
+word	332	lex	HLK	HLK[	lex_map: exact
+word	333	lex	R>H	R>H[	lex_map: exact
+word	334	lex	P<LH	P<LH/	lex_map: exact
+word	335	lex	>LHJM	>LHJM/	lex_map: exact
+word	336	lex	>LHJM	>LHJM/	lex_map: exact
+word	337	lex	JXD=	JXD[	lex_map: base
+word	339	lex	NYB	NYB[	lex_map: exact
+word	340	lex	CDJN	CDJN/	lex_map: new
+word	341	lex	MW<D	MW<D/	lex_map: exact
+word	343	lex	>MR	>MR[	lex_map: exact
+word	346	lex	CMC	CMC/	lex_map: exact
+word	347	lex	TPR	TPR[	lex_map: exact
+word	348	lex	SKR	SKR[	lex_map: exact
+word	349	lex	CMJM	CMJM/	lex_map: exact
+word	351	lex	<B	<B/	lex_map: exact
+word	353	lex	CM=	CM	lex_map: base
+word	354	lex	XCK	XCK/	lex_map: exact
+word	357	lex	NGH	NGH/	lex_map: exact
+word	358	lex	<WLM	<WLM/	lex_map: exact
+word	361	lex	SKR==	SKR==/	lex_map: new
+word	363	lex	JHB	JHB[	lex_map: exact
+word	364	lex	XTM=	XTM=/	lex_map: new
+word	366	lex	<B	<B/	lex_map: exact
+word	367	lex	XCK	XCK/	lex_map: exact
+word	370	lex	JGH=	JGH=[	lex_map: exact
+word	372	lex	<WLM	<WLM/	lex_map: exact
+word	374	lex	SS<GR	SS<GR/	lex_map: new
+word	375	lex	XRP	XRP[	lex_map: exact
+word	376	lex	NCR	NCR/	lex_map: exact
+word	378	lex	QL==	QWL/	lex_map: manual
+word	379	lex	RXM==	RXM===/	lex_map: new
+word	380	lex	<NH	<NH[	lex_map: exact
+word	381	lex	XSJDH	XSJDH/	lex_map: exact
+word	383	lex	BN	BN/	lex_map: exact
+word	384	lex	NYY=	NYY=/	lex_map: new
+word	386	lex	YDH==	YDH==/	lex_map: new
+word	387	lex	>PRX	>PRX/	lex_map: exact
+word	388	lex	>NPH	>NPH/	lex_map: exact
+word	389	lex	DRWR=	DRWR=/	lex_map: exact
+word	390	lex	CJR	CJR[	lex_map: exact
+word	391	lex	JWN==	JWN==/	lex_map: new
+word	393	lex	YPWR	YPWR/	lex_map: exact
+word	395	lex	KL	KL/	lex_map: exact
+word	396	lex	<WP	<WP/	lex_map: exact
+word	397	lex	CMJM	CMJM/	lex_map: exact
+word	398	lex	MVH	MVH/	lex_map: exact
+word	401	lex	RXL=	RXL/	lex_map: base
+word	402	lex	JBL	JBL[	lex_map: exact
+word	403	lex	XVR	XVR/	lex_map: exact
+word	404	lex	>RNBT	>RNBT/	lex_map: exact
+word	405	lex	>KL	>KL[	lex_map: exact
+word	406	lex	Z>B	Z>B/	lex_map: exact
+word	407	lex	=		unidentified letters
+word	407	sp	advb	unknown	unidentified letters
+word	407	pdp	advb	unknown	unidentified letters
+word	408	lex	CTH	CTH[	lex_map: exact
+word	409	lex	XMR====	XMR====/	lex_map: new
+word	411	lex	QB<===	QB<===/	lex_map: new
+word	412	lex	CM<	CM<[	lex_map: exact
+word	413	lex	MWSR	MWSR/	lex_map: exact
+word	414	lex	GWR====	GWR====/	lex_map: new
+word	415	lex	CW<L	CW<L/	lex_map: exact
+word	417	lex	XKM	XKM/	lex_map: exact
+word	418	lex	QXK	QXK[	lex_map: new
+word	420	lex	<NJ	<NJ/	lex_map: exact
+word	421	lex	RQX	RQX[	lex_map: exact
+word	422	lex	MR=	MR=/	lex_map: exact
+word	424	lex	KHN=	KHN[	lex_map: base
+word	426	lex	NF>	NF>[	lex_map: exact
+word	427	lex	>ZR=	>ZR=/	lex_map: new
+word	428	lex	QWR	QWR/	lex_map: exact
+word	429	lex	XCB	XCB[	lex_map: exact
+word	430	lex	XCB	XCB[	lex_map: exact
+word	432	lex	XCB	XCB[	lex_map: exact
+word	433	lex	XCB	XCB[	lex_map: exact
+word	435	lex	CM<	CM<[	lex_map: exact
+word	436	lex	XRC===	XRC=/	lex_map: base
+word	438	lex	RXWQ	RXWQ/	lex_map: exact
+word	439	lex	SKL	SKL/	lex_map: exact
+word	440	lex	XZH	XZH[	lex_map: exact
+word	441	lex	QQ	QQ/	lex_map: new
+word	442	lex	CGR	CGR/	lex_map: exact
+word	444	lex	<CTR=	<CTR=/	lex_map: new
+word	445	lex	=		unidentified letters
+word	445	sp	advb	unknown	unidentified letters
+word	445	pdp	advb	unknown	unidentified letters
+word	446	lex	NMR	NMR/	lex_map: exact
+word	447	lex	XNJY	XNJY/	lex_map: new
+word	448	lex	QRQ	QRQ[	lex_map: new
+word	449	lex	BN	BN/	lex_map: exact
+word	450	lex	MWC	MWC[	lex_map: exact
+word	451	lex	>ZR=	>ZR=/	lex_map: new
+word	453	lex	<JN	<JN/	lex_map: exact
+word	454	lex	=		unidentified letters
+word	454	sp	advb	unknown	unidentified letters
+word	454	pdp	advb	unknown	unidentified letters
+word	456	lex	CDJN	CDJN/	lex_map: new
+word	457	lex	=		unidentified letters
+word	457	sp	advb	unknown	unidentified letters
+word	457	pdp	advb	unknown	unidentified letters
+word	458	lex	=		unidentified letters
+word	458	sp	advb	unknown	unidentified letters
+word	458	pdp	advb	unknown	unidentified letters
+word	459	lex	<LMH	<LMH/	lex_map: exact
+word	460	lex	RWH	RWH[	lex_map: exact
+word	461	lex	DWD=	DWD=/	lex_map: exact
+word	462	lex	=		unidentified letters
+word	462	sp	advb	unknown	unidentified letters
+word	462	pdp	advb	unknown	unidentified letters
+word	463	lex	=		unidentified letters
+word	463	sp	advb	unknown	unidentified letters
+word	463	pdp	advb	unknown	unidentified letters
+word	466	lex	NQR=	NQR=/	lex_map: new
+word	468	lex	MDWR	MDWR/	lex_map: new
+word	469	lex	KL	KL/	lex_map: exact
+word	470	lex	RVB	RVB/	lex_map: exact
+word	471	lex	RWH	RWH[	lex_map: exact
+word	472	lex	>L==	>L==/	lex_map: exact
+word	473	lex	<BR	<BR[	lex_map: exact
+word	475	lex	BJT	BJT/	lex_map: exact
+word	476	lex	<WLM	<WLM/	lex_map: exact
+word	477	lex	BJT	BJT/	lex_map: exact
+word	478	lex	BJT	BJT/	lex_map: exact
+word	480	lex	<LH	<LH[	lex_map: exact
+word	481	lex	HLK	HLK[	lex_map: exact
+word	484	lex	<LH	<LH[	lex_map: exact
+word	485	lex	XTN=	XTN/	lex_map: base
+word	486	lex	CM=	CM	lex_map: base
+word	487	lex	BJT	BJT/	lex_map: exact
+word	489	lex	RMH===	RMH===/	lex_map: new
+word	491	lex	GDJC	GDJC/	lex_map: exact
+word	493	lex	PXZ==	PXZ/	lex_map: base
+word	494	lex	BN	BN/	lex_map: exact
+word	495	lex	>JC	>JC/	lex_map: exact
+word	498	lex	CWQ	CWQ/	lex_map: exact
+word	499	lex	BN	BN/	lex_map: exact
+word	500	lex	>DM	>DM/	lex_map: exact
+word	501	lex	=		unidentified letters
+word	501	sp	advb	unknown	unidentified letters
+word	501	pdp	advb	unknown	unidentified letters
+word	502	lex	H==	H=	lex_map: base
+word	504	lex	<YH	<YH/	lex_map: exact
+word	508	lex	<WY==	<WY[	lex_map: base
+word	511	lex	MLKH==	MLKH==/	lex_map: new
+word	513	lex	MLK====	MLK====[	lex_map: new
+word	514	lex	CWB	CWB[	lex_map: exact
+word	515	lex	=		unidentified letters
+word	515	sp	advb	unknown	unidentified letters
+word	515	pdp	advb	unknown	unidentified letters
+word	516	lex	=		unidentified letters
+word	516	sp	advb	unknown	unidentified letters
+word	516	pdp	advb	unknown	unidentified letters
+word	517	lex	=		unidentified letters
+word	517	sp	advb	unknown	unidentified letters
+word	517	pdp	advb	unknown	unidentified letters
+word	518	lex	KSH	KSH[	lex_map: exact
+word	519	lex	LBWC	LBWC/	lex_map: exact
+word	520	lex	XD=	XD=/	lex_map: exact
+word	521	lex	HN=	HN	lex_map: base
+word	522	lex	FN>	FN>[	lex_map: exact
+word	523	lex	>NC	>NC[	lex_map: exact
+word	524	lex	HN=	HN	lex_map: base
+word	525	lex	=		unidentified letters
+word	525	sp	advb	unknown	unidentified letters
+word	525	pdp	advb	unknown	unidentified letters
+word	526	lex	FJM	FJM[	lex_map: exact
+word	527	lex	TXT	TXT/	lex_map: exact
+word	528	lex	R>C	R>C/	lex_map: exact
+word	530	lex	CKB	CKB[	lex_map: exact
+word	531	lex	MCKB	MCKB/	lex_map: exact
+word	532	lex	<WLM	<WLM/	lex_map: exact
+word	535	lex	XLQ=======	XLQ=======[	lex_map: new
+word	536	lex	=		unidentified letters
+word	536	sp	advb	unknown	unidentified letters
+word	536	pdp	advb	unknown	unidentified letters
+word	537	lex	>DM	>DM/	lex_map: exact
+word	538	lex	=		unidentified letters
+word	538	sp	advb	unknown	unidentified letters
+word	538	pdp	advb	unknown	unidentified letters
+word	539	lex	=		unidentified letters
+word	539	sp	advb	unknown	unidentified letters
+word	539	pdp	advb	unknown	unidentified letters
+word	540	lex	=		unidentified letters
+word	540	sp	advb	unknown	unidentified letters
+word	540	pdp	advb	unknown	unidentified letters
+word	542	lex	LBB	LBB/	lex_map: exact
+word	544	lex	>NX	>NX[	lex_map: exact
+word	545	lex	NQR=	NQR=/	lex_map: new
+word	547	lex	LBB	LBB/	lex_map: exact
+word	549	lex	>NX	>NX[	lex_map: exact
+word	550	lex	=		unidentified letters
+word	550	sp	advb	unknown	unidentified letters
+word	550	pdp	advb	unknown	unidentified letters
+word	551	lex	CM=	CM	lex_map: base
+word	552	lex	MLK=====	MLK=====/	lex_map: new
+word	553	lex	XZH	XZH[	lex_map: exact
+word	554	lex	XZWT	XZWT/	lex_map: exact
+word	557	lex	JCB	JCB[	lex_map: exact
+word	559	lex	LQX	LQX[	lex_map: exact
+word	560	lex	MWT=	MWT/	lex_map: base
+word	561	lex	<WL===	<WL===/	lex_map: new
+word	562	lex	RXM=	RXM=/	lex_map: exact
+word	564	lex	<WL===	<WL===/	lex_map: new
+word	565	lex	<WL===	<WL===/	lex_map: new
+word	566	lex	=		unidentified letters
+word	566	sp	advb	unknown	unidentified letters
+word	566	pdp	advb	unknown	unidentified letters
+word	567	lex	MWT=	MWT/	lex_map: base
+word	568	lex	CM=	CM	lex_map: base
+word	569	lex	K=	K	lex_map: base
+word	571	lex	RWX	RWX/	lex_map: exact
+word	572	lex	KWN	KWN[	lex_map: exact
+word	573	lex	LBB	LBB/	lex_map: exact
+word	574	lex	NQR=	NQR=/	lex_map: new
+word	575	lex	CHH	CHH[	lex_map: new
+word	577	lex	>TH=	>TH[	lex_map: base
+word	578	lex	=		unidentified letters
+word	578	sp	advb	unknown	unidentified letters
+word	578	pdp	advb	unknown	unidentified letters
+word	580	lex	QY	QY/	lex_map: exact
+word	582	lex	=		unidentified letters
+word	582	sp	advb	unknown	unidentified letters
+word	582	pdp	advb	unknown	unidentified letters
+word	584	lex	ZLP	ZLP[	lex_map: new
+word	585	lex	GDR	GDR/	lex_map: exact
+word	586	lex	=		unidentified letters
+word	586	sp	advb	unknown	unidentified letters
+word	586	pdp	advb	unknown	unidentified letters
+word	587	lex	C>L	C>L[	lex_map: exact
+word	588	lex	MLK	MLK/	lex_map: exact
+word	589	lex	SWS	SWS/	lex_map: exact
+word	592	lex	C>L	C>L[	lex_map: exact
+word	593	lex	=		unidentified letters
+word	593	sp	advb	unknown	unidentified letters
+word	593	pdp	advb	unknown	unidentified letters
+word	594	lex	XZWN	XZWN/	lex_map: exact
+word	595	lex	RXWQ	RXWQ/	lex_map: exact
+word	598	lex	C>L	C>L[	lex_map: exact
+word	602	lex	JD<	JD<[	lex_map: exact
+word	603	lex	SPR	SPR/	lex_map: exact
+word	604	lex	DBR=	DBR=[	lex_map: exact
+word	606	lex	<M	<M/	lex_map: exact
+word	609	lex	LCWN	LCWN/	lex_map: exact
+word	612	lex	MCPV	MCPV/	lex_map: exact
+word	614	lex	MLQH	MLQH/	lex_map: new
+word	615	lex	>MR	>MR[	lex_map: exact
+word	618	lex	CTH	CTH[	lex_map: exact
+word	620	lex	MLK	MLK/	lex_map: exact
+word	621	lex	JHWH	JHWH/	lex_map: exact
+word	622	lex	YB>	YB>/	lex_map: exact
+word	624	lex	>L==	>L==/	lex_map: exact
+word	626	lex	GDWL	GDWL/	lex_map: exact
+word	627	lex	CMR	CMR[	lex_map: exact
+word	629	lex	BRJT	BRJT/	lex_map: exact
+word	632	lex	XSD	XSD/	lex_map: exact
+word	634	lex	>HB	>HB[	lex_map: exact
+word	637	lex	CMR	CMR[	lex_map: exact
+word	638	lex	MYWH	MYWH/	lex_map: exact
+word	642	lex	<WLM	<WLM/	lex_map: exact
+word	646	lex	<WLM	<WLM/	lex_map: exact
+word	648	lex	BRKH	BRKH/	lex_map: exact
+word	650	lex	KL	KL/	lex_map: exact
+word	651	lex	PX	PX/	lex_map: exact
+word	655	lex	R<	R</	lex_map: exact
+word	659	lex	G>LH	G>LH/	lex_map: exact
+word	661	lex	JHWH	JHWH/	lex_map: exact
+word	662	lex	CWB	CWB[	lex_map: exact
+word	665	lex	YWR	YWR/	lex_map: exact
+word	666	lex	BRK	BRK[	lex_map: exact
+word	668	lex	JHWH	JHWH/	lex_map: exact
+word	670	lex	CMR	CMR[	lex_map: exact
+word	672	lex	>WR=	>WR[	lex_map: base
+word	673	lex	JHWH	JHWH/	lex_map: exact
+word	674	lex	PNH	PNH/	lex_map: exact
+word	679	lex	XNN	XNN[	lex_map: exact
+word	681	lex	=		unidentified letters
+word	681	sp	advb	unknown	unidentified letters
+word	681	pdp	advb	unknown	unidentified letters
+word	682	lex	BRK	BRK[	lex_map: exact
+word	685	lex	JHWH	JHWH/	lex_map: exact
+word	687	lex	<ZR	<ZR[	lex_map: exact
+word	690	lex	G<R	G<R[	lex_map: exact
+word	693	lex	R<	R</	lex_map: exact
+word	694	lex	BRK	BRK[	lex_map: exact
+word	696	lex	JHWH	JHWH/	lex_map: exact
+word	697	lex	CMR	CMR[	lex_map: exact
+word	699	lex	>WR=	>WR[	lex_map: base
+word	700	lex	JHWH	JHWH/	lex_map: exact
+word	701	lex	PNH	PNH/	lex_map: exact
+word	706	lex	FJM	FJM[	lex_map: exact
+word	709	lex	CLWM	CLWM/	lex_map: exact
+word	710	lex	<BD	<BD/	lex_map: exact
+word	712	lex	HWC<JHW	HWC<JHW/	lex_map: new
+word	713	lex	CLX	CLX[	lex_map: exact
+word	715	lex	NGD	NGD[	lex_map: exact
+word	717	lex	>DWN	>DWN/	lex_map: exact
+word	719	lex	J>WC	J>WC/	lex_map: new
+word	720	lex	CM<	CM<[	lex_map: exact
+word	721	lex	JHWH	JHWH/	lex_map: exact
+word	723	lex	>DWN	>DWN/	lex_map: exact
+word	725	lex	CMW<H	CMW<H/	lex_map: exact
+word	726	lex	CLWM	CLWM/	lex_map: exact
+word	728	lex	CMW<H	CMW<H/	lex_map: exact
+word	729	lex	VWB	VWB/	lex_map: exact
+word	732	lex	PQX	PQX[	lex_map: exact
+word	735	lex	>ZN	>ZN/	lex_map: exact
+word	736	lex	<BD	<BD/	lex_map: exact
+word	740	lex	SPR	SPR/	lex_map: exact
+word	742	lex	CLX	CLX[	lex_map: exact
+word	744	lex	<BD	<BD/	lex_map: exact
+word	746	lex	>MC	>MC/	lex_map: exact
+word	748	lex	LB	LB/	lex_map: exact
+word	749	lex	<BD	<BD/	lex_map: exact
+word	751	lex	DWH	DWH/	lex_map: exact
+word	754	lex	CLX	CLX[	lex_map: exact
+word	757	lex	<BD	<BD/	lex_map: exact
+word	761	lex	>MR	>MR[	lex_map: exact
+word	762	lex	>DWN	>DWN/	lex_map: exact
+word	765	lex	JD<	JD<[	lex_map: exact
+word	766	lex	QR>	QR>[	lex_map: exact
+word	767	lex	SPR	SPR/	lex_map: exact
+word	768	lex	XJ	XJ/	lex_map: exact
+word	769	lex	JHWH	JHWH/	lex_map: exact
+word	771	lex	NSH	NSH[	lex_map: exact
+word	772	lex	>JC	>JC/	lex_map: exact
+word	774	lex	QR>	QR>[	lex_map: exact
+word	777	lex	SPR	SPR/	lex_map: exact
+word	779	lex	NYX=	NYX=/	lex_map: exact
+word	782	lex	KL	KL/	lex_map: exact
+word	783	lex	SPR	SPR/	lex_map: exact
+word	785	lex	BW>	BW>[	lex_map: exact
+word	789	lex	QR>	QR>[	lex_map: exact
+word	793	lex	<WD	<WD/	lex_map: exact
+word	794	lex	NTN	NTN[	lex_map: exact
+word	797	lex	M>WMH	M>WMH/	lex_map: exact
+word	800	lex	<BD	<BD/	lex_map: exact
+word	802	lex	NGD	NGD[	lex_map: exact
+word	804	lex	>MR	>MR[	lex_map: exact
+word	805	lex	JRD	JRD[	lex_map: exact
+word	806	lex	FR	FR/	lex_map: exact
+word	808	lex	YB>	YB>/	lex_map: exact
+word	809	lex	KNJHW	KNJHW/	lex_map: exact
+word	810	lex	BN	BN/	lex_map: exact
+word	811	lex	>LNTN	>LNTN/	lex_map: exact
+word	813	lex	BW>	BW>[	lex_map: exact
+word	814	lex	MYRJM	MYRJM/	lex_map: exact
+word	817	lex	HWDWJHW	HWDWJHW/	lex_map: exact
+word	818	lex	BN	BN/	lex_map: exact
+word	819	lex	>XJHW	>XJHW/	lex_map: exact
+word	821	lex	>JC	>JC/	lex_map: exact
+word	823	lex	CLX	CLX[	lex_map: exact
+word	825	lex	LQX	LQX[	lex_map: exact
+word	829	lex	SPR	SPR/	lex_map: exact
+word	830	lex	VWBJHW	VWBJHW/	lex_map: exact
+word	831	lex	<BD	<BD/	lex_map: exact
+word	833	lex	MLK	MLK/	lex_map: exact
+word	835	lex	BW>	BW>[	lex_map: exact
+word	837	lex	CLWM=	CLWM==/	lex_map: base
+word	838	lex	BN	BN/	lex_map: exact
+word	839	lex	JDW<	JDW</	lex_map: exact
+word	841	lex	>T=	>T==	lex_map: manual
+word	843	lex	NBJ>	NBJ>/	lex_map: exact
+word	845	lex	>MR	>MR[	lex_map: exact
+word	846	lex	CMR	CMR[	lex_map: exact
+word	847	lex	CLX	CLX[	lex_map: exact
+word	849	lex	<B	<B/	lex_map: exact
+word	852	lex	>DWN	>DWN/	lex_map: exact
+word	854	lex	CM<	CM<[	lex_map: exact
+word	855	lex	JHWH	JHWH/	lex_map: exact
+word	857	lex	>DWN	>DWN/	lex_map: exact
+word	860	lex	K=	K	lex_map: base
+word	862	lex	JWM	JWM/	lex_map: exact
+word	863	lex	CMW<H	CMW<H/	lex_map: exact
+word	864	lex	VWB	VWB/	lex_map: exact
+word	867	lex	K=	K	lex_map: base
+word	868	lex	KL	KL/	lex_map: exact
+word	870	lex	CLX	CLX[	lex_map: exact
+word	871	lex	>DWN	>DWN/	lex_map: exact
+word	874	lex	<FH	<FH[	lex_map: exact
+word	875	lex	<BD	<BD/	lex_map: exact
+word	877	lex	KTB	KTB[	lex_map: exact
+word	880	lex	DLT	DLT/	lex_map: exact
+word	881	lex	K=	K	lex_map: base
+word	882	lex	KL	KL/	lex_map: exact
+word	884	lex	CLX	CLX[	lex_map: exact
+word	889	lex	CLX	CLX[	lex_map: exact
+word	890	lex	>DWN	>DWN/	lex_map: exact
+word	893	lex	DBR	DBR/	lex_map: exact
+word	894	lex	BJT	BJT/	lex_map: exact
+word	896	lex	RPD=	RPD=/	lex_map: new
+word	897	lex	>JN	>JN/	lex_map: exact
+word	898	lex	CM=	CM	lex_map: base
+word	899	lex	>DM	>DM/	lex_map: exact
+word	901	lex	SMKJHW	SMKJHW/	lex_map: exact
+word	902	lex	LQX	LQX[	lex_map: exact
+word	904	lex	CM<JHW	CM<JHW/	lex_map: exact
+word	906	lex	<LH	<LH[	lex_map: exact
+word	909	lex	<JR	<JR/	lex_map: exact
+word	911	lex	<BD	<BD/	lex_map: exact
+word	913	lex	>JN	>JN/	lex_map: exact
+word	915	lex	CLX	CLX[	lex_map: exact
+word	916	lex	CM=	CM	lex_map: base
+word	919	lex	<D=	<D=/	lex_map: exact
+word	921	lex	JWM	JWM/	lex_map: exact
+word	925	lex	TSBH	TSBH/	lex_map: new
+word	927	lex	BQR	BQR/	lex_map: exact
+word	928	lex	BW>	BW>[	lex_map: exact
+word	930	lex	JD<	JD<[	lex_map: exact
+word	933	lex	MF>T	MF>T/	lex_map: exact
+word	934	lex	LKJC	LKJC/	lex_map: exact
+word	936	lex	CMR	CMR[	lex_map: exact
+word	937	lex	K=	K	lex_map: base
+word	938	lex	KL	KL/	lex_map: exact
+word	940	lex	>WT	>WT/	lex_map: exact
+word	942	lex	NTN	NTN[	lex_map: exact
+word	943	lex	>DWN	>DWN/	lex_map: exact
+word	947	lex	R>H	R>H[	lex_map: exact
+word	949	lex	<ZQH	<ZQH/	lex_map: exact
+word	950	lex	CM<	CM<[	lex_map: exact
+word	951	lex	JHWH	JHWH/	lex_map: exact
+word	953	lex	>DWN	>DWN/	lex_map: exact
+word	955	lex	CMW<H	CMW<H/	lex_map: exact
+word	956	lex	CLWM	CLWM/	lex_map: exact
+word	958	lex	VWB	VWB/	lex_map: exact
+word	960	lex	K=	K	lex_map: base
+word	962	lex	JWM	JWM/	lex_map: exact
+word	964	lex	K=	K	lex_map: base
+word	966	lex	JWM	JWM/	lex_map: exact
+word	968	lex	<BD	<BD/	lex_map: exact
+word	970	lex	KLB=	KLB/	lex_map: base
+word	972	lex	CLX	CLX[	lex_map: exact
+word	974	lex	<BD	<BD/	lex_map: exact
+word	978	lex	SPR	SPR/	lex_map: exact
+word	979	lex	K=	K	lex_map: base
+word	981	lex	CWB	CWB[	lex_map: exact
+word	982	lex	<BD	<BD/	lex_map: exact
+word	985	lex	SPR	SPR/	lex_map: exact
+word	987	lex	>DWN	>DWN/	lex_map: exact
+word	989	lex	R>H	R>H[	lex_map: exact
+word	991	lex	JHWH	JHWH/	lex_map: exact
+word	993	lex	QYJR	QYJR/	lex_map: exact
+word	995	lex	VWB	VWB/	lex_map: exact
+word	997	lex	JWM	JWM/	lex_map: exact
+word	998	lex	H==	H=	lex_map: base
+word	1000	lex	<BD	<BD/	lex_map: exact
+word	1002	lex	BW>	BW>[	lex_map: exact
+word	1003	lex	VWBJHW	VWBJHW/	lex_map: exact
+word	1004	lex	ZR<	ZR</	lex_map: exact
+word	1007	lex	MLK	MLK/	lex_map: exact
+word	1009	lex	>DWN	>DWN/	lex_map: exact
+word	1011	lex	J>WC	J>WC/	lex_map: new
+word	1012	lex	R>H	R>H[	lex_map: exact
+word	1013	lex	JHWH	JHWH/	lex_map: exact
+word	1015	lex	>DWN	>DWN/	lex_map: exact
+word	1019	lex	<T	<T/	lex_map: exact
+word	1022	lex	CLWM	CLWM/	lex_map: exact
+word	1024	lex	<BD	<BD/	lex_map: exact
+word	1026	lex	KLB=	KLB/	lex_map: base
+word	1028	lex	CLX	CLX[	lex_map: exact
+word	1029	lex	>DWN	>DWN/	lex_map: exact
+word	1032	lex	SPR	SPR/	lex_map: exact
+word	1034	lex	MLK	MLK/	lex_map: exact
+word	1037	lex	SPR	SPR/	lex_map: exact
+word	1039	lex	FR	FR/	lex_map: exact
+word	1041	lex	>MR	>MR[	lex_map: exact
+word	1042	lex	QR>	QR>[	lex_map: exact
+word	1046	lex	DBR	DBR/	lex_map: exact
+word	1048	lex	FR	FR/	lex_map: exact
+word	1050	lex	VWB	VWB/	lex_map: exact
+word	1052	lex	RPH	RPH[	lex_map: exact
+word	1053	lex	JD	JD/	lex_map: exact
+word	1057	lex	CQV	CQV[	lex_map: exact
+word	1058	lex	JD	JD/	lex_map: exact
+word	1060	lex	>JC	>JC/	lex_map: exact
+word	1061	lex	JD<	JD<[	lex_map: exact
+word	1063	lex	>DWN	>DWN/	lex_map: exact
+word	1065	lex	H==	H=	lex_map: base
+word	1067	lex	KTB	KTB[	lex_map: exact
+word	1071	lex	>MR	>MR[	lex_map: exact
+word	1073	lex	<FH	<FH[	lex_map: exact
+word	1074	lex	K=	K	lex_map: base
+word	1077	lex	CLWM	CLWM/	lex_map: exact
+word	1078	lex	H==	H=	lex_map: base
+word	1081	lex	MLK	MLK/	lex_map: exact
+word	1082	lex	XJ	XJ/	lex_map: exact
+word	1083	lex	JHWH	JHWH/	lex_map: exact
+word	1084	lex	>LHJM	>LHJM/	lex_map: exact
+word	1089	lex	QR>	QR>[	lex_map: exact
+word	1090	lex	<BD	<BD/	lex_map: exact
+word	1094	lex	SPR	SPR/	lex_map: exact
+word	1096	lex	HJH	HJH[	lex_map: exact
+word	1098	lex	<BD	<BD/	lex_map: exact
+word	1100	lex	CLWM	CLWM/	lex_map: exact
+word	1102	lex	MJC<	MJC</	lex_map: exact
+word	1103	lex	BN	BN/	lex_map: exact
+word	1104	lex	KMCJT	KMCJT/	lex_map: new
+word	1105	lex	MLK	MLK/	lex_map: exact
+word	1106	lex	MW>B	MW>B/	lex_map: exact
+word	1108	lex	DJBNJ	DJBNJ/	lex_map: new
+word	1109	lex	>B	>B/	lex_map: exact
+word	1111	lex	MLK=	MLK=[	lex_map: exact
+word	1113	lex	MW>B	MW>B/	lex_map: exact
+word	1114	lex	CLC	CLC/	lex_map: exact
+word	1115	lex	CNH	CNH/	lex_map: exact
+word	1118	lex	MLK=	MLK=[	lex_map: exact
+word	1119	lex	>XR	>XR/	lex_map: exact
+word	1120	lex	>B	>B/	lex_map: exact
+word	1123	lex	<FH	<FH[	lex_map: exact
+word	1125	lex	BMH	BMH/	lex_map: exact
+word	1128	lex	KMWC	KMWC/	lex_map: exact
+word	1130	lex	QRXH=	QRXH=/	lex_map: new
+word	1131	lex	BMH	BMH/	lex_map: exact
+word	1132	lex	JC<=	JC</	lex_map: base
+word	1134	lex	JC<	JC<[	lex_map: exact
+word	1137	lex	KL	KL/	lex_map: exact
+word	1139	lex	MLK	MLK/	lex_map: exact
+word	1142	lex	R>H	R>H[	lex_map: exact
+word	1145	lex	KL	KL/	lex_map: exact
+word	1146	lex	FN>	FN>[	lex_map: exact
+word	1148	lex	<MRJ	<MRJ/	lex_map: exact
+word	1149	lex	MLK	MLK/	lex_map: exact
+word	1150	lex	JFR>L	JFR>L/	lex_map: exact
+word	1152	lex	<NH=	<NH=[	lex_map: exact
+word	1154	lex	MW>B	MW>B/	lex_map: exact
+word	1155	lex	JWM	JWM/	lex_map: exact
+word	1156	lex	RB	RB/	lex_map: exact
+word	1158	lex	>NP	>NP[	lex_map: exact
+word	1159	lex	KMWC	KMWC/	lex_map: exact
+word	1161	lex	>RY	>RY/	lex_map: exact
+word	1164	lex	XLP	XLP[	lex_map: exact
+word	1166	lex	BN	BN/	lex_map: exact
+word	1169	lex	>MR	>MR[	lex_map: exact
+word	1172	lex	<NH=	<NH=[	lex_map: exact
+word	1174	lex	MW>B	MW>B/	lex_map: exact
+word	1176	lex	JWM	JWM/	lex_map: exact
+word	1178	lex	>MR	>MR[	lex_map: exact
+word	1181	lex	R>H	R>H[	lex_map: exact
+word	1186	lex	BJT	BJT/	lex_map: exact
+word	1189	lex	JFR>L	JFR>L/	lex_map: exact
+word	1190	lex	>BD	>BD[	lex_map: exact
+word	1191	lex	>BD	>BD[	lex_map: exact
+word	1192	lex	<WLM	<WLM/	lex_map: exact
+word	1194	lex	JRC	JRC[	lex_map: exact
+word	1195	lex	<MRJ	<MRJ/	lex_map: exact
+word	1197	lex	KL	KL/	lex_map: exact
+word	1198	lex	>RY	>RY/	lex_map: exact
+word	1199	lex	MHDB>	MHDB>/	lex_map: new
+word	1201	lex	JCB	JCB[	lex_map: exact
+word	1204	lex	JWM	JWM/	lex_map: exact
+word	1207	lex	XYJ	XYJ/	lex_map: exact
+word	1208	lex	JWM	JWM/	lex_map: exact
+word	1209	lex	BN	BN/	lex_map: exact
+word	1211	lex	>RB<	>RB</	lex_map: exact
+word	1212	lex	CNH	CNH/	lex_map: exact
+word	1214	lex	CWB	CWB[	lex_map: exact
+word	1216	lex	KMWC	KMWC/	lex_map: exact
+word	1218	lex	JWM	JWM/	lex_map: exact
+word	1221	lex	BNH	BNH[	lex_map: exact
+word	1223	lex	B<LM<N	B<LM<N/	lex_map: new
+word	1225	lex	<FH	<FH[	lex_map: exact
+word	1229	lex	>CWX	>CWX/	lex_map: new
+word	1231	lex	BNH	BNH[	lex_map: exact
+word	1233	lex	QRJTN	QRJTN/	lex_map: new
+word	1235	lex	>JC	>JC/	lex_map: exact
+word	1236	lex	GD	GD==/	lex_map: manual
+word	1237	lex	JCB	JCB[	lex_map: exact
+word	1239	lex	>RY	>RY/	lex_map: exact
+word	1240	lex	<VRWT	<VRWT/	lex_map: exact
+word	1242	lex	<WLM	<WLM/	lex_map: exact
+word	1244	lex	BNH	BNH[	lex_map: exact
+word	1247	lex	MLK	MLK/	lex_map: exact
+word	1248	lex	JFR>L	JFR>L/	lex_map: exact
+word	1250	lex	<VRWT	<VRWT/	lex_map: exact
+word	1252	lex	LXM=	LXM=[	lex_map: exact
+word	1255	lex	QR==	QR==/	lex_map: new
+word	1257	lex	>XZ	>XZ[	lex_map: exact
+word	1260	lex	HRG	HRG[	lex_map: exact
+word	1262	lex	KL	KL/	lex_map: exact
+word	1264	lex	<M	<M/	lex_map: exact
+word	1267	lex	QR==	QR==/	lex_map: new
+word	1268	lex	HJH	HJH[	lex_map: exact
+word	1270	lex	KMWC	KMWC/	lex_map: exact
+word	1273	lex	MW>B	MW>B/	lex_map: exact
+word	1275	lex	CBH	CBH[	lex_map: exact
+word	1277	lex	CM=	CM	lex_map: base
+word	1279	lex	>RJ>L==	>RJ>L/	lex_map: base
+word	1280	lex	DWDH=	DWDH=/	lex_map: new
+word	1282	lex	SXB	SXB[	lex_map: exact
+word	1285	lex	PNH	PNH/	lex_map: exact
+word	1286	lex	KMWC	KMWC/	lex_map: exact
+word	1288	lex	QRJT	QRJT/	lex_map: exact
+word	1290	lex	JCB	JCB[	lex_map: exact
+word	1294	lex	>JC	>JC/	lex_map: exact
+word	1295	lex	CRWN	CRWN/	lex_map: exact
+word	1298	lex	>JC	>JC/	lex_map: exact
+word	1299	lex	MXRT=	MXRT=/	lex_map: new
+word	1301	lex	>MR	>MR[	lex_map: exact
+word	1304	lex	KMWC	KMWC/	lex_map: exact
+word	1305	lex	HLK	HLK[	lex_map: exact
+word	1306	lex	>XZ	>XZ[	lex_map: exact
+word	1308	lex	NBW	NBW/	lex_map: exact
+word	1310	lex	JFR>L	JFR>L/	lex_map: exact
+word	1312	lex	HLK	HLK[	lex_map: exact
+word	1315	lex	LJLH	LJLH/	lex_map: exact
+word	1317	lex	LXM=	LXM=[	lex_map: exact
+word	1321	lex	BQ<	BQ<[	lex_map: exact
+word	1323	lex	CXRT	CXRT/	lex_map: new
+word	1326	lex	YHRJM	YHRJM/	lex_map: exact
+word	1328	lex	>XZ	>XZ[	lex_map: exact
+word	1331	lex	HRG	HRG[	lex_map: exact
+word	1332	lex	KL	KL/	lex_map: exact
+word	1334	lex	CB<	CB</	lex_map: exact
+word	1335	lex	>LP	>LP/	lex_map: exact
+word	1336	lex	GBR	GBR/	lex_map: exact
+word	1338	lex	GR	GR/	lex_map: exact
+word	1340	lex	GBRT	GBRT/	lex_map: exact
+word	1342	lex	GRH===	GRH===/	lex_map: new
+word	1344	lex	RXMH=	RXMH=/	lex_map: exact
+word	1347	lex	<CTR	<CTR/	lex_map: new
+word	1348	lex	KMWC	KMWC/	lex_map: exact
+word	1349	lex	XRM	XRM[	lex_map: exact
+word	1352	lex	LQX	LQX[	lex_map: exact
+word	1354	lex	CM=	CM	lex_map: base
+word	1356	lex	KLJ	KLJ/	lex_map: exact
+word	1357	lex	JHWH	JHWH/	lex_map: exact
+word	1359	lex	SXB	SXB[	lex_map: exact
+word	1360	lex	HM=	HM	lex_map: base
+word	1362	lex	PNH	PNH/	lex_map: exact
+word	1363	lex	KMWC	KMWC/	lex_map: exact
+word	1365	lex	MLK	MLK/	lex_map: exact
+word	1366	lex	JFR>L	JFR>L/	lex_map: exact
+word	1367	lex	BNH	BNH[	lex_map: exact
+word	1369	lex	JHY	JHY/	lex_map: exact
+word	1371	lex	JCB	JCB[	lex_map: exact
+word	1375	lex	LXM=	LXM=[	lex_map: exact
+word	1380	lex	GRC	GRC[	lex_map: exact
+word	1382	lex	KMWC	KMWC/	lex_map: exact
+word	1384	lex	PNH	PNH/	lex_map: exact
+word	1387	lex	LQX	LQX[	lex_map: exact
+word	1389	lex	MW>B	MW>B/	lex_map: exact
+word	1390	lex	M>H	M>H/	lex_map: exact
+word	1391	lex	>JC	>JC/	lex_map: exact
+word	1392	lex	KL	KL/	lex_map: exact
+word	1393	lex	R>C	R>C/	lex_map: exact
+word	1396	lex	NF>	NF>[	lex_map: exact
+word	1399	lex	JHY	JHY/	lex_map: exact
+word	1401	lex	>XZ	>XZ[	lex_map: exact
+word	1404	lex	JSP	JSP[	lex_map: exact
+word	1406	lex	DJBWN	DJBWN/	lex_map: new
+word	1408	lex	BNH	BNH[	lex_map: exact
+word	1409	lex	QRXH=	QRXH=/	lex_map: new
+word	1410	lex	XWMH	XWMH/	lex_map: exact
+word	1412	lex	J<R	J<R/	lex_map: exact
+word	1414	lex	XWMH	XWMH/	lex_map: exact
+word	1416	lex	<PL	<PL/	lex_map: exact
+word	1419	lex	BNH	BNH[	lex_map: exact
+word	1420	lex	C<R	C<R/	lex_map: exact
+word	1424	lex	BNH	BNH[	lex_map: exact
+word	1425	lex	MGDL	MGDL/	lex_map: exact
+word	1429	lex	BNH	BNH[	lex_map: exact
+word	1430	lex	BJT	BJT/	lex_map: exact
+word	1431	lex	MLK	MLK/	lex_map: exact
+word	1434	lex	<FH	<FH[	lex_map: exact
+word	1435	lex	KL>JM	KL>JM/	lex_map: exact
+word	1437	lex	>CWX	>CWX/	lex_map: new
+word	1439	lex	M<JN	M<JN/	lex_map: exact
+word	1441	lex	QRB=	QRB/	lex_map: manual
+word	1443	lex	QR==	QR==/	lex_map: new
+word	1445	lex	BWR	BWR/	lex_map: exact
+word	1446	lex	>JN	>JN/	lex_map: exact
+word	1448	lex	QRB=	QRB/	lex_map: manual
+word	1450	lex	QR==	QR==/	lex_map: new
+word	1453	lex	QRXH=	QRXH=/	lex_map: new
+word	1455	lex	>MR	>MR[	lex_map: exact
+word	1457	lex	KL	KL/	lex_map: exact
+word	1459	lex	<M	<M/	lex_map: exact
+word	1460	lex	<FH	<FH[	lex_map: exact
+word	1463	lex	>JC	>JC/	lex_map: exact
+word	1464	lex	BWR	BWR/	lex_map: exact
+word	1466	lex	BJT	BJT/	lex_map: exact
+word	1470	lex	KRH	KRH[	lex_map: exact
+word	1472	lex	MKRH=	MKRH=/	lex_map: exact
+word	1475	lex	QRXH=	QRXH=/	lex_map: new
+word	1477	lex	>SJR	>SJR/	lex_map: exact
+word	1478	lex	JFR>L	JFR>L/	lex_map: exact
+word	1480	lex	BNH	BNH[	lex_map: exact
+word	1481	lex	<RW<R	<RW<R=/	lex_map: base
+word	1484	lex	<FH	<FH[	lex_map: exact
+word	1486	lex	MSLH	MSLH/	lex_map: exact
+word	1488	lex	>RNWN	>RNWN/	lex_map: exact
+word	1491	lex	BNH	BNH[	lex_map: exact
+word	1492	lex	BJT	BJT/	lex_map: exact
+word	1493	lex	BMH	BMH/	lex_map: exact
+word	1495	lex	HRS	HRS[	lex_map: exact
+word	1498	lex	BNH	BNH[	lex_map: exact
+word	1499	lex	BYR=	BYR=/	lex_map: exact
+word	1501	lex	<J=	<J==/	lex_map: new
+word	1504	lex	>JC	>JC/	lex_map: exact
+word	1505	lex	DJBWN	DJBWN/	lex_map: new
+word	1506	lex	XMC	XMC/	lex_map: exact
+word	1508	lex	KL	KL/	lex_map: exact
+word	1509	lex	DJBWN	DJBWN/	lex_map: new
+word	1510	lex	MCM<T	MCM<T/	lex_map: exact
+word	1513	lex	MLK=	MLK=[	lex_map: exact
+word	1516	lex	M>H	M>H/	lex_map: exact
+word	1519	lex	QR==	QR==/	lex_map: new
+word	1521	lex	JSP	JSP[	lex_map: exact
+word	1524	lex	>RY	>RY/	lex_map: exact
+word	1527	lex	BNH	BNH[	lex_map: exact
+word	1529	lex	MHDB>	MHDB>/	lex_map: new
+word	1531	lex	BJT	BJT/	lex_map: exact
+word	1532	lex	DBLTN	DBLTN/	lex_map: new
+word	1534	lex	BJT	BJT/	lex_map: exact
+word	1535	lex	B<LM<N	B<LM<N/	lex_map: new
+word	1537	lex	NF>	NF>[	lex_map: exact
+word	1538	lex	CM=	CM	lex_map: base
+word	1540	lex	=		unidentified letters
+word	1540	sp	advb	unknown	unidentified letters
+word	1540	pdp	advb	unknown	unidentified letters
+word	1541	lex	=		unidentified letters
+word	1541	sp	advb	unknown	unidentified letters
+word	1541	pdp	advb	unknown	unidentified letters
+word	1543	lex	R<H=	R<H=[	lex_map: exact
+word	1545	lex	Y>N	Y>N/	lex_map: exact
+word	1547	lex	>RY	>RY/	lex_map: exact
+word	1549	lex	XWRNN	XWRNN/	lex_map: new
+word	1550	lex	JCB	JCB[	lex_map: exact
+word	1551	lex	BJT	BJT/	lex_map: exact
+word	1552	lex	DWD	DWD==/	lex_map: base
+word	1553	lex	=		unidentified letters
+word	1553	sp	advb	unknown	unidentified letters
+word	1553	pdp	advb	unknown	unidentified letters
+word	1554	lex	=		unidentified letters
+word	1554	sp	advb	unknown	unidentified letters
+word	1554	pdp	advb	unknown	unidentified letters
+word	1555	lex	=		unidentified letters
+word	1555	sp	advb	unknown	unidentified letters
+word	1555	pdp	advb	unknown	unidentified letters
+word	1557	lex	>MR	>MR[	lex_map: exact
+word	1560	lex	KMWC	KMWC/	lex_map: exact
+word	1561	lex	JRD	JRD[	lex_map: exact
+word	1562	lex	LXM=	LXM=[	lex_map: exact
+word	1564	lex	XWRNN	XWRNN/	lex_map: new
+word	1566	lex	JRD	JRD[	lex_map: exact
+word	1567	lex	=		unidentified letters
+word	1567	sp	advb	unknown	unidentified letters
+word	1567	pdp	advb	unknown	unidentified letters
+word	1568	lex	=		unidentified letters
+word	1568	sp	advb	unknown	unidentified letters
+word	1568	pdp	advb	unknown	unidentified letters
+word	1571	lex	QR==	QR==/	lex_map: new
+word	1573	lex	>XZ	>XZ[	lex_map: exact
+word	1576	lex	CWB	CWB[	lex_map: exact
+word	1579	lex	KMWC	KMWC/	lex_map: exact
+word	1581	lex	JWM	JWM/	lex_map: exact
+word	1585	lex	=		unidentified letters
+word	1585	sp	advb	unknown	unidentified letters
+word	1585	pdp	advb	unknown	unidentified letters
+word	1587	lex	CM=	CM	lex_map: base
+word	1588	lex	=		unidentified letters
+word	1588	sp	advb	unknown	unidentified letters
+word	1588	pdp	advb	unknown	unidentified letters
+word	1589	lex	=		unidentified letters
+word	1589	sp	advb	unknown	unidentified letters
+word	1589	pdp	advb	unknown	unidentified letters
+word	1590	lex	=		unidentified letters
+word	1590	sp	advb	unknown	unidentified letters
+word	1590	pdp	advb	unknown	unidentified letters
+word	1593	lex	CM<	CM<[	lex_map: exact
+word	1594	lex	>DWN	>DWN/	lex_map: exact
+word	1597	lex	FR	FR/	lex_map: exact
+word	1599	lex	DBR	DBR/	lex_map: exact
+word	1600	lex	<BD	<BD/	lex_map: exact
+word	1602	lex	<BD	<BD/	lex_map: exact
+word	1604	lex	QYR	QYR[	lex_map: exact
+word	1605	lex	HJH	HJH[	lex_map: exact
+word	1606	lex	<BD	<BD/	lex_map: exact
+word	1609	lex	XYR	XYR/	lex_map: exact
+word	1610	lex	>SM==	>SM==/	lex_map: new
+word	1612	lex	QYR	QYR[	lex_map: exact
+word	1613	lex	<BD	<BD/	lex_map: exact
+word	1616	lex	KWL	KWL[	lex_map: exact
+word	1618	lex	>SM=	>SM=[	lex_map: new
+word	1619	lex	K=	K	lex_map: base
+word	1620	lex	JWM	JWM/	lex_map: exact
+word	1622	lex	PNH	PNH/	lex_map: exact
+word	1623	lex	CBT	CBT/	lex_map: exact
+word	1624	lex	K=	K	lex_map: base
+word	1626	lex	KWL	KWL[	lex_map: exact
+word	1627	lex	<BD	<BD/	lex_map: exact
+word	1630	lex	QYJR	QYJR/	lex_map: exact
+word	1632	lex	>SM=	>SM=[	lex_map: new
+word	1633	lex	K=	K	lex_map: base
+word	1634	lex	JWM	JWM/	lex_map: exact
+word	1636	lex	BW>	BW>[	lex_map: exact
+word	1637	lex	HWC<JHW	HWC<JHW/	lex_map: new
+word	1638	lex	BN	BN/	lex_map: exact
+word	1639	lex	CBJ=	CBJ=/	lex_map: exact
+word	1641	lex	LQX	LQX[	lex_map: exact
+word	1643	lex	BGD	BGD/	lex_map: exact
+word	1644	lex	<BD	<BD/	lex_map: exact
+word	1646	lex	K=	K	lex_map: base
+word	1648	lex	KWL	KWL[	lex_map: exact
+word	1650	lex	QYJR	QYJR/	lex_map: exact
+word	1653	lex	JWM	JWM/	lex_map: exact
+word	1654	lex	LQX	LQX[	lex_map: exact
+word	1656	lex	BGD	BGD/	lex_map: exact
+word	1657	lex	<BD	<BD/	lex_map: exact
+word	1660	lex	KL	KL/	lex_map: exact
+word	1661	lex	>X	>X/	lex_map: exact
+word	1663	lex	<NH	<NH[	lex_map: exact
+word	1667	lex	QYR	QYR[	lex_map: exact
+word	1668	lex	>T=	>T==	lex_map: manual
+word	1671	lex	XM=	XM=/	lex_map: exact
+word	1673	lex	CMC	CMC/	lex_map: exact
+word	1674	lex	>X	>X/	lex_map: exact
+word	1676	lex	<NH	<NH[	lex_map: exact
+word	1679	lex	>MN=	>MN	lex_map: base
+word	1680	lex	NQH	NQH[	lex_map: exact
+word	1682	lex	>CM	>CM/	lex_map: exact
+word	1685	lex	CWB	CWB[	lex_map: exact
+word	1688	lex	BGD	BGD/	lex_map: exact
+word	1691	lex	ML>	ML>[	lex_map: exact
+word	1694	lex	FR	FR/	lex_map: exact
+word	1696	lex	CWB	CWB[	lex_map: exact
+word	1698	lex	BGD	BGD/	lex_map: exact
+word	1699	lex	<BD	<BD/	lex_map: exact
+word	1702	lex	NTN	NTN[	lex_map: exact
+word	1705	lex	RXM=	RXM=/	lex_map: exact
+word	1707	lex	CWB	CWB[	lex_map: exact
+word	1709	lex	BGD	BGD/	lex_map: exact
+word	1710	lex	<BD	<BD/	lex_map: exact
+word	1714	lex	DHM	DHM[	lex_map: exact
+word	1716	lex	DBR	DBR/	lex_map: exact
+word	1718	lex	NQBH=	NQBH=/	lex_map: new
+word	1721	lex	HJH	HJH[	lex_map: exact
+word	1722	lex	DBR	DBR/	lex_map: exact
+word	1724	lex	NQBH=	NQBH=/	lex_map: new
+word	1726	lex	<WD	<WD/	lex_map: exact
+word	1728	lex	XYB=	XYB=/	lex_map: new
+word	1729	lex	NWP	NWP[	lex_map: exact
+word	1731	lex	GRZN	GRZN/	lex_map: exact
+word	1732	lex	>JC	>JC/	lex_map: exact
+word	1734	lex	R<=	R<=/	lex_map: exact
+word	1738	lex	<WD	<WD/	lex_map: exact
+word	1739	lex	CLC	CLC/	lex_map: exact
+word	1740	lex	>MH	>MH/	lex_map: exact
+word	1742	lex	NQB	NQB[	lex_map: exact
+word	1744	lex	CM<	CM<[	lex_map: exact
+word	1745	lex	QWL	QWL/	lex_map: exact
+word	1746	lex	>JC	>JC/	lex_map: exact
+word	1747	lex	QR>	QR>[	lex_map: exact
+word	1749	lex	R<=	R<=/	lex_map: exact
+word	1752	lex	HJH	HJH[	lex_map: exact
+word	1753	lex	ZDH	ZDH/	lex_map: new
+word	1756	lex	YWR	YWR/	lex_map: exact
+word	1758	lex	JMJN	JMJN/	lex_map: exact
+word	1761	lex	FM>L	FM>L/	lex_map: exact
+word	1764	lex	JWM	JWM/	lex_map: exact
+word	1766	lex	NQBH=	NQBH=/	lex_map: new
+word	1767	lex	NKH	NKH[	lex_map: exact
+word	1769	lex	XYB=	XYB=/	lex_map: new
+word	1770	lex	>JC	>JC/	lex_map: exact
+word	1772	lex	QRH	QRH[	lex_map: exact
+word	1773	lex	R<=	R<=/	lex_map: exact
+word	1775	lex	GRZN	GRZN/	lex_map: exact
+word	1777	lex	GRZN	GRZN/	lex_map: exact
+word	1779	lex	HLK	HLK[	lex_map: exact
+word	1781	lex	MJM	MJM/	lex_map: exact
+word	1784	lex	MWY>	MWY>/	lex_map: exact
+word	1787	lex	BRKH=	BRKH=/	lex_map: exact
+word	1789	lex	M>H	M>H/	lex_map: exact
+word	1791	lex	>LP	>LP/	lex_map: exact
+word	1792	lex	>MH	>MH/	lex_map: exact
+word	1794	lex	M>H	M>H/	lex_map: exact
+word	1795	lex	>MH	>MH/	lex_map: exact
+word	1796	lex	HJH	HJH[	lex_map: exact
+word	1797	lex	GBH==	GBH=/	lex_map: manual
+word	1799	lex	YWR	YWR/	lex_map: exact
+word	1801	lex	R>C	R>C/	lex_map: exact
+word	1803	lex	XYB=	XYB=/	lex_map: new
+word	5	g_cons_utf8	כ	ך	final form only at the end of a graphical word
+word	5	g_word_utf8	כ	ך	final form only at the end of a graphical word
+word	462	g_cons_utf8	כ	ך	final form only at the end of a graphical word
+word	462	g_word_utf8	כ	ך	final form only at the end of a graphical word
+word	515	g_cons_utf8	נ	ן	final form only at the end of a graphical word
+word	515	g_word_utf8	נ	ן	final form only at the end of a graphical word
+word	516	g_cons_utf8	מ	ם	final form only at the end of a graphical word
+word	516	g_word_utf8	מ	ם	final form only at the end of a graphical word
+object	71961	*	phrase PPrP Objc NA		consisted only of suffix words
+object	71960	function	Pred	PreO	Objc suffix of word 32 merged into this phrase
+object	71964	*	phrase PPrP Objc NA		consisted only of suffix words
+object	71963	function	Pred	PreO	Objc suffix of word 41 merged into this phrase
+object	71967	*	phrase PPrP Objc NA		consisted only of suffix words
+object	71966	function	Pred	PreO	Objc suffix of word 44 merged into this phrase
+object	72029	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72028	function	Pred	PreO	Objc suffix of word 164 merged into this phrase
+object	72059	*	phrase PPrP Objc Resu		consisted only of suffix words
+object	72058	function	Pred	PreO	Objc suffix of word 208 merged into this phrase (rela Resu of the suffix phrase is lost)
+object	72144	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72143	function	Pred	PreO	Objc suffix of word 326 merged into this phrase
+object	72347	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72346	function	Pred	PreO	Objc suffix of word 598 merged into this phrase
+object	72365	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72364	function	PreC	PtcO	Objc suffix of word 634 merged into this phrase
+object	72377	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72376	function	Pred	PreO	Objc suffix of word 662 merged into this phrase
+object	72381	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72380	function	Pred	PreO	Objc suffix of word 666 merged into this phrase
+object	72385	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72384	function	Pred	PreO	Objc suffix of word 670 merged into this phrase
+object	72392	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72391	function	Pred	PreO	Objc suffix of word 679 merged into this phrase
+object	72404	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72403	function	Pred	PreO	Objc suffix of word 694 merged into this phrase
+object	72407	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72406	function	Pred	PreO	Objc suffix of word 697 merged into this phrase
+object	72438	*	phrase PPrP Subj NA		consisted only of suffix words
+object	72437	function	Pred	PreS	Subj suffix of word 754 merged into this phrase
+object	72469	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72468	function	Pred	PreO	Objc suffix of word 794 merged into this phrase
+object	72493	*	phrase PPrP Objc Resu		consisted only of suffix words
+object	72492	function	Pred	PreO	Objc suffix of word 847 merged into this phrase (rela Resu of the suffix phrase is lost)
+object	72527	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72526	function	Pred	PreO	Objc suffix of word 902 merged into this phrase
+object	72531	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72530	function	Pred	PreO	Objc suffix of word 906 merged into this phrase
+object	72575	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72574	function	Pred	PreO	Objc suffix of word 989 merged into this phrase
+object	72654	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72653	function	Pred	PreO	Objc suffix of word 1134 merged into this phrase
+object	72659	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72658	function	Pred	PreO	Objc suffix of word 1142 merged into this phrase
+object	72673	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72672	function	Pred	PreO	Objc suffix of word 1164 merged into this phrase
+object	72701	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72700	function	Pred	PreO	Objc suffix of word 1214 merged into this phrase
+object	72729	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72728	function	Pred	PreO	Objc suffix of word 1257 merged into this phrase
+object	72741	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72740	function	Pred	PreO	Objc suffix of word 1282 merged into this phrase
+object	72767	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72766	function	Pred	PreO	Objc suffix of word 1328 merged into this phrase
+object	72776	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72775	function	Pred	PreO	Objc suffix of word 1349 merged into this phrase
+object	72793	*	phrase PPrP Subj NA		consisted only of suffix words
+object	72792	function	Pred	PreS	Subj suffix of word 1375 merged into this phrase
+object	72797	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72796	function	Pred	PreO	Objc suffix of word 1380 merged into this phrase
+object	72806	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72805	function	Pred	PreO	Objc suffix of word 1396 merged into this phrase
+object	72810	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72809	function	Pred	PreO	Objc suffix of word 1401 merged into this phrase
+object	72917	*	phrase PPrP Objc NA		consisted only of suffix words
+object	72916	function	Pred	PreO	Objc suffix of word 1573 merged into this phrase
+object	73002	*	phrase PPrP Objc NA		consisted only of suffix words
+object	73001	function	Pred	PreO	Objc suffix of word 1714 merged into this phrase
+object	95165	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95168	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95171	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95234	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95264	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95350	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95555	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95573	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95586	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95590	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95594	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95601	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95613	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95616	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95649	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95680	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95711	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95746	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95750	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95794	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95876	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95881	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95895	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95926	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95954	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95966	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	95992	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	96002	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	96019	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	96023	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	96033	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	96037	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	96147	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	96234	*	phrase_atom PPrP  NA		consisted only of suffix words
+object	129486	*	subphrase   rec		consisted only of suffix words
+object	129491	*	subphrase   rec		consisted only of suffix words
+object	129496	*	subphrase   rec		consisted only of suffix words
+object	129499	*	subphrase   rec		consisted only of suffix words
+object	129504	*	subphrase   rec		consisted only of suffix words
+object	129507	*	subphrase   rec		consisted only of suffix words
+object	129549	*	subphrase   rec		consisted only of suffix words
+object	129555	*	subphrase   rec		consisted only of suffix words
+object	129557	*	subphrase   rec		consisted only of suffix words
+object	129559	*	subphrase   rec		consisted only of suffix words
+object	129563	*	subphrase   rec		consisted only of suffix words
+object	129565	*	subphrase   rec		consisted only of suffix words
+object	129569	*	subphrase   rec		consisted only of suffix words
+object	129585	*	subphrase   rec		consisted only of suffix words
+object	129633	*	subphrase   rec		consisted only of suffix words
+object	129636	*	subphrase   rec		consisted only of suffix words
+object	129639	*	subphrase   rec		consisted only of suffix words
+object	129641	*	subphrase   rec		consisted only of suffix words
+object	129643	*	subphrase   rec		consisted only of suffix words
+object	129649	*	subphrase   rec		consisted only of suffix words
+object	129651	*	subphrase   rec		consisted only of suffix words
+object	129655	*	subphrase   rec		consisted only of suffix words
+object	129667	*	subphrase   rec		consisted only of suffix words
+object	129675	*	subphrase   rec		consisted only of suffix words
+object	129677	*	subphrase   rec		consisted only of suffix words
+object	129679	*	subphrase   rec		consisted only of suffix words
+object	129681	*	subphrase   rec		consisted only of suffix words
+object	129683	*	subphrase   rec		consisted only of suffix words
+object	129692	*	subphrase   rec		consisted only of suffix words
+object	129695	*	subphrase   rec		consisted only of suffix words
+object	129698	*	subphrase   rec		consisted only of suffix words
+object	129701	*	subphrase   rec		consisted only of suffix words
+object	129703	*	subphrase   rec		consisted only of suffix words
+object	129707	*	subphrase   rec		consisted only of suffix words
+object	129715	*	subphrase   rec		consisted only of suffix words
+object	129723	*	subphrase   rec		consisted only of suffix words
+object	129725	*	subphrase   rec		consisted only of suffix words
+object	129727	*	subphrase   rec		consisted only of suffix words
+object	129731	*	subphrase   rec		consisted only of suffix words
+object	129733	*	subphrase   rec		consisted only of suffix words
+object	129735	*	subphrase   rec		consisted only of suffix words
+object	129741	*	subphrase   rec		consisted only of suffix words
+object	129743	*	subphrase   rec		consisted only of suffix words
+object	129751	*	subphrase   rec		consisted only of suffix words
+object	129753	*	subphrase   rec		consisted only of suffix words
+object	129765	*	subphrase   rec		consisted only of suffix words
+object	129767	*	subphrase   rec		consisted only of suffix words
+object	129769	*	subphrase   rec		consisted only of suffix words
+object	129771	*	subphrase   rec		consisted only of suffix words
+object	129773	*	subphrase   rec		consisted only of suffix words
+object	129779	*	subphrase   rec		consisted only of suffix words
+object	129781	*	subphrase   rec		consisted only of suffix words
+object	129785	*	subphrase   rec		consisted only of suffix words
+object	129787	*	subphrase   rec		consisted only of suffix words
+object	129797	*	subphrase   rec		consisted only of suffix words
+object	129801	*	subphrase   rec		consisted only of suffix words
+object	129803	*	subphrase   rec		consisted only of suffix words
+object	129805	*	subphrase   rec		consisted only of suffix words
+object	129807	*	subphrase   rec		consisted only of suffix words
+object	129817	*	subphrase   rec		consisted only of suffix words
+object	129821	*	subphrase   rec		consisted only of suffix words
+object	129830	*	subphrase   rec		consisted only of suffix words
+object	129837	*	subphrase   rec		consisted only of suffix words
+object	129839	*	subphrase   rec		consisted only of suffix words
+object	129843	*	subphrase   rec		consisted only of suffix words
+object	129846	*	subphrase   rec		consisted only of suffix words
+object	129853	*	subphrase   rec		consisted only of suffix words
+object	129857	*	subphrase   rec		consisted only of suffix words
+object	129863	*	subphrase   rec		consisted only of suffix words
+object	129887	*	subphrase   rec		consisted only of suffix words
+object	129907	*	subphrase   rec		consisted only of suffix words
+object	129912	*	subphrase   rec		consisted only of suffix words
+object	129921	*	subphrase   rec		consisted only of suffix words
+object	129923	*	subphrase   rec		consisted only of suffix words
+object	129935	*	subphrase   rec		consisted only of suffix words
+object	129959	*	subphrase   rec		consisted only of suffix words
+object	129961	*	subphrase   rec		consisted only of suffix words
+object	129964	*	subphrase   rec		consisted only of suffix words
+object	129967	*	subphrase   rec		consisted only of suffix words
+object	129969	*	subphrase   rec		consisted only of suffix words
+object	129973	*	subphrase   rec		consisted only of suffix words
+object	129977	*	subphrase   rec		consisted only of suffix words
+object	129982	*	subphrase   rec		consisted only of suffix words
+object	129985	*	subphrase   rec		consisted only of suffix words
+object	129990	*	subphrase   rec		consisted only of suffix words
+object	129994	*	subphrase   rec		consisted only of suffix words
+object	129999	*	subphrase   rec		consisted only of suffix words
+object	130001	*	subphrase   rec		consisted only of suffix words
+object	130004	*	subphrase   rec		consisted only of suffix words
+object	130008	*	subphrase   rec		consisted only of suffix words
+object	134385	*	subphrase   rec		consisted only of suffix words
+object	134391	*	subphrase   rec		consisted only of suffix words
+object	134397	*	subphrase   rec		consisted only of suffix words

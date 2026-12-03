@@ -1,0 +1,5 @@
+# Silwan, tomb 35, the text on the side room. Aḥituv, Echoes from the Past, p. 47.
+# Not in etcbc/extrabiblical: the letters are Aḥituv's; the last letter is restored after his
+# pointed text.
+@page 47
+1	XDR? B?KTP HY?R[X]

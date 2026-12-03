@@ -1,0 +1,100 @@
+apiVersion: 3
+dataDisplay:
+  exampleSection: <code>Lachish 3</code>
+  exampleSectionHtml: <code>Arad, Arad 24, 13</code>
+  excludedFeatures:
+  - g_nme
+  - g_nme_utf8
+  - g_pfm
+  - g_pfm_utf8
+  - g_uvf
+  - g_uvf_utf8
+  - g_vbe
+  - g_vbe_utf8
+  - g_vbs
+  - g_vbs_utf8
+  - g_prs
+  - g_prs_utf8
+  - suffix_person
+  - suffix_number
+  - suffix_gender
+  - functional_parent
+  - distributional_parent
+  - mother_object_type
+  - dist
+  - dist_unit
+  - is_root
+  - kind
+  - languageISO
+  - src_book
+  - src_chapter
+  noneValues:
+  - absent
+  - n/a
+  - none
+  - unknown
+  - null
+  - NA
+  textFormats:
+    text-orig-full:
+      style: orig
+    text-orig-plain:
+      style: orig
+    lex-orig-full:
+      style: orig
+    text-trans-full:
+      style: trans
+    text-trans-plain:
+      style: trans
+    lex-trans-full:
+      style: trans
+docs:
+  docBase: '{docRoot}/{org}/{repo}/blob/main/docs'
+  docExt: '.md'
+  docPage: about
+  docRoot: https://github.com
+  featureBase: '{docBase}/feature_documentation.md'
+  featurePage: feature_documentation
+interfaceDefaults: {}
+provenanceSpec:
+  corpus: Inscriptions - Northwest Semitic inscriptions in Text-Fabric (CACCHT)
+  org: MartijnNaaijer
+  repo: inscriptions
+  version: 0.1.0
+writing: hbo
+typeDisplay:
+  site:
+    featuresBare: site
+    label: '{site}'
+    template: '{site}'
+  inscription:
+    features: object language date ahituv_page ref_kai annotation
+    label: '{inscription}'
+    template: '{inscription}'
+  line:
+    label: '{line}'
+    template: '{line}'
+    verselike: true
+  verse:
+    hidden: true
+  half_verse:
+    hidden: true
+  sentence:
+    label: '{number}'
+  sentence_atom:
+    hidden: true
+  clause:
+    label: '{typ} {rela}'
+  clause_atom:
+    hidden: true
+  phrase:
+    label: '{typ} {function}'
+  phrase_atom:
+    hidden: true
+  subphrase:
+    hidden: true
+  word:
+    features: lex gloss sp pdp vs vt ps nu gn st prs
+    featuresBare: gloss
+  sign:
+    features: type unc rec cor sup

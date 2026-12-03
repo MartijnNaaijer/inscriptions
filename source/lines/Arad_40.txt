@@ -1,0 +1,19 @@
+# Arad ostracon 40. Aḥituv, Echoes from the Past, p. 142.
+@page 142
+# Line 8: the diplomatic text ends at ואיש without a bracket; the pointed text restores
+# [לא נתן ל] after it, so a gap is written at the end of the line.
+1	BNKM. GM?R[...] WNX
+2	MJHW. CLX [...]
+3	MLKJHW B?RK?TK [...]H?
+4	W<T. HVH [...]B?D?K [...]B?H
+5	>L. >CR >M?[...]J?
+6	>L >D?NJ [...]
+7	YH. H>JC [...]
+8	>. M>TK. W>JC? [...]
+9	HM. WHN. JD<TH [...]
+10	>DM. NTTM L>DN[...]
+11	RD JM. W[...]C?[...]W. LN [...]
+12	WH>. HMK?TB?. BQC [...]
+13	J. JD<. MLK?. JHWD[...]
+14	NNW. JKLM. LCLX. >T H[...]
+15	>T HR<H. >C[...] >D?[...]

@@ -1,0 +1,156 @@
+@node
+@license=Creative Commons Attribution-NonCommercial 4.0 International License
+@licenseUrl=https://creativecommons.org/licenses/by-nc/4.0/
+@name=inscriptions
+@project=CACCHT, based on work done in the SynVar project at the ETCBC (2013-2017)
+@source=etcbc/extrabiblical version 0.2 (ETCBC, MQL by Constantijn Sikkel); converted to TF by Martijn Naaijer and Dirk Roorda
+@title=Northwest Semitic inscriptions: Hebrew, Moabite and Deir Alla
+@valueType=str
+@version=0.1.0
+@writtenBy=Text-Fabric
+@dateWritten=2026-12-03T15:55:03+00:00Z
+
+5885	SILOAM 1,1
+HINNOM 1,1
+HINNOM 2,1
+LACH 03,01
+LACH 04,01
+LACH 05,01
+LACH 06,01
+ARAD 01,01
+ARAD 02,01
+ARAD 40,01
+MESHAS 1,1
+AJRUD18,01
+AJRUD19,01
+AJRUD20,01
+MESA 01,01
+MESA 01,02
+MESA 01,03
+MESA 01,04
+MESA 01,05
+MESA 01,06
+MESA 01,07
+MESA 01,08
+MESA 01,09
+MESA 01,10
+MESA 01,11
+MESA 01,12
+MESA 01,13
+MESA 01,14
+MESA 01,15
+MESA 01,16
+MESA 01,17
+MESA 01,18
+MESA 01,19
+MESA 01,20
+MESA 01,21
+MESA 01,22
+MESA 01,23
+MESA 01,24
+MESA 01,25
+MESA 01,26
+MESA 01,27
+MESA 01,28
+MESA 01,29
+MESA 01,30
+MESA 01,31
+MESA 01,32
+MESA 01,33
+MESA 01,34
+MESA 01,35
+MESA 01,36
+MESA 01,37
+MESA 01,38
+MESA 01,39
+BEOR 01,01
+BEOR 01,02
+BEOR 01,03
+BEOR 01,04
+BEOR 01,05
+BEOR 01,06
+BEOR 01,07
+BEOR 01,08
+BEOR 01,09
+BEOR 01,10
+BEOR 01,11
+BEOR 02,01
+BEOR 02,02
+BEOR 02,03
+BEOR 02,04
+BEOR 02,05
+BEOR 02,06
+BEOR 02,07
+BEOR 02,08
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A

@@ -1,0 +1,13 @@
+# The Gezer tablet. Aḥituv, Echoes from the Past, pp. 252-253.
+# Not in etcbc/extrabiblical: the letters are Aḥituv's. Line 8 (the scribe's name, written
+# vertically) is restored after his pointed text.
+@page 252
+1	JRXW >SP JRXW Z-
+2	R< JRXW LQC
+3	JRX <YD PCT
+4	JRX QYR F<RM
+5	JRX QYR WKL
+6	JRXW ZMR
+@page 253
+7	JRX QY
+8	>BJ[W]

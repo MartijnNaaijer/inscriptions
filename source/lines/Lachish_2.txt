@@ -1,0 +1,10 @@
+# Lachish ostracon 2. Aḥituv, Echoes from the Past, p. 60.
+# Not in etcbc/extrabiblical: the letters are Aḥituv's. Line 5-6: [<] and [DN] are restored after
+# Aḥituv's pointed text.
+@page 60
+1	>L >DNJ. J>WC JCM<.
+2	JHWH >T >DNJ. CM<T CL-
+3	M. <T. KJM <T KJM MJ. <BD-
+4	K KLB KJ. ZKR. >DNJ. >T.
+5	[<]BDH. JBKR. JHWH >T >-
+6	[DN]J DBR. >CR L>. JD<TH

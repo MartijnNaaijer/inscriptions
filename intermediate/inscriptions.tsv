@@ -1,0 +1,25 @@
+src_book	src_chapter	site	inscription	object	language	languageISO	ref_kai	ahituv_page	date	annotation	first_word	last_word
+Siloam	1	Jerusalem	Siloam	tunnel wall	Hebrew	hbo	189	22	reign of Hezekiah, c. 700 BCE	syntax	1716	1803
+		Jerusalem	Royal Steward I	tomb façade	Hebrew	hbo	191B	44	c. 700 BCE (age of Hezekiah)	morphology	20001	20026
+		Jerusalem	Royal Steward II	tomb wall	Hebrew	hbo	191A	47	c. 700 BCE (age of Hezekiah)	morphology	20027	20031
+Ketef_Hinnom	1	Jerusalem	Ketef Hinnom I	silver amulet	Hebrew	hbo		50	second half of the 7th century BCE	syntax	621	680
+Ketef_Hinnom	2	Jerusalem	Ketef Hinnom II	silver amulet	Hebrew	hbo		55	second half of the 7th century BCE	syntax	681	709
+		Lachish	Lachish 2	ostracon	Hebrew	hbo	192	60	early 6th century BCE (Stratum II, destroyed 586 BCE)	morphology	20032	20064
+Lachish	3	Lachish	Lachish 3	ostracon	Hebrew	hbo	193	62	early 6th century BCE (Stratum II, destroyed 586 BCE)	syntax	710	853
+Lachish	4	Lachish	Lachish 4	ostracon	Hebrew	hbo	194	70	early 6th century BCE (Stratum II, destroyed 586 BCE)	syntax	854	949
+Lachish	5	Lachish	Lachish 5	ostracon	Hebrew	hbo	195	77	early 6th century BCE (Stratum II, destroyed 586 BCE)	syntax	950	1007
+Lachish	6	Lachish	Lachish 6	ostracon	Hebrew	hbo	196	80	early 6th century BCE (Stratum II, destroyed 586 BCE)	syntax	1008	1100
+Arad	1	Arad	Arad 1	ostracon	Hebrew	hbo		92	end of the 7th or early 6th century BCE (Stratum VI)	syntax	77	115
+Arad	2	Arad	Arad 2	ostracon	Hebrew	hbo		96	end of the 7th or early 6th century BCE (Stratum VI)	syntax	116	154
+		Arad	Arad 21	ostracon	Hebrew	hbo		123	end of the 7th or early 6th century BCE	morphology	20065	20099
+		Arad	Arad 24	ostracon	Hebrew	hbo		126	end of the 7th or early 6th century BCE (Stratum VI)	morphology	20100	20164
+Arad	40	Arad	Arad 40	ostracon	Hebrew	hbo		142	end of the 8th century BCE (Stratum VIII, after Aharoni); Aḥituv allows a later date	syntax	155	248
+Mesad_Hashavyahu	1	Mesad Hashavyahu	Mesad Hashavyahu	ostracon	Hebrew	hbo	200	159	last quarter of the 7th century BCE	syntax	1593	1715
+		Khirbet el-Qom	Khirbet el-Qom 3	pillar in a burial cave	Hebrew	hbo		221		morphology	20165	20188
+		Gezer	Gezer	limestone tablet	Hebrew	hbo	182	252	10th century BCE	morphology	20189	20209
+Kuntillet_Ajrud	18	Kuntillet ʿAjrud	Kuntillet ʿAjrud Pithos 1	pithos	Hebrew	hbo		315	c. 800 BCE	syntax	1	22
+Kuntillet_Ajrud	19	Kuntillet ʿAjrud	Kuntillet ʿAjrud Pithos 2a	pithos	Hebrew	hbo		320	c. 800 BCE	syntax	23	50
+Kuntillet_Ajrud	20	Kuntillet ʿAjrud	Kuntillet ʿAjrud Pithos 2b	pithos	Hebrew	hbo		318	c. 800 BCE	syntax	51	76
+Mesha_Stela	1	Dhiban	Mesha	stela	Moabite	obm	181	392	second half of the 9th century BCE (after the death of Ahab, 853 BCE)	syntax	1101	1592
+Balaam	1	Deir ʿAlla	Deir ʿAlla I	plaster	Deir Alla		312	435	first half of the 8th century BCE	syntax	249	453
+Balaam	2	Deir ʿAlla	Deir ʿAlla II	plaster	Deir Alla		312	454	first half of the 8th century BCE	syntax	454	620

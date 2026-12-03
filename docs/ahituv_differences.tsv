@@ -1,0 +1,23 @@
+inscription	line	kind	what	context_0.2	decision	note
+Siloam	3	letter	0.2 <, Aḥituv M	RMJMNW|<|DFM>LW	0.2 kept	0.2 W<D (ועד), Aḥituv WM[...]; reading difference
+Ketef Hinnom II	8	only_0.2	J	CMRKJ>|J|RJHWHP	0.2 kept	0.2 J>JR, Aḥituv J>R (יאר); reading difference
+Lachish 4	8	letter	0.2 D, Aḥituv W	MH>TH<|D|HJMKJ>	0.2 kept	0.2 <D (עד), Aḥituv <W[D] (עוד); reading difference
+Lachish 6	11	only_ahituv	W	MHLMLK|X|JJHWH>	0.2 kept	single letters in a broken line that 0.2 leaves out
+Lachish 6	11	only_ahituv	D	MHLMLK|X|JJHWH>	0.2 kept	single letters in a broken line that 0.2 leaves out
+Lachish 6	12	only_ahituv	>	MHLMLK|X|JJHWH>	0.2 kept	single letter in a broken line that 0.2 leaves out
+Mesha	1	only_ahituv	J	>NKM|C|<BNKMC	0.2 kept	Aḥituv prints מישע, 0.2 MC< (משע)
+Mesha	8	letter	0.2 H, Aḥituv >	RYMHDB|H|WJCBBH	0.2 kept	0.2 MHDBH, Aḥituv MHDB> (מהדבא)
+Mesha	11	only_0.2	M	TKLH<M|M|HQRHJT	0.2 kept	0.2 has M (מ) before HQR at the start of line 12; Aḥituv does not
+Mesha	26	only_0.2	W	TB>RNN|W|>NKBNT	0.2 kept	0.2 has W (ו) before >NK at the start of line 27; Aḥituv does not
+Mesha	31	only_ahituv	B	RNNJCB|B|TDWDBW	0.2 kept	Aḥituv ישב. בה. בת[דו]ד, 0.2 JCB BT DWD; reading difference
+Mesha	31	only_ahituv	H	RNNJCB|B|TDWDBW	0.2 kept	Aḥituv ישב. בה. בת[דו]ד, 0.2 JCB BT DWD; reading difference
+Mesha	33	letter	0.2 H, Aḥituv J	MJW<LD|H|MCM<CC	0.2 kept	Aḥituv ועל[ ]י. משם. עשר[, 0.2 W<LDH MCM <CCT; reading difference
+Mesha	33	only_ahituv	R	HMCM<C|C|TCDQW>	0.2 kept	Aḥituv ועל[ ]י. משם. עשר[, 0.2 W<LDH MCM <CCT; reading difference
+Mesha	34	letter	0.2 C, Aḥituv M	HMCM<C|C|TCDQW>	0.2 kept	Aḥituv ]מת. צדק, 0.2 CDQ; reading difference
+Mesha	34	letter	0.2 C, Aḥituv Y	CM<CCT|C|DQW>NK	0.2 kept	Aḥituv ]מת. צדק, 0.2 CDQ; reading difference
+Mesha	31	divider	second divider after JCB	WRNNJC|B|BTDWDB	0.2 kept	divider after Aḥituv's בה, which 0.2 does not have; not placed
+Deir ʿAlla I	3	letter	0.2 N, Aḥituv C	JJMNRB|N|HWLJKL	0.2 kept	0.2 RBNH, Aḥituv ]שה; reading difference
+Deir ʿAlla I	8	letter	0.2 D, Aḥituv R	JNYYWY|D|H>PRXJ	0.2 kept	0.2 YDH, Aḥituv צרה; reading difference
+Deir ʿAlla I	9	divider	second divider after CMJN	L<PCMJ|N|MVHB>C	0.2 kept	divider after a gap that 0.2 leaves empty; not placed
+Deir ʿAlla II	10	letter	0.2 N, Aḥituv K	MLKJCB|N|MBNTKS	0.2 kept	0.2 N (JCB N M BN), Aḥituv ך. מ[; reading difference
+Deir ʿAlla II	16	only_ahituv	M	>LTKLM|L|D<TSPR	0.2 kept	Aḥituv has מ[ at the end of line 16 that 0.2 does not have

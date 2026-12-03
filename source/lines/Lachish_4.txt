@@ -1,0 +1,17 @@
+# Lachish ostracon 4. Aḥituv, Echoes from the Past, p. 70.
+# Line 8: a small empty bracket after the first J; read as no letters. The dot on ש read as
+# Aḥituv's mark of uncertainty.
+@page 70
+1	JCM<. JHW[...]J <T KJM.
+2	CM<T VB. W<T KKL >CR CLX >DNJ
+3	KN. <CH <BDK KTBTJ <L HDLT KKL.
+4	>CR CLX?[...]LJ. WKJ CLX >
+5	DNJ. <L DBR BJT HRPD >JN CM >
+6	DM WSMKJHW LQXH. CM<JHW W
+7	J<LHW. H<JRH W<BDK. >JNN?
+8	J C?LX CMH >TH <W?[...]
+9	KJ >M. BTSBT HBQR [...]
+10	WJD< KJ >L. MC>T LKC. NX
+11	NW CMRM KKL H>TT >CR NTN
+12	>DNJ. KJ L> NR>H >T <Z
+13	QH

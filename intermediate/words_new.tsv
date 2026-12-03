@@ -1,0 +1,210 @@
+word	src_node	g_cons	g_cons_utf8	g_lex	g_lex_utf8	g_nme	g_nme_utf8	g_pfm	g_pfm_utf8	g_suffix	g_suffix_utf8	g_uvf	g_uvf_utf8	g_vbe	g_vbe_utf8	g_vbs	g_vbs_utf8	g_word	g_word_utf8	gn	language	lex	lex_utf8	gloss	ls	nme	nu	number	pdp	pfm	prs	prs_gn	prs_nu	prs_ps	ps	qere	qere_utf8	sp	st	suffix_gender	suffix_number	suffix_person	uvf	vbe	vbs	vs	vt	in_book	in_chapter	in_verse	in_half_verse	in_sentence	in_sentence_atom	in_clause	in_clause_atom	in_phrase	in_phrase_atom	in_subphrase	mother	functional_parent	distributional_parent	merged	g_prs	g_prs_utf8
+20001	new20001	Z>T	זאת							 	 							Z>T	זאת	f	Hebrew	Z>T	זאת	this	none		sg		prde		n/a	NA	NA	NA	NA			prde	NA	NA	NA	NA				NA	NA																	
+20002	new20002	QBRT	קברת							 	 							QBRT	קברת	f	Hebrew	QBWRH/	קבורה	grave	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20003	new20003	CBNJHW	שׁבניהו							 	 							CBNJHW	שׁבניהו	m	Hebrew	CBNJHW/	שׁבניהו	Shebaniah	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20004	new20004	>CR	אשׁר							 	 							>CR	אשׁר	NA	Hebrew	>CR	אשׁר	<relative>	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20005	new20005	<L	על							 	 							<L	על	NA	Hebrew	<L	על	upon	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20006	new20006	H	ה															H	ה	NA	Hebrew	H	ה	the	none		NA		art		n/a	NA	NA	NA	NA			art	NA	NA	NA	NA				NA	NA																	
+20007	new20007	BJT	בית							 	 							BJT	בית	m	Hebrew	BJT/	בית	house	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20008	new20008	>JN	אין							 	 							>JN	אין	m	Hebrew	>JN/	אין	<NEG>	nmcp		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20009	new20009	PH	פה							 	 							PH	פה	NA	Hebrew	PH	פה	here	none		NA		advb		n/a	NA	NA	NA	NA			advb	NA	NA	NA	NA				NA	NA																	
+20010	new20010	KSP	כסף							 	 							KSP	כסף	m	Hebrew	KSP/	כסף	silver	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20011	new20011	W	ו															W	ו	NA	Hebrew	W	ו	and	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20012	new20012	ZHB	זהב							 	 							ZHB	זהב	m	Hebrew	ZHB/	זהב	gold	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20013	new20013	KJ	כי							 	 							KJ	כי	NA	Hebrew	KJ	כי	that	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20014	new20014	>M	אם							 	 							>M	אם	NA	Hebrew	>M	אם	if	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20015	new20015	<YMTW	עצמתו							 	 							<YMTW	עצמתו	f	Hebrew	<YM/	עצם	bone	none		pl		subs		W	m	sg	p3	NA			subs	c	m	sg	p3				NA	NA																+W	+ו
+20016	new20016	W	ו															W	ו	NA	Hebrew	W	ו	and	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20017	new20017	<YMT	עצמת							 	 							<YMT	עצמת	f	Hebrew	<YM/	עצם	bone	none		pl		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20018	new20018	>MTH	אמתה							 	 							>MTH	אמתה	f	Hebrew	>MH/	אמה	handmaid	none		sg		subs		H=	m	sg	p3	NA			subs	c	m	sg	p3				NA	NA																+H	+ה
+20019	new20019	>TH	אתה							 	 							>TH	אתה	NA	Hebrew	>T==	את	together with	none		NA		prep		H=	m	sg	p3	NA			prep	NA	m	sg	p3				NA	NA																+H	+ה
+20020	new20020	>RWR	ארור							 	 							>RWR	ארור	m	Hebrew	>RR[	ארר	curse	none		sg		verb		absent	NA	NA	NA	unknown			verb	a	NA	NA	NA				qal	ptcp																	
+20021	new20021	H	ה															H	ה	NA	Hebrew	H	ה	the	none		NA		art		n/a	NA	NA	NA	NA			art	NA	NA	NA	NA				NA	NA																	
+20022	new20022	>DM	אדם							 	 							>DM	אדם	m	Hebrew	>DM/	אדם	human, mankind	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20023	new20023	>CR	אשׁר							 	 							>CR	אשׁר	NA	Hebrew	>CR	אשׁר	<relative>	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20024	new20024	JPTX	יפתח							 	 							JPTX	יפתח	m	Hebrew	PTX[	פתח	open	none		sg		verb		absent	NA	NA	NA	p3			verb	NA	NA	NA	NA				qal	impf																	
+20025	new20025	>T	את							 	 							>T	את	NA	Hebrew	>T	את	<object marker>	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20026	new20026	Z>T	זאת							 	 							Z>T	זאת	f	Hebrew	Z>T	זאת	this	none		sg		prde		n/a	NA	NA	NA	NA			prde	NA	NA	NA	NA				NA	NA																	
+20027	new20027	XDR	חדר							 	 							XDR	חדר	m	Hebrew	XDR/	חדר	room	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20028	new20028	B	ב															B	ב	NA	Hebrew	B	ב	in	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20029	new20029	KTP	כתף							 	 							KTP	כתף	f	Hebrew	KTP/	כתף	shoulder	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20030	new20030	H	ה															H	ה	NA	Hebrew	H	ה	the	none		NA		art		n/a	NA	NA	NA	NA			art	NA	NA	NA	NA				NA	NA																	
+20031	new20031	YRX	צרח							 	 							YRX	צרח	m	Hebrew	YRJX/	צריח	chamber	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20032	new20032	>L	אל							 	 							>L	אל	NA	Hebrew	>L	אל	to	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20033	new20033	>DNJ	אדני							 	 							>DNJ	אדני	m	Hebrew	>DWN/	אדון	lord	none		sg		subs		J	unknown	sg	p1	NA			subs	c	unknown	sg	p1				NA	NA																+J	+י
+20034	new20034	J>WC	יאושׁ							 	 							J>WC	יאושׁ	m	Hebrew	J>WC/	יאושׁ	Yaush	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20035	new20035	JCM<	ישׁמע							 	 							JCM<	ישׁמע	m	Hebrew	CM<[	שׁמע	hear	none		sg		verb		absent	NA	NA	NA	p3			verb	NA	NA	NA	NA				hif	impf																	
+20036	new20036	JHWH	יהוה							 	 							JHWH	יהוה	m	Hebrew	JHWH/	יהוה	YHWH	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20037	new20037	>T	את							 	 							>T	את	NA	Hebrew	>T	את	<object marker>	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20038	new20038	>DNJ	אדני							 	 							>DNJ	אדני	m	Hebrew	>DWN/	אדון	lord	none		sg		subs		J	unknown	sg	p1	NA			subs	c	unknown	sg	p1				NA	NA																+J	+י
+20039	new20039	CM<T	שׁמעת							 	 							CM<T	שׁמעת	f	Hebrew	CMW<H/	שׁמועה	report	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20040	new20040	CLM	שׁלם							 	 							CLM	שׁלם	m	Hebrew	CLWM/	שׁלום	peace	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20041	new20041	<T	עת							 	 							<T	עת	NA	Hebrew	<TH	עתה	now	none		NA		advb		n/a	NA	NA	NA	NA			advb	NA	NA	NA	NA				NA	NA																	
+20042	new20042	K	כ															K	כ	NA	Hebrew	K	ך	as	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20043	new20043																			NA	Hebrew	H	ה	the	none		NA		art		n/a	NA	NA	NA	NA			art	NA	NA	NA	NA				NA	NA																	
+20044	new20044	JM	ים							 	 							JM	ים	m	Hebrew	JWM/	יום	day	padv		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20045	new20045	<T	עת							 	 							<T	עת	NA	Hebrew	<TH	עתה	now	none		NA		advb		n/a	NA	NA	NA	NA			advb	NA	NA	NA	NA				NA	NA																	
+20046	new20046	K	כ															K	כ	NA	Hebrew	K	ך	as	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20047	new20047																			NA	Hebrew	H	ה	the	none		NA		art		n/a	NA	NA	NA	NA			art	NA	NA	NA	NA				NA	NA																	
+20048	new20048	JM	ים							 	 							JM	ים	m	Hebrew	JWM/	יום	day	padv		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20049	new20049	MJ	מי							 	 							MJ	מי	unknown	Hebrew	MJ	מי	who	none		unknown		prin		n/a	NA	NA	NA	NA			prin	NA	NA	NA	NA				NA	NA																	
+20050	new20050	<BDK	עבדך							 	 							<BDK	עבדך	m	Hebrew	<BD/	עבד	servant	none		sg		subs		K	m	sg	p2	NA			subs	c	m	sg	p2				NA	NA																+K	+ך
+20051	new20051	KLB	כלב							 	 							KLB	כלב	m	Hebrew	KLB/	כלב	dog	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20052	new20052	KJ	כי							 	 							KJ	כי	NA	Hebrew	KJ	כי	that	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20053	new20053	ZKR	זכר							 	 							ZKR	זכר	m	Hebrew	ZKR[	זכר	remember	none		sg		verb		absent	NA	NA	NA	p3			verb	NA	NA	NA	NA				qal	perf																	
+20054	new20054	>DNJ	אדני							 	 							>DNJ	אדני	m	Hebrew	>DWN/	אדון	lord	none		sg		subs		J	unknown	sg	p1	NA			subs	c	unknown	sg	p1				NA	NA																+J	+י
+20055	new20055	>T	את							 	 							>T	את	NA	Hebrew	>T	את	<object marker>	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20056	new20056	<BDH	עבדה							 	 							<BDH	עבדה	m	Hebrew	<BD/	עבד	servant	none		sg		subs		H=	m	sg	p3	NA			subs	c	m	sg	p3				NA	NA																+H	+ה
+20057	new20057	JBKR	יבכר							 	 							JBKR	יבכר	m	Hebrew	BKR[	בכר	give priority	none		sg		verb		absent	NA	NA	NA	p3			verb	NA	NA	NA	NA				hif	impf																	
+20058	new20058	JHWH	יהוה							 	 							JHWH	יהוה	m	Hebrew	JHWH/	יהוה	YHWH	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20059	new20059	>T	את							 	 							>T	את	NA	Hebrew	>T	את	<object marker>	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20060	new20060	>DNJ	אדני							 	 							>DNJ	אדני	m	Hebrew	>DWN/	אדון	lord	none		sg		subs		J	unknown	sg	p1	NA			subs	c	unknown	sg	p1				NA	NA																+J	+י
+20061	new20061	DBR	דבר							 	 							DBR	דבר	m	Hebrew	DBR/	דבר	word	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20062	new20062	>CR	אשׁר							 	 							>CR	אשׁר	NA	Hebrew	>CR	אשׁר	<relative>	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20063	new20063	L>	לא							 	 							L>	לא	NA	Hebrew	L>	לא	not	none		NA		nega		n/a	NA	NA	NA	NA			nega	NA	NA	NA	NA				NA	NA																	
+20064	new20064	JD<TH	ידעתה							 	 							JD<TH	ידעתה	m	Hebrew	JD<[	ידע	know	none		sg		verb		H=	m	sg	p3	p2			verb	NA	m	sg	p3				qal	perf																+H	+ה
+20065	new20065	BNK	בנך							 	 							BNK	בנך	m	Hebrew	BN/	בן	son	none		sg		subs		K	m	sg	p2	NA			subs	c	m	sg	p2				NA	NA																+K	+ך
+20066	new20066	JHWKL	יהוכל							 	 							JHWKL	יהוכל	m	Hebrew	JHWKL/	יהוכל	Jehucal	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20067	new20067	CLX	שׁלח							 	 							CLX	שׁלח	m	Hebrew	CLX[	שׁלח	send	none		sg		verb		absent	NA	NA	NA	p3			verb	NA	NA	NA	NA				qal	perf																	
+20068	new20068	L	ל															L	ל	NA	Hebrew	L	ל	to	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20069	new20069	CLM	שׁלם							 	 							CLM	שׁלם	m	Hebrew	CLWM/	שׁלום	peace	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20070	new20070	GDLJHW	גדליהו							 	 							GDLJHW	גדליהו	m	Hebrew	GDLJHW/	גדליהו	Gedaliah	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20071	new20071	BN	בן							 	 							BN	בן	m	Hebrew	BN/	בן	son	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20072	new20072	>LJ>R	אליאר							 	 							>LJ>R	אליאר	m	Hebrew	>LJ>JR/	אליאיר	Eliyair	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20073	new20073	W	ו															W	ו	NA	Hebrew	W	ו	and	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20074	new20074	L	ל															L	ל	NA	Hebrew	L	ל	to	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20075	new20075	CLM	שׁלם							 	 							CLM	שׁלם	m	Hebrew	CLWM/	שׁלום	peace	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20076	new20076	BJTK	ביתך							 	 							BJTK	ביתך	m	Hebrew	BJT/	בית	house	none		sg		subs		K	m	sg	p2	NA			subs	c	m	sg	p2				NA	NA																+K	+ך
+20077	new20077	BRKTK	ברכתך							 	 							BRKTK	ברכתך	unknown	Hebrew	BRK[	ברך	bless	none		sg		verb		K	m	sg	p2	p1			verb	NA	m	sg	p2				piel	perf																+K	+ך
+20078	new20078	L	ל															L	ל	NA	Hebrew	L	ל	to	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20079	new20079	JHWH	יהוה							 	 							JHWH	יהוה	m	Hebrew	JHWH/	יהוה	YHWH	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20080	new20080	W	ו															W	ו	NA	Hebrew	W	ו	and	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20081	new20081	<T	עת							 	 							<T	עת	NA	Hebrew	<TH	עתה	now	none		NA		advb		n/a	NA	NA	NA	NA			advb	NA	NA	NA	NA				NA	NA																	
+20082	new20082	HN	הן							 	 							HN	הן	NA	Hebrew	HN	הן	behold	none		NA		intj		absent	NA	NA	NA	NA			intj	NA	NA	NA	NA				NA	NA																	
+20083	new20083	<FH	עשׂה							 	 							<FH	עשׂה	m	Hebrew	<FH[	עשׂה	make	none		sg		verb		absent	NA	NA	NA	p3			verb	NA	NA	NA	NA				qal	perf																	
+20084	new20084	>DNJ	אדני							 	 							>DNJ	אדני	m	Hebrew	>DWN/	אדון	lord	none		sg		subs		J	unknown	sg	p1	NA			subs	c	unknown	sg	p1				NA	NA																+J	+י
+20085	new20085	JCLM	ישׁלם							 	 							JCLM	ישׁלם	m	Hebrew	CLM[	שׁלם	be complete	none		sg		verb		absent	NA	NA	NA	p3			verb	NA	NA	NA	NA				piel	impf																	
+20086	new20086	JHWH	יהוה							 	 							JHWH	יהוה	m	Hebrew	JHWH/	יהוה	YHWH	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20087	new20087	L	ל															L	ל	NA	Hebrew	L	ל	to	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20088	new20088	>DNJ	אדני							 	 							>DNJ	אדני	m	Hebrew	>DWN/	אדון	lord	none		sg		subs		J	unknown	sg	p1	NA			subs	c	unknown	sg	p1				NA	NA																+J	+י
+20089	new20089	>DM	אדם							 	 							>DM	אדם	m	Hebrew	>DWM/	אדום	Edom	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20090	new20090	X	ח															X	ח	unknown	Hebrew	XJ/	חי	alive	none		sg		adjv		absent	NA	NA	NA	NA			adjv	a	NA	NA	NA				NA	NA																	
+20091	new20091	JHWH	יהוה							 	 							JHWH	יהוה	m	Hebrew	JHWH/	יהוה	YHWH	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20092	new20092	H	ה							 	 							H	ה	NA	Hebrew				none		NA		unknown		n/a	NA	NA	NA	NA			unknown	NA	NA	NA	NA				NA	NA																	
+20093	new20093	<T	עת							 	 							<T	עת	NA	Hebrew				none		NA		unknown		n/a	NA	NA	NA	NA			unknown	NA	NA	NA	NA				NA	NA																	
+20094	new20094	W	ו															W	ו	NA	Hebrew	W	ו	and	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20095	new20095	KL	כל							 	 							KL	כל	m	Hebrew	KL/	כל	whole	nmdi		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20096	new20096	>CR	אשׁר							 	 							>CR	אשׁר	NA	Hebrew	>CR	אשׁר	<relative>	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20097	new20097	W	ו															W	ו	NA	Hebrew	W	ו	and	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20098	new20098	>M	אם							 	 							>M	אם	NA	Hebrew	>M	אם	if	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20099	new20099	<WD	עוד							 	 							<WD	עוד	m	Hebrew	<WD/	עוד	duration	padv		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20100	new20100	>L	אל							 	 							>L	אל	NA	Hebrew	>L	אל	to	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20101	new20101	>LJCB	אלישׁב							 	 							>LJCB	אלישׁב	m	Hebrew	>LJCJB/	אלישׁיב	Eliashib	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20102	new20102	LS	לס							 	 							LS	לס	NA	Hebrew				none		NA		unknown		n/a	NA	NA	NA	NA			unknown	NA	NA	NA	NA				NA	NA																	
+20103	new20103	MLK	מלך							 	 							MLK	מלך	m	Hebrew	MLK/	מלך	king	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20104	new20104	BM	בם							 	 							BM	בם	NA	Hebrew				none		NA		unknown		n/a	NA	NA	NA	NA			unknown	NA	NA	NA	NA				NA	NA																	
+20105	new20105	XJL	חיל							 	 							XJL	חיל	m	Hebrew	XJL/	חיל	power	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20106	new20106	KS	כס							 	 							KS	כס	NA	Hebrew				none		NA		unknown		n/a	NA	NA	NA	NA			unknown	NA	NA	NA	NA				NA	NA																	
+20107	new20107	<BR	עבר							 	 							<BR	עבר	NA	Hebrew				none		NA		unknown		n/a	NA	NA	NA	NA			unknown	NA	NA	NA	NA				NA	NA																	
+20108	new20108	V	ט							 	 							V	ט	NA	Hebrew				none		NA		unknown		n/a	NA	NA	NA	NA			unknown	NA	NA	NA	NA				NA	NA																	
+20109	new20109	R	ר							 	 							R	ר	NA	Hebrew				none		NA		unknown		n/a	NA	NA	NA	NA			unknown	NA	NA	NA	NA				NA	NA																	
+20110	new20110	W<	וע							 	 							W<	וע	NA	Hebrew				none		NA		unknown		n/a	NA	NA	NA	NA			unknown	NA	NA	NA	NA				NA	NA																	
+20111	new20111	WK	וכ							 	 							WK	וכ	NA	Hebrew				none		NA		unknown		n/a	NA	NA	NA	NA			unknown	NA	NA	NA	NA				NA	NA																	
+20112	new20112	M	מ															M	מ	NA	Hebrew	MN	מן	from	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20113	new20113	<RD	ערד							 	 							<RD	ערד	m	Hebrew	<RD/	ערד	Arad	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20114	new20114	W	ו															W	ו	NA	Hebrew	W	ו	and	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20115	new20115	M	מ															M	מ	NA	Hebrew	MN	מן	from	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20116	new20116	QJNH	קינה							 	 							QJNH	קינה	m	Hebrew	QJNH=/	קינה	Kinah	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20117	new20117	W	ו															W	ו	NA	Hebrew	W	ו	and	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20118	new20118	CLXTM	שׁלחתם							 	 							CLXTM	שׁלחתם	m	Hebrew	CLX[	שׁלח	send	none		pl		verb		absent	NA	NA	NA	p2			verb	NA	NA	NA	NA				qal	perf																	
+20119	new20119	>TM	אתם							 	 							>TM	אתם	NA	Hebrew	>T	את	<object marker>	none		NA		prep		M	m	pl	p3	NA			prep	NA	m	pl	p3				NA	NA																+M	+ם
+20120	new20120	RMT	רמת							 	 							RMT	רמת	unknown	Hebrew	RMT=/	רמת	Ramoth	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20121	new20121	NGB	נגב							 	 							NGB	נגב	m	Hebrew	NGB/	נגב	south	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20122	new20122	B	ב															B	ב	NA	Hebrew	B	ב	in	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20123	new20123	JD	יד							 	 							JD	יד	unknown	Hebrew	JD/	יד	hand	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20124	new20124	MLKJHW	מלכיהו							 	 							MLKJHW	מלכיהו	m	Hebrew	MLKJHW/	מלכיהו	Malkijah	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20125	new20125	BN	בן							 	 							BN	בן	m	Hebrew	BN/	בן	son	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20126	new20126	QRB>WR	קרבאור							 	 							QRB>WR	קרבאור	m	Hebrew	QRB>WR/	קרבאור	Qerabʾur	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20127	new20127	W	ו															W	ו	NA	Hebrew	W	ו	and	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20128	new20128	HBQJDM	הבקידם							 	 							HBQJDM	הבקידם	m	Hebrew	PQD[	פקד	miss	none		sg		verb		M	m	pl	p3	p3			verb	NA	m	pl	p3				hif	perf																+M	+ם
+20129	new20129	<L	על							 	 							<L	על	NA	Hebrew	<L	על	upon	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20130	new20130	JD	יד							 	 							JD	יד	unknown	Hebrew	JD/	יד	hand	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20131	new20131	>LJC<	אלישׁע							 	 							>LJC<	אלישׁע	m	Hebrew	>LJC</	אלישׁע	Elisha	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20132	new20132	BN	בן							 	 							BN	בן	m	Hebrew	BN/	בן	son	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20133	new20133	JRMJHW	ירמיהו							 	 							JRMJHW	ירמיהו	m	Hebrew	JRMJHW/	ירמיהו	Jeremiah	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20134	new20134	B	ב															B	ב	NA	Hebrew	B	ב	in	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20135	new20135	RMT	רמת							 	 							RMT	רמת	unknown	Hebrew	RMT=/	רמת	Ramoth	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20136	new20136	NGB	נגב							 	 							NGB	נגב	m	Hebrew	NGB/	נגב	south	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20137	new20137	PN	פן							 	 							PN	פן	NA	Hebrew	PN	פן	lest	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20138	new20138	JQRH	יקרה							 	 							JQRH	יקרה	m	Hebrew	QRH[	קרה	meet	none		sg		verb		absent	NA	NA	NA	p3			verb	NA	NA	NA	NA				qal	impf																	
+20139	new20139	>T	את							 	 							>T	את	NA	Hebrew	>T	את	<object marker>	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20140	new20140	H	ה															H	ה	NA	Hebrew	H	ה	the	none		NA		art		n/a	NA	NA	NA	NA			art	NA	NA	NA	NA				NA	NA																	
+20141	new20141	<JR	עיר							 	 							<JR	עיר	f	Hebrew	<JR/	עיר	town	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20142	new20142	DBR	דבר							 	 							DBR	דבר	m	Hebrew	DBR/	דבר	word	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20143	new20143	W	ו															W	ו	NA	Hebrew	W	ו	and	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20144	new20144	DBR	דבר							 	 							DBR	דבר	m	Hebrew	DBR/	דבר	word	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20145	new20145	H	ה															H	ה	NA	Hebrew	H	ה	the	none		NA		art		n/a	NA	NA	NA	NA			art	NA	NA	NA	NA				NA	NA																	
+20146	new20146	MLK	מלך							 	 							MLK	מלך	m	Hebrew	MLK/	מלך	king	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20147	new20147	>TKM	אתכם							 	 							>TKM	אתכם	NA	Hebrew	>T==	את	together with	none		NA		prep		KM	m	pl	p2	NA			prep	NA	m	pl	p2				NA	NA																+KM	+כם
+20148	new20148	B	ב															B	ב	NA	Hebrew	B	ב	in	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20149	new20149	NBCKM	נבשׁכם							 	 							NBCKM	נבשׁכם	f	Hebrew	NPC/	נפשׁ	soul	none		sg		subs		KM	m	pl	p2	NA			subs	c	m	pl	p2				NA	NA																+KM	+כם
+20150	new20150	HNH	הנה							 	 							HNH	הנה	NA	Hebrew	HNH	הנה	behold	none		NA		intj		absent	NA	NA	NA	NA			intj	NA	NA	NA	NA				NA	NA																	
+20151	new20151	CLXTJ	שׁלחתי							 	 							CLXTJ	שׁלחתי	unknown	Hebrew	CLX[	שׁלח	send	none		sg		verb		absent	NA	NA	NA	p1			verb	NA	NA	NA	NA				qal	perf																	
+20152	new20152	L	ל															L	ל	NA	Hebrew	L	ל	to	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20153	new20153	H<JD	העיד							 	 							H<JD	העיד	unknown	Hebrew	<WD[	עוד	warn, to witness	none		unknown		verb		absent	NA	NA	NA	unknown			verb	a	NA	NA	NA				hif	infc																	
+20154	new20154	BKM	בכם							 	 							BKM	בכם	NA	Hebrew	B	ב	in	none		NA		prep		KM	m	pl	p2	NA			prep	NA	m	pl	p2				NA	NA																+KM	+כם
+20155	new20155	H	ה															H	ה	NA	Hebrew	H	ה	the	none		NA		art		n/a	NA	NA	NA	NA			art	NA	NA	NA	NA				NA	NA																	
+20156	new20156	JM	ים							 	 							JM	ים	m	Hebrew	JWM/	יום	day	padv		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20157	new20157	H	ה															H	ה	NA	Hebrew	H	ה	the	none		NA		art		n/a	NA	NA	NA	NA			art	NA	NA	NA	NA				NA	NA																	
+20158	new20158	>NCM	אנשׁם							 	 							>NCM	אנשׁם	m	Hebrew	>JC/	אישׁ	man	nmdi		pl		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20159	new20159	>T	את							 	 							>T	את	NA	Hebrew	>T	את	<object marker>	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20160	new20160	>LJC<	אלישׁע							 	 							>LJC<	אלישׁע	m	Hebrew	>LJC</	אלישׁע	Elisha	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20161	new20161	PN	פן							 	 							PN	פן	NA	Hebrew	PN	פן	lest	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20162	new20162	TB>	תבא							 	 							TB>	תבא	f	Hebrew	BW>[	בוא	come	none		sg		verb		absent	NA	NA	NA	p3			verb	NA	NA	NA	NA				qal	impf																	
+20163	new20163	>DM	אדם							 	 							>DM	אדם	m	Hebrew	>DWM/	אדום	Edom	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20164	new20164	CMH	שׁמה							 	 							CMH	שׁמה	NA	Hebrew	CM	שׁם	there	none		NA		advb		n/a	NA	NA	NA	NA			advb	NA	NA	NA	NA				NA	NA																	
+20165	new20165	>RJHW	אריהו							 	 							>RJHW	אריהו	m	Hebrew	>WRJHW/	אוריהו	Uriah	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20166	new20166	H	ה															H	ה	NA	Hebrew	H	ה	the	none		NA		art		n/a	NA	NA	NA	NA			art	NA	NA	NA	NA				NA	NA																	
+20167	new20167	FR	שׂר							 	 							FR	שׂר	m	Hebrew	FR/	שׂר	chief	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20168	new20168	KTBH	כתבה							 	 							KTBH	כתבה	m	Hebrew	KTB[	כתב	write	none		sg		verb		H=	m	sg	p3	p3			verb	NA	m	sg	p3				qal	perf																+H	+ה
+20169	new20169	BRK	ברך							 	 							BRK	ברך	m	Hebrew	BRK[	ברך	bless	none		sg		verb		absent	NA	NA	NA	unknown			verb	a	NA	NA	NA				qal	ptcp																	
+20170	new20170	>RJHW	אריהו							 	 							>RJHW	אריהו	m	Hebrew	>WRJHW/	אוריהו	Uriah	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20171	new20171	L	ל															L	ל	NA	Hebrew	L	ל	to	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20172	new20172	JHWH	יהוה							 	 							JHWH	יהוה	m	Hebrew	JHWH/	יהוה	YHWH	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20173	new20173	W	ו															W	ו	NA	Hebrew	W	ו	and	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20174	new20174	M	מ															M	מ	NA	Hebrew	MN	מן	from	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20175	new20175	YRJH	צריה							 	 							YRJH	צריה	m	Hebrew	YR=/	צר	adversary	none		pl		subs		H=	m	sg	p3	NA			subs	c	m	sg	p3				NA	NA																+H	+ה
+20176	new20176	W	ו															W	ו	NA	Hebrew	W	ו	and	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20177	new20177	L	ל															L	ל	NA	Hebrew	L	ל	to	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20178	new20178	>CRTH	אשׁרתה							 	 							>CRTH	אשׁרתה	f	Hebrew	>CRH/	אשׁרה	asherah	none		sg		subs		H=	m	sg	p3	NA			subs	c	m	sg	p3				NA	NA																+H	+ה
+20179	new20179	HWC<	הושׁע							 	 							HWC<	הושׁע	m	Hebrew	JC<[	ישׁע	help	none		sg		verb		absent	NA	NA	NA	p2			verb	NA	NA	NA	NA				hif	impv																	
+20180	new20180	LH	לה							 	 							LH	לה	NA	Hebrew	L	ל	to	none		NA		prep		H=	m	sg	p3	NA			prep	NA	m	sg	p3				NA	NA																+H	+ה
+20181	new20181	L	ל															L	ל	NA	Hebrew	L	ל	to	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20182	new20182	DNJHW	דניהו							 	 							DNJHW	דניהו	m	Hebrew	DNJHW/	דניהו	Daniyahu	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	
+20183	new20183	W	ו															W	ו	NA	Hebrew	W	ו	and	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20184	new20184	L	ל															L	ל	NA	Hebrew	L	ל	to	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20185	new20185	>CRTH	אשׁרתה							 	 							>CRTH	אשׁרתה	f	Hebrew	>CRH/	אשׁרה	asherah	none		sg		subs		H=	m	sg	p3	NA			subs	c	m	sg	p3				NA	NA																+H	+ה
+20186	new20186	W	ו															W	ו	NA	Hebrew	W	ו	and	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20187	new20187	L	ל															L	ל	NA	Hebrew	L	ל	to	none		NA		prep		absent	NA	NA	NA	NA			prep	NA	NA	NA	NA				NA	NA																	
+20188	new20188	>CRTH	אשׁרתה							 	 							>CRTH	אשׁרתה	f	Hebrew	>CRH/	אשׁרה	asherah	none		sg		subs		H=	m	sg	p3	NA			subs	c	m	sg	p3				NA	NA																+H	+ה
+20189	new20189	JRXW	ירחו							 	 							JRXW	ירחו	m	Hebrew	JRX/	ירח	month	none		du		subs		W	m	sg	p3	NA			subs	c	m	sg	p3				NA	NA																+W	+ו
+20190	new20190	>SP	אסף							 	 							>SP	אסף	m	Hebrew	>SJP/	אסיף	harvesting	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20191	new20191	JRXW	ירחו							 	 							JRXW	ירחו	m	Hebrew	JRX/	ירח	month	none		du		subs		W	m	sg	p3	NA			subs	c	m	sg	p3				NA	NA																+W	+ו
+20192	new20192	ZR<	זרע							 	 							ZR<	זרע	m	Hebrew	ZR</	זרע	seed	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20193	new20193	JRXW	ירחו							 	 							JRXW	ירחו	m	Hebrew	JRX/	ירח	month	none		du		subs		W	m	sg	p3	NA			subs	c	m	sg	p3				NA	NA																+W	+ו
+20194	new20194	LQC	לקשׁ							 	 							LQC	לקשׁ	m	Hebrew	LQC/	לקשׁ	late sowing	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20195	new20195	JRX	ירח							 	 							JRX	ירח	m	Hebrew	JRX/	ירח	month	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20196	new20196	<YD	עצד							 	 							<YD	עצד	m	Hebrew	<YD/	עצד	cutting	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20197	new20197	PCT	פשׁת							 	 							PCT	פשׁת	f	Hebrew	PCTH/	פשׁתה	flax	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20198	new20198	JRX	ירח							 	 							JRX	ירח	m	Hebrew	JRX/	ירח	month	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20199	new20199	QYR	קצר							 	 							QYR	קצר	m	Hebrew	QYJR/	קציר	harvest	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20200	new20200	F<RM	שׂערם							 	 							F<RM	שׂערם	f	Hebrew	F<RH/	שׂערה	barley	none		pl		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20201	new20201	JRX	ירח							 	 							JRX	ירח	m	Hebrew	JRX/	ירח	month	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20202	new20202	QYR	קצר							 	 							QYR	קצר	m	Hebrew	QYJR/	קציר	harvest	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20203	new20203	W	ו															W	ו	NA	Hebrew	W	ו	and	none		NA		conj		n/a	NA	NA	NA	NA			conj	NA	NA	NA	NA				NA	NA																	
+20204	new20204	KL	כל							 	 							KL	כל	m	Hebrew	KJL/	כיל	measuring	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20205	new20205	JRXW	ירחו							 	 							JRXW	ירחו	m	Hebrew	JRX/	ירח	month	none		du		subs		W	m	sg	p3	NA			subs	c	m	sg	p3				NA	NA																+W	+ו
+20206	new20206	ZMR	זמר							 	 							ZMR	זמר	m	Hebrew	ZMJR=/	זמיר	pruning	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20207	new20207	JRX	ירח							 	 							JRX	ירח	m	Hebrew	JRX/	ירח	month	none		sg		subs		absent	NA	NA	NA	NA			subs	c	NA	NA	NA				NA	NA																	
+20208	new20208	QY	קץ							 	 							QY	קץ	m	Hebrew	QJY/	קיץ	summer	none		sg		subs		absent	NA	NA	NA	NA			subs	a	NA	NA	NA				NA	NA																	
+20209	new20209	>BJW	אביו							 	 							>BJW	אביו	m	Hebrew	>BJHW/	אביהו	Abijah	none		sg		nmpr		n/a	NA	NA	NA	NA			nmpr	a	NA	NA	NA				NA	NA																	

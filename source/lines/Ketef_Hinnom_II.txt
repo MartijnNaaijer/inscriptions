@@ -1,0 +1,16 @@
+# Ketef Hinnom, second amulet. Aḥituv, Echoes from the Past, p. 55.
+# Line 1: Aḥituv reads the first letter as ה or ו (ה/ו); transcribed as H, uncertain.
+# Lines 7 and 11: the dot on ש is read as Aḥituv's mark of uncertainty.
+@page 55
+1	H? B?RK? H?
+2	[...] LJHW?[H]
+3	H?<?ZR W?
+4	H?G?<R B?
+5	[...]<? JBRK?
+6	JHWH J?
+7	C?MRK
+8	J?>R JH
+9	[...]H? PNJW?
+10	[...]JK W?J?
+11	C?M LK C?
+12	[...]M? [...]

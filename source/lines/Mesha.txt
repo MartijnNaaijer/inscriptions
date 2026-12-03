@@ -1,0 +1,38 @@
+# Mesha stela. Aḥituv, Echoes from the Past, p. 392 (diplomatic text; printed rotated).
+# | is the vertical stroke between sections. Line 16: a small empty bracket after >LPN; read as
+# no letters.
+@page 392
+1	>NK. MJC<. BN. KMC[...] MLK. M>B. HD
+2	JBNJ | >BJ. MLK. <L. M>B. CLCN. CT. W>NK. MLK
+3	TJ. >XR. >BJ | W><C. HBMT. Z>T. LKMC. BQRXH | BM?[...]
+4	C<. KJ. HC<NJ. MKL. HM?LKN. WKJ. HR>NJ. BKL. FN>J | <MR
+5	J. MLK. JCR>L. WJ<NW. >T. M>B. JMN. RBN. KJ. J>NP. KMC. B>R
+6	YH | WJXLPH. BNH. WJ>MR. GM. H>. ><NW. >T. M>B | BJMJ. >MR. K[...]
+7	W>R>. BH. WBBTH | WJCR>L. >BD. >BD. <LM. WJRC. <MRJ. >T K?[...]
+8	Y. MHDB> | WJCB. BH. JMH. WXY?J. JMJ. BNH. >RB<N. CT. WJC
+9	BH. KMC. BJMJ | W>BN. >T. B<LM<N. W><C. BH. H>CWX. W>B?[...]
+10	>T. QRJTN | W>C. GD. JCB. B>RY. <VRT. M<LM. WJBN. LH. MLK. J
+11	CR>L. >T. <VRT | W>LTXM. BQR. W>XZH | W>HRG. >T. KL. H<?M?.
+12	HQR. HJT. LKMC. WLM>B | W>CB. MCM. >T. >R>L. DWDH. W>[...]
+13	XBH. LPNJ. KMC. BQRJT | W>CB. BH. >T. >C. CRN. W>T. >C
+14	MXRT. WJ>MR. LJ. KMC. LK. >XZ. >T. NBH. <L. JCR>L | W>
+15	HLK. BLLH. W>LTXM. BH. MBQ<. HCXRT. <D. HYHRM | W>X
+16	ZH. W>HRG. KL[...]. CB<T. >LPN G?B?RN. WG?R?N | WGBRT. WG?[...]
+17	T. WRXMT | KJ. L<CTR. KMC. HXRMTH. W>QX. MCM. >[...]
+18	LJ. JHWH. W>SXB. HM. LPNJ. KMC | WMLK. JCR>L. BNH. >T
+19	JHY. WJCB. BH. BHLTXMH. BJ | WJGRCH. KMC. MPNJ W
+20	>QX. MM>B. M>TN. >C. KL. RCH | W>C>H. BJHY. W>XZH.
+21	LSPT. <L. DJBN | >NK. BNTJ. QRXH. XMT. HJ<RN. WXMT
+22	H<PL | W>NK. BNTJ. C<RJH. W>NK. BNTJ. MGDLTH | W>
+23	NK. BNTJ. BT. MLK. W>NK. <CTJ. KL>J. H>C[...]JN. BQRB?
+24	HQR | WBR. >N. BQRB. HQR. BQRXH. W>MR. LKL. H<M. <CW. L
+25	KM. >C. BR. BBJTH | W>NK. KRTJ. HMKRTT. LQRXH. B>SR
+26	J?. JCR>L | >NK. BNTJ. <R<R. W>NK. <CTJ. HMSLT. B>RNN.
+27	>NK. BNTJ. BT. BMT. KJ. HRS. H> | >NK. BNTJ. BYR. KJ. <JN
+28	[...] B?>C. DJBN. XMCN. KJ. KL. DJBN. MCM<T | W>NK. MLK
+29	T[...]L?[...]M>T. BQRN. >CR. JSPTJ. <L. H>RY | W>NK. BNT
+30	J [...]DB?>. WBT. DBLTN | WBT. B<LM<N. W>C>. CM. >T N?[...]
+31	[...] Y>N. H>RY | WXWRNN. JCB. BH. BT?[...]WD [...]>C?[...]
+32	[...]>MR. LJ. KMC. RD. HLTXM. BXWRNN | W>RD [...]
+33	[...]BH. KMC. BJMJ. W<L?[...]J. MCM. <C?R?[...]
+34	[...]M?T. Y?DQ | W>[...]

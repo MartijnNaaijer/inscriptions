@@ -1,0 +1,428 @@
+src_lex	sp	occurrences	lex	method	gloss	note	forms
+<B	subs	3	<B/	exact	cloud		<B
+<BD	subs	26	<BD/	exact	servant		<BD
+<BR	verb	1	<BR[	exact	pass		J<BR
+<CTR	subs	1	<CTR/	new	Ashtar		<CTR
+<CTR=	subs	1	<CTR=/	new	Ashtar		<CTR
+<D	prep	4	<D	exact	unto		<D
+<D=	subs	1	<D=/	exact	witness		<D
+<FH	verb	8	<FH[	exact	make		<FH,<FT,<FTJ,<FW,><F,T<FW
+<J=	subs	1	<J==/	new	<uncertain>	Mesha, distinct homonym in the source, not BHSA <J/ heap	<JN
+<JN	subs	1	<JN/	exact	eye		<JN
+<JR	subs	1	<JR/	exact	town		<JRH
+<L	prep	11	<L	exact	upon		<L
+<LH	verb	4	<LH[	exact	ascend		J<L
+<LMH	subs	1	<LMH/	exact	young woman		<LMH
+<M	subs	4	<M/	exact	people		<M
+<M=	prep	1	<M	base	with		<M
+<MRJ	nmpr	2	<MRJ/	exact	Omri		<MRJ
+<NH	verb	3	<NH[	exact	answer		J<NH,J<NW
+<NH=	verb	2	<NH=[	exact	be lowly		><NW,J<NW
+<NJ	adjv	1	<NJ/	exact	humble		<NJH
+<PL	nmpr	1	<PL/	exact	Ophel		<PL
+<RW<R	nmpr	1	<RW<R=/	base	Aroer		<R<R
+<T	subs	1	<T/	exact	time		<T
+<TH	advb	9	<TH	exact	now		<T
+<VRWT	nmpr	2	<VRWT/	exact	Ataroth		<VRT
+<WD	subs	5	<WD/	exact	duration		<WD
+<WL===	subs	3	<WL===/	new	<uncertain>		<L
+<WLM	subs	8	<WLM/	exact	eternity		<LM,<LMJ,<LMN
+<WP	subs	1	<WP/	exact	birds		<P
+<WY==	verb	1	<WY[	base	plan		JT<Y
+<YH	subs	1	<YH/	exact	counsel		<YH
+<ZQH	nmpr	1	<ZQH/	exact	Azekah		<ZQH
+<ZR	verb	1	<ZR[	exact	help		<ZR
+=	advb	42		placeholder		unidentified letters	<C,>,>C,>KL,B,BN,BT,C,CDQ,CT,DH,DJ,H,J,K,L,LH,LJ,M,N,NQ,R,RK,RN,T,TXM,VC,VR,W>L,WQ,XPC
+>B	subs	2	>B/	exact	father		>B
+>BD	verb	2	>BD[	exact	perish		>BD
+>CJHW	nmpr	2	>CJHW/	new	Ashyahu		>CJHW
+>CM	subs	1	>CM/	exact	guilt		>CM
+>CR	conj	13	>CR	exact	<relative>		>CR
+>CRH	subs	3	>CRH/	exact	asherah		>CRT
+>CWX	subs	2	>CWX/	new	reservoir		>CWX
+>DM	subs	3	>DM/	exact	human, mankind		>DM
+>DWM	nmpr	2	>DWM/	exact	Edom		>DM
+>DWN	subs	19	>DWN/	exact	lord		>DN
+>GN	subs	1	>GN/	exact	bowl		>GNT
+>HB	verb	1	>HB[	exact	love		>HB
+>JC	subs	18	>JC/	exact	man		>C,>JC,>NC,>NCM
+>JN	subs	4	>JN/	exact	<NEG>		>JN,>JNN,>N
+>KL	verb	2	>KL[	exact	eat		>KLW,JKL
+>L	prep	27	>L	exact	to		>L,>LJ
+>L=	nega	3	>L=	exact	not		>L
+>L==	subs	3	>L==/	exact	power		>L
+>LHJM	subs	5	>LHJM/	exact	god(s)		>LHJ,>LHN
+>LJCJB	nmpr	2	>LJCJB/	exact	Eliashib		>LJCB
+>LNTN	nmpr	1	>LNTN/	exact	Elnathan		>LNTN
+>LP	subs	2	>LP/	exact	cattle		>LP,>LPN
+>M	conj	5	>M	exact	if		>M
+>MC	subs	1	>MC/	exact	yesterday evening		>MC
+>MH	subs	3	>MH/	exact	handmaid		>MH,>MT
+>MN=	intj	1	>MN	base	surely		>MN
+>MR	verb	18	>MR[	exact	say		>MR,>MRT,>MRW,J>MR,J>MRW
+>MR=	subs	2	>MR=/	exact	saying		>MR
+>MRJW	nmpr	1	>MRJW/	new	Amaryau		>MRJW
+>NC	verb	1	>NC[	exact	be sickly		J>NC
+>NKJ	prps	16	>NKJ	exact	i		>NK,>NKJ
+>NP	verb	1	>NP[	exact	be angry		J>NP
+>NPH	subs	1	>NPH/	exact	<bird's name>		>NPH
+>NX	verb	2	>NX[	exact	gasp		N>NX
+>PRX	subs	1	>PRX/	exact	young one		>PRXJ
+>RB<	subs	2	>RB</	exact	four		>RB<N,>RB<T
+>RJ>L==	subs	1	>RJ>L/	base	fire-place		>R>L
+>RNBT	subs	1	>RNBT/	exact	hare		>RNBN
+>RNWN	nmpr	1	>RNWN/	exact	Arnon		>RNN
+>RY	subs	5	>RY/	exact	earth		>RY
+>SJR	subs	1	>SJR/	exact	prisoner		>SRJ
+>SM=	verb	2	>SM=[	new	store		>SM
+>SM==	nmpr	1	>SM==/	new	Asam		>SM
+>T	prep	41	>T	exact	<object marker>		>T
+>T=	prep	3	>T==	manual	together with	“with” (m>t, >ty): BHSA >T== together with	>T
+>TH	prps	1	>TH	exact	you		>T
+>TH=	verb	2	>TH[	base	come		>TH,J>TW
+>W	conj	1	>W	exact	or		>W
+>WR=	verb	2	>WR[	base	be light		J>JR
+>WT	subs	1	>WT/	exact	sign		>TT
+>X	subs	2	>X/	exact	brother		>X
+>XD	subs	3	>XD/	exact	one		>XD
+>XJHW	nmpr	1	>XJHW/	exact	Ahijah		>XJHW
+>XR	subs	1	>XR/	exact	after		>XR
+>XR==	verb	1	>XR[	base	be behind		T>XR
+>XR>H	subs	1	>XR>H/	new	<uncertain>		>XR>H
+>XZ	verb	5	>XZ[	exact	seize		>XZ
+>Z	advb	2	>Z	exact	then		>Z
+>ZN	subs	1	>ZN/	exact	ear		>ZN
+>ZR=	subs	2	>ZR=/	new	<uncertain>		>ZR,>ZRN
+B	prep	54	B	exact	in		B
+B<LM<N	nmpr	2	B<LM<N/	new	Baal-meon		B<LM<N
+B<WR	nmpr	3	B<WR/	exact	Beor		B<R
+BGD	subs	5	BGD/	exact	garment		BGD
+BJT	subs	13	BJT/	exact	house		BJT,BT
+BKH	verb	3	BKH[	exact	weep		BKH,JBKH,TBKH
+BL<M	nmpr	4	BL<M/	exact	<prophet>		BL<M
+BMH	subs	3	BMH/	exact	high place		BMT
+BN	subs	12	BN/	exact	son		BN,BNJ
+BNH	verb	12	BNH[	exact	build		>BN,BNH,BNTJ,JBN
+BQ<	verb	1	BQ<[	exact	split		BQ<
+BQC	verb	1	BQC[	exact	seek		BQC
+BQR	subs	1	BQR/	exact	cattle		BQR
+BR===	subs	3	BR===/	exact	son		BR
+BRJT	subs	1	BRJT/	exact	covenant		BRJT
+BRK	verb	7	BRK[	exact	bless		BRK,BRKT,JBR
+BRKH	subs	1	BRKH/	exact	blessing		BRKH
+BRKH=	subs	1	BRKH=/	exact	pool		BRKH
+BT=	subs	2	BT=/	exact	bath		BT
+BW>	verb	7	BW>[	exact	come		B>,J>,JB>
+BWR	subs	2	BWR/	exact	cistern		BR
+BYR=	nmpr	1	BYR=/	exact	<place of refuge>		BYR
+C<R	subs	1	C<R/	exact	gate		C<RJ
+C>L	verb	4	C>L[	exact	ask		C>LT,JC>L
+CB<	subs	1	CB</	exact	seven		CB<T
+CBH	verb	1	CBH[	exact	take captive		>CB
+CBJ=	nmpr	1	CBJ=/	exact	Shobi		CBJ
+CBT	subs	1	CBT/	exact	sabbath		CBT
+CDJN	nmpr	3	CDJN/	new	Shadday-gods		CDJN
+CGR	subs	1	CGR/	exact	litter		CGR
+CHH	verb	1	CHH[	new	<uncertain>		CHH
+CJR	verb	1	CJR[	exact	sing		NCRT
+CKB	verb	1	CKB[	exact	lie down		TCKB
+CLC	subs	4	CLC/	exact	three		CLC,CLCH,CLCN
+CLWM	subs	8	CLWM/	exact	peace		CLM,CLWM
+CLWM=	nmpr	1	CLWM==/	base	Shallum		CLM
+CLX	verb	13	CLX[	exact	send		CLX,CLXT,CLXTH
+CM	subs	1	CM/	exact	name		CM
+CM<	verb	8	CM<[	exact	hear		CM<T,CM<W,JCM<
+CM<JHW	nmpr	1	CM<JHW/	exact	Shemaiah		CM<JHW
+CM=	advb	10	CM	base	there		CM,CMH
+CMC	subs	2	CMC/	exact	sun		CMC
+CMJM	subs	2	CMJM/	exact	heavens		CMJN
+CMR	verb	7	CMR[	exact	keep		CMR,CMRJ,CMRM,HCMR,JCMR
+CMRWN	nmpr	1	CMRWN/	exact	Samaria		CMRN
+CMW<H	subs	4	CMW<H/	exact	report		CM<T
+CNH	subs	2	CNH/	exact	year		CT
+CNJM	subs	1	CNJM/	exact	two		CNJM
+CQV	verb	1	CQV[	exact	be at peace		HCQV
+CRWN	nmpr	1	CRWN/	exact	Sharon		CRN
+CTH	verb	2	CTH[	exact	drink		CTJW,NCTJ
+CW<L	subs	1	CW<L/	exact	fox		C<L
+CWB	verb	8	CWB[	exact	return		HCB,HCBT,JCB,JCJB
+CWQ	subs	1	CWQ/	exact	splint-bone		CQJ
+CXRT	subs	1	CXRT/	new	dawn		CXRT
+DBLTN	nmpr	1	DBLTN/	new	Diblathan		DBLTN
+DBR	subs	5	DBR/	exact	word		DBR,DBRJ
+DBR=	verb	1	DBR=[	exact	push back		DBR
+DHM	verb	1	DHM[	exact	surprise		TDHM
+DJBNJ	adjv	1	DJBNJ/	new	Dibonite		DJBNJ
+DJBWN	nmpr	3	DJBWN/	new	Dibon		DJBN
+DLT	subs	1	DLT/	exact	door		DLT
+DRWR=	subs	1	DRWR=/	exact	release		DRR
+DWD	nmpr	1	DWD==/	base	David		DWD
+DWD=	subs	1	DWD=/	exact	cooking pot		DDN
+DWDH=	nmpr	1	DWDH=/	new	<uncertain>		DWDH
+DWH	adjv	1	DWH/	exact	unwell		DWH
+FJM	verb	2	FJM[	exact	put		>FM,JFM
+FM>L	subs	1	FM>L/	exact	left-hand side		FM>L
+FN>	verb	2	FN>[	exact	hate		FN>,TFN>N
+FR	subs	5	FR/	exact	chief		FR,FRM
+G<R	verb	1	G<R[	exact	rebuke		G<R
+G>LH	subs	1	G>LH/	exact	right of buying back		G>LH
+GBH==	subs	1	GBH=/	manual	height	Siloam “the height of the rock”: BHSA GBH=/ height	GBH
+GBR	subs	1	GBR/	exact	vigorous man		GBRN
+GBRT	subs	1	GBRT/	exact	lady		GBRT
+GD	nmpr	1	GD==/	manual	Gad	Mesha “the men of Gad”: BHSA GD==/ Gad	GD
+GDJC	subs	1	GDJC/	exact	heap		GDC
+GDR	subs	1	GDR/	exact	wall		GDR
+GDWL	adjv	1	GDWL/	exact	great		GDL
+GM	advb	3	GM	exact	even		GM
+GMRJHW	nmpr	1	GMRJHW/	exact	Gemariah		GMRJHW
+GR	subs	1	GR/	exact	sojourner		GRN
+GRC	verb	1	GRC[	exact	drive out		JGRC
+GRH===	subs	1	GRH===/	new	<uncertain>		GRT
+GRZN	subs	3	GRZN/	exact	axe		GRZN
+GWR====	subs	1	GWR====/	new	<uncertain>		GRJ
+H	art	96	H	exact	the		,H
+H==	inrg	5	H=	base	<interrogative>		H
+HJH	verb	7	HJH[	exact	be		HJH,HJT,JHJ
+HJN	subs	2	HJN/	exact	hin		HJN
+HLK	verb	5	HLK[	exact	walk		>HLK,HLK,JLKW,LK,LKW
+HM=	prps	1	HM	base	they		HM
+HN=	intj	3	HN	base	behold		HN
+HNH	intj	1	HNH	exact	behold		HNH
+HRG	verb	2	HRG[	exact	kill		>HRG
+HRS	verb	1	HRS[	exact	tear down		HRS
+HW>	prps	7	HW>	exact	he		H>
+HWC<JHW	nmpr	2	HWC<JHW/	new	Hoshayahu		HWC<JHW
+HWDWJHW	nmpr	1	HWDWJHW/	exact	Hodaviah		HWDWJHW
+J<R	subs	1	J<R/	exact	wood		J<RN
+J>WC	nmpr	2	J>WC/	new	Yaush		J>WC
+JBL	verb	1	JBL[	exact	bring		JJBL
+JC<	verb	1	JC<[	exact	help		HC<
+JC<=	subs	1	JC</	base	help		JC<
+JCB	verb	7	JCB[	exact	sit		>CB,CBW,JCB
+JD	subs	2	JD/	exact	hand		JDJ
+JD<	verb	6	JD<[	exact	know		D<T,JD<,JD<TH
+JDW<	nmpr	1	JDW</	exact	Jaddua		JD<
+JFR>L	nmpr	6	JFR>L/	exact	Israel		JFR>L
+JGH=	verb	1	JGH=[	exact	thrust away		THGJ
+JHB	verb	1	JHB[	exact	give		THBJ
+JHLJ	nmpr	1	JHLJ/	new	<uncertain>		JHLJ
+JHWDH	nmpr	1	JHWDH/	exact	Judah		JHWDH
+JHWH	nmpr	20	JHWH/	exact	YHWH		JHW,JHWH
+JHY	nmpr	2	JHY/	exact	Jahaz		JHY
+JJN	subs	4	JJN/	exact	wine		JJN
+JKL	verb	1	JKL[	exact	be able		JKLM
+JMJN	subs	1	JMJN/	exact	right-hand side		JMN
+JMM	subs	1	JMM/	exact	adders		JMM
+JRC	verb	1	JRC[	exact	trample down		JRC
+JRD	verb	4	JRD[	exact	descend		>RD,JRD,RD
+JSP	verb	2	JSP[	exact	add		JSPTJ,SPT
+JW<FH	nmpr	1	JW<FH/	new	Yoasah		JW<FH
+JWM	subs	18	JWM/	exact	day		JM,JMJ,JMM,JMN
+JWN==	subs	1	JWN==/	new	<uncertain>	Deir Alla, distinct homonym in the source, not BHSA JWN/ sediment	JWN
+JXD=	verb	1	JXD[	base	be united		>TJXDW
+K=	prep	15	K	base	as		K
+KH	advb	1	KH	exact	thus		KH
+KHN=	verb	1	KHN[	base	act as priest		KHNH
+KJ	conj	22	KJ	exact	that		KJ
+KL	subs	18	KL/	exact	whole		KL
+KL>JM	subs	1	KL>JM/	exact	doubleness		KL>J
+KLB=	subs	2	KLB/	base	dog		KLB
+KLJ	subs	1	KLJ/	exact	tool		KLJ
+KMCJT	nmpr	1	KMCJT/	new	Kemoshyat		KMCJT
+KMWC	nmpr	11	KMWC/	exact	Chemosh		KMC
+KN	advb	2	KN	exact	thus		KN
+KNJHW	nmpr	1	KNJHW/	exact	Jehoiachin		KNJHW
+KR=	subs	1	KR=/	exact	kor		KR
+KRH	verb	1	KRH[	exact	dig		KRTJ
+KSH	verb	1	KSH[	exact	cover		TKSN
+KTB	verb	4	KTB[	exact	write		KTB,KTBTJ,TKTB
+KTJ	adjv	2	KTJ/	exact	Cypriot		KTJM
+KWL	verb	3	KWL[	exact	comprehend		JKL,KL,KLT
+KWN	verb	1	KWN[	exact	be firm		JKN
+L	prep	80	L	exact	to		L
+L>	nega	16	L>	exact	not		L,L>
+LB	subs	2	LB/	exact	heart		LB
+LBB	subs	4	LBB/	exact	heart		LBB
+LBWC	subs	1	LBWC/	exact	clothing		LBC
+LCWN	subs	1	LCWN/	exact	tongue		LCN
+LJLH	subs	2	LJLH/	exact	night		LJLH,LLH
+LJN	verb	1	LJN[	exact	lodge		LN
+LKJC	nmpr	1	LKJC/	exact	Lachish		LKC
+LMH	inrg	3	LMH	exact	why		LM,LMH
+LQX	verb	7	LQX[	exact	take		>QX,JQX,LQX,QXT
+LXM	subs	3	LXM/	exact	bread		LXM
+LXM=	verb	4	LXM=[	exact	feed		>LTXM,HLTXM
+M<JN	subs	1	M<JN/	exact	well		M<JN
+M>H	subs	5	M>H/	exact	hundred		M>T,M>TJM,M>TN,M>WT
+M>WMH	subs	1	M>WMH/	exact	something		M>WMH
+MCKB	subs	1	MCKB/	exact	couch		MCKBJ
+MCM<T	subs	1	MCM<T/	exact	subject		MCM<T
+MCPV	subs	1	MCPV/	exact	justice		MCPV
+MDWR	subs	1	MDWR/	new	<uncertain>		MDR
+MF>=	subs	1	MF>=/	exact	utterance		MF>
+MF>T	subs	1	MF>T/	exact	lifting up		MF>T
+MGDL	subs	1	MGDL/	exact	tower		MGDLT
+MH	prin	2	MH	exact	what		MH
+MHDB>	nmpr	2	MHDB>/	new	Medeba		MHDB>,MHDBH
+MJ	prin	2	MJ	exact	who		MJ
+MJC<	nmpr	1	MJC</	exact	Mesha		MC<
+MJM	subs	1	MJM/	exact	water		MJM
+MKRH=	subs	1	MKRH=/	exact	pit		MKRTT
+MKTB	subs	2	MKTB/	exact	writing		MKTB,MKTBM
+ML>	verb	1	ML>[	exact	be full		>ML>
+ML>==	subs	1	ML>=/	base	fullness		ML>
+MLK	subs	13	MLK/	exact	king		MLK,MLKN
+MLK=	verb	3	MLK=[	exact	counsel		MLK,MLKTJ
+MLK====	verb	1	MLK====[	new	<uncertain>		JTMLK
+MLK=====	subs	1	MLK=====/	new	<uncertain>	Deir Alla, distinct homonym in the source, not BHSA MLK/ king	MLKN
+MLKH==	subs	1	MLKH==/	new	<uncertain>	Deir Alla, distinct homonym in the source, not BHSA MLKH/ queen	MLKH
+MLKJHW	nmpr	1	MLKJHW/	exact	Malkijah		MLKJHW
+MLQH	subs	1	MLQH/	new	<uncertain>		MLQH
+MN	prep	30	MN	exact	from		M,MM,MN
+MR=	subs	1	MR=/	exact	drop		MR
+MSLH	subs	1	MSLH/	exact	highway		MSLT
+MVH	subs	1	MVH/	exact	staff		MVH
+MW<D	subs	1	MW<D/	exact	appointment		MW<D
+MW>B	nmpr	6	MW>B/	exact	Moab		M>B
+MWC	verb	1	MWC[	exact	depart		JMCN
+MWSR	subs	1	MWSR/	exact	chastening		MWSR
+MWT=	subs	2	MWT/	base	death		MWT
+MWY>	subs	1	MWY>/	exact	issue		MWY>
+MXR	subs	1	MXR/	exact	next day		MXR
+MXRT	subs	1	MXRT/	exact	next day		MXRT
+MXRT=	nmpr	1	MXRT=/	new	<uncertain>		MXRT
+MXZH	subs	1	MXZH/	exact	vision		MXZH
+MYRJM	nmpr	1	MYRJM/	exact	Egypt		MYRJMH
+MYWH	subs	1	MYWH/	exact	commandment		MYWT
+N>	intj	3	N>	exact	yeah		N>
+NBJ>	subs	1	NBJ>/	exact	prophet		NB>
+NBW	nmpr	1	NBW/	exact	Nabu		NBH
+NCR	subs	1	NCR/	exact	eagle		NCR
+NF>	verb	3	NF>[	exact	lift		>F>,NF>
+NGD	verb	2	NGD[	exact	report		HGD
+NGH	subs	1	NGH/	exact	brightness		NGH
+NKH	verb	1	NKH[	exact	strike		HKW
+NMR	subs	1	NMR/	exact	leopard		NMR
+NQB	verb	1	NQB[	exact	bore		HNQB
+NQBH=	subs	3	NQBH=/	new	tunnel	Siloam “tunnel, breakthrough”, not BHSA NQBH/ female	NQBH
+NQH	verb	1	NQH[	exact	be clean		NQTJ
+NQR=	subs	3	NQR=/	new	<uncertain>		NQR
+NSH	verb	1	NSH[	exact	try		NSH
+NTN	verb	11	NTN[	exact	give		>TNN,NTN,NTT,NTTJ,TTN
+NVH	verb	1	NVH[	exact	extend		HVH
+NWP	verb	1	NWP[	exact	swing		MNPM
+NXMJHW	nmpr	1	NXMJHW/	new	Nahmiyahu		NXMJHW
+NXNW	prps	1	NXNW	exact	we		NXNW
+NYB	verb	1	NYB[	exact	stand		NYBW
+NYX=	subs	1	NYX=/	exact	blood-spout		NYX
+NYY=	subs	1	NYY=/	new	<uncertain>		NYY
+P<L	verb	2	P<L[	exact	make		JP<LW
+P<LH	subs	1	P<LH/	exact	work		P<LT
+PNH	subs	6	PNH/	exact	face		PNJ
+PQX	verb	1	PQX[	exact	open		HPQX
+PTH	verb	1	PTH[	exact	seduce		PTH
+PX	subs	1	PX/	exact	plate		PX
+PXZ==	subs	1	PXZ/	base	<uncertain>		PXZJ
+QB<===	subs	1	QB<===/	new	<uncertain>		QB<N
+QL==	subs	1	QWL/	manual	sound	Siloam “the voice of a man”: BHSA QWL/ voice, not QL=/ lightness	QL
+QMX	subs	2	QMX/	exact	flour		QMX
+QQ	subs	1	QQ/	new	<uncertain>		QQN
+QR==	subs	6	QR==/	new	town	Mesha qr “town”, not BHSA QR/ cold	QR,QRN
+QR>	verb	6	QR>[	exact	call		QR>,QR>TJ
+QRB=	subs	2	QRB/	manual	interior	Mesha “in the midst of the town”: BHSA QRB/ interior	QRB
+QRH	verb	1	QRH[	exact	meet		QRT
+QRJT	nmpr	1	QRJT/	exact	Kiriath		QRJT
+QRJTN	nmpr	1	QRJTN/	new	Kiriathan		QRJTN
+QRQ	verb	1	QRQ[	new	<uncertain>		HQRQT
+QRXH=	subs	4	QRXH=/	new	Qarhoh	Mesha Qarhoh (sanctuary), not BHSA QRXH/ baldness	QRXH
+QWL	subs	1	QWL/	exact	sound		QL
+QWM	verb	1	QWM[	exact	arise		JQM
+QWR	subs	1	QWR/	exact	thread		QRN
+QXK	verb	1	QXK[	new	<uncertain>		JQXK
+QY	subs	1	QY/	exact	end		QY
+QYJR	subs	3	QYJR/	exact	harvest		QYR
+QYR	verb	3	QYR[	exact	be short		JQYR,QYR,QYRM
+R<	adjv	2	R</	exact	evil		R<
+R<=	subs	3	R<=/	exact	fellow		R<
+R<H	subs	1	R<H/	exact	evil		R<H
+R<H=	verb	1	R<H=[	exact	deal with		R<T
+R>C	subs	3	R>C/	exact	head		R>C,RC
+R>CWN	adjv	1	R>CWN/	exact	first		R>CN
+R>H	verb	7	R>H[	exact	see		>R>,HR>,JR>,NR>H,R>H,R>W
+RB	adjv	2	RB/	exact	much		RBN
+RKB=	verb	1	RKB[	base	ride		TRKB
+RMH===	subs	1	RMH===/	new	<uncertain>		RMH
+RPD=	subs	1	RPD=/	new	<uncertain>		RPD
+RPH	verb	1	RPH[	exact	be slack		RPT
+RQX	verb	1	RQX[	exact	mix		RQXT
+RVB	adjv	1	RVB/	exact	sapful		RVB
+RWH	verb	2	RWH[	exact	drink		JRWJ,RWJ
+RWX	subs	1	RWX/	exact	wind		RWX
+RXL=	subs	1	RXL/	base	ewe		RXLN
+RXM=	subs	2	RXM=/	exact	vulture		RXM,RXMM
+RXM==	subs	1	RXM===/	new	<uncertain>		RXMN
+RXMH=	subs	1	RXMH=/	exact	womb		RXMT
+RXWQ	adjv	2	RXWQ/	exact	remote		RXQ
+RYH	verb	1	RYH[	exact	like		RYH
+SBB	verb	1	SBB[	exact	turn		HSBT
+SKL	adjv	1	SKL/	exact	foolish		SKL
+SKR	verb	1	SKR[	exact	stop		SKRJ
+SKR==	subs	1	SKR==/	new	<uncertain>		SKR
+SMKJHW	nmpr	1	SMKJHW/	exact	Semakiah		SMKJHW
+SPR	subs	12	SPR/	exact	letter		SPR,SPRJ,SPRM
+SS<GR	subs	1	SS<GR/	new	<uncertain>		SS<GR
+SWS	subs	1	SWS/	exact	horse		SS
+SXB	verb	2	SXB[	exact	drag		>SXB
+TJMN	subs	2	TJMN/	exact	south		TMN
+TPR	verb	1	TPR[	exact	sew		TPRJ
+TSBH	subs	1	TSBH/	new	<uncertain>		TSBT
+TXT	subs	1	TXT/	exact	under part		TXT
+VRM	subs	1	VRM/	exact	beginning		VRM
+VWB	adjv	5	VWB/	exact	good		VB,VBM
+VWBJHW	nmpr	2	VWBJHW/	exact	Tobijah		VBJHW
+W	conj	179	W	exact	and		W
+XCB	verb	4	XCB[	exact	account		XCB
+XCK	subs	2	XCK/	exact	darkness		XCK
+XD=	subs	1	XD=/	exact	<uncertain>		XD
+XJ	adjv	2	XJ/	exact	alive		X,XJ
+XKM	adjv	1	XKM/	exact	wise		XKMN
+XLP	verb	1	XLP[	exact	come after		JXLP
+XLQ=======	verb	1	XLQ=======[	new	<uncertain>		XLQ
+XM=	subs	1	XM=/	exact	father-in-law		XM
+XMC	subs	1	XMC/	exact	five		XMCN
+XMR=	subs	1	XMR=/	exact	homer		XMR
+XMR====	subs	1	XMR====/	new	<uncertain>		XMR
+XMY=	subs	1	XMY=/	exact	vinegar		XMY
+XNJY	subs	1	XNJY/	new	<uncertain>		XNJY
+XNN	verb	2	XNN[	exact	favour		JXNN,XNN
+XRC===	adjv	1	XRC=/	base	deaf		XRCN
+XRM	verb	1	XRM[	exact	consecrate		HXRMT
+XRP	verb	1	XRP[	exact	reproach		XRPT
+XSD	subs	1	XSD/	exact	loyalty		XSD
+XSJDH	subs	1	XSJDH/	exact	heron		XSDH
+XTM=	subs	1	XTM=/	new	<uncertain>		XTM
+XTN=	subs	1	XTN/	base	son-in-law		XTN
+XVR	subs	1	XVR/	exact	shoot		XVR
+XWH	verb	1	XWH[	exact	bow down		>XW
+XWMH	subs	2	XWMH/	exact	wall		XMT
+XWRNN	nmpr	2	XWRNN/	new	Horonen		XWRNN
+XYB=	subs	3	XYB=/	new	hewer		XYBM
+XYJ	subs	1	XYJ/	exact	half		XYJ
+XYR	subs	1	XYR/	exact	court		XYR
+XZH	verb	4	XZH[	exact	see		JXZ,JXZW,XZH,XZW
+XZWN	subs	1	XZWN/	exact	vision		XZN
+XZWT	subs	1	XZWT/	exact	vision		XZWT
+Y>N	subs	1	Y>N/	exact	cattle		Y>N
+YB>	subs	2	YB>/	exact	service		YB>,YB>T
+YDH==	subs	1	YDH==/	new	<uncertain>		YDH
+YHRJM	subs	1	YHRJM/	exact	noon		YHRM
+YPWR	subs	1	YPWR/	exact	bird		YPR
+YWM=	verb	1	YWM[	base	fast		TYM
+YWR	subs	3	YWR/	exact	rock		YR,YWR
+Z>B	subs	1	Z>B/	exact	wolf		Z>B
+Z>T	prde	3	Z>T	exact	this		Z>T
+ZDH	subs	1	ZDH/	new	<uncertain>		ZDH
+ZH	prde	5	ZH	exact	this		ZH
+ZH=	prde	1	ZH=	exact	this		Z
+ZLP	verb	1	ZLP[	new	<uncertain>		ZLP
+ZR<	subs	1	ZR</	exact	seed		ZR<

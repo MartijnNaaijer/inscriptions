@@ -1,0 +1,23 @@
+# Deir ʿAlla plaster text, Combination II. Aḥituv, Echoes from the Past, p. 454.
+# Line 1 holds only a bracket: nothing of it is preserved. Line 9: בך is printed small, with
+# dots (an addition above the line?); transcribed in place. Line 17 is printed in bold.
+# A dot on ש is read as the sin/shin dot (see Deir_Alla_I.txt).
+@page 454
+1	[...]
+2	H. LCD?[...]
+3	RN. >KL[...]
+4	<LMH. RWJ. DDN. K[...]
+5	LH?. LM. NQR. WMDR. KL. RVB? [...]
+6	JRWJ. >L. J<BR? >L. BJT. <LMN. BJ[...]
+7	BJT. LJ<L. HLK. WLJ<L. XTN. CM. BJT [...]
+8	WRMH. MN GDC. MN. PXZJ. BNJ. >C. WMN. CQJ [...]
+9	[...]LJ. HL<YH. B?K? LJT<Y. >W LMLKH. LJTMLK. JCB [...]
+10	K. M[...]BN?. TKSN. LBC. XD. HN. TCN>N. J>NC. HN. T[...]
+11	>CM [...] TXT. R>CK. TCKB. MCKBJ. <LMJK. LXLQ. L[...]
+12	>DM? [...] R?K?[...]VR[...]H. BLBBM?. N>NX. NQR. BLBBH?. N>NX [...]
+13	BT?. CMH. MLKN. JXZW?. [...]T?. LJCBM?. JQX. MWT. <L. RXM. W<L [...]
+14	[...] <L [...]R. M?W?T. CMH. KB[...]X. JK?[...]. LBB. NQR. CHH KJ. >TH. L[...]
+15	LQYH. C[...] WZLP?. GDR [...]V?C?[...] C>LT. MLK. SSH [...] WC[...]L[...]
+16	H. [...] XZN. R?XQ [...]MK. C>LTK. LM. M[...]
+17	LD<T. S?PR. DBR. L<M[...]. <L. LCN. LK. M?CPV. WMLQ[...]. >MR[...]
+18	WLNCTJ. LMLK[...]

@@ -1,0 +1,14 @@
+# Lachish ostracon 5. Aḥituv, Echoes from the Past, p. 77.
+# Aḥituv does not mark doubtful letters in this text ("Indistinct and doubtful letters have not
+# been denoted", p. 76), so the unc flags here understate the damage.
+@page 77
+1	JCM< JHWH [...]NJ
+2	CM<T. [...]M WVB. [...]
+3	[...]M? MJ. <BDK
+4	KLB. KJ [...]LXT >L <BD
+5	K. >[...]. H[...]Z>
+6	[...]. HCB. <BDK. HSPR
+7	M. >L >DNJ. JR>K. J
+8	HWH. HQYR BVB
+9	HJM. H>L. <BDK. J>
+10	VBJHW. ZR< LMLK

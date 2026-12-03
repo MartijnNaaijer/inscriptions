@@ -1,0 +1,22 @@
+# Deir ʿAlla plaster text, Combination I. Aḥituv, Echoes from the Past, p. 435.
+# Aḥituv prints the ends of lines 1-9 on a second, indented line; they are joined here.
+# Line 1: אלוה is written above the line (a supralinear addition); it is placed where 0.2 has it.
+# Aḥituv distinguishes שׂ in this text; a dot on ש is read as the sin/shin dot, not as a mark of
+# uncertainty.
+@page 435
+1	[...] S?PR [...]<?[...]R. >C. XZH. >LHN [...] H> [...] WJ>TW. >LWH >LHN. BLJLH [...]H[...]
+2	KMF>. >L. WJ>MRW. L[...]M. BRB<R. KH. JP?<?L[...]>. >XR>H. >C. LR[...]<T
+3	WJQM. BL<M. MN. MXR?[...]L?. J[...]J MN. [...]CH. WLJK?[...] WBK
+4	H. JBKH. WJ<L. <MH. >LWH. WJ[...] L?BL<M BRB<R. LM TYM. [...]TBKH. WJ>
+5	MR. LHM. CB?W. >XWKM. MH. CD[...] WLKW. R>W. P<L?T >LHN. >?L[...]N. >TJXDW.
+6	WNYBW. CDJN. MW<D. W>MRW. LC[...]C TPRJ. SKRJ. CMJN. B<BKJ. CM XCK. W>L. N
+7	GH. <LM. W>?[...] SKRKJ. THBJ. XT[...]B. XCK. W>L[...] THGJ. <D. <LM. KJ. SS<GR. XR
+8	PT. NCR. WQL?. RXM?N. J<NH. X?[...]B?NJ. NY?Y. WYRH. >PRXJ >NPH. DRR. NCRT
+9	JWN. WYPR. W[...]M?JN. [...]. MVH. B>CR. RXLN. JJBL. XVR. >RNBN. >KLW
+10	[...]>B?. XPC [...]. CTJW. XMR. WQB<N. CM<W MWSR. GRJ. C
+11	<[...] LXKMN. JQXK. W<NJH. RQXT. MR. WKHNH.
+12	[...] LNC>. >ZR. QRN. XCB. XCB. WXCB. X
+13	[...] WCM<W. XRCN?. MN. RXQ
+14	[...] S?KL. XZW. QQN. CGR. W<CTR. L
+15	[...] NMR. XNJY. HQRQT. BN
+16	[...]MCN. >ZRN. W<JN.

@@ -1,0 +1,12 @@
+# Arad ostracon 21. Aḥituv, Echoes from the Past, p. 123.
+# Not in etcbc/extrabiblical: the letters are Aḥituv's; restorations in brackets after his
+# pointed text. Line 5: Aḥituv restores חיה[וה] with a question mark.
+@page 123
+1	BNK. JHWKL. CLX. LCLM. GDLJHW [BN]
+2	>LJ>R. WLCLM. BJTK. BRKTK L[JHW]-
+3	H. W<T. HN. <FH. >DNJ. [...]
+4	[...]. JCLM. JHWH. L>DN[J...]
+5	[...] >DM XJH?[WH...]
+6	[...]H[...]<T
+7	[...] W?KL[...] >C[R...]
+8	[...] W>M. <WD [...]

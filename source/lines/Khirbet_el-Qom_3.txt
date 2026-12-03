@@ -1,0 +1,11 @@
+# Khirbet el-Qom, inscription 3 (Aḥituv: Makkedah No. 1). Aḥituv, Echoes from the Past, p. 221.
+# Not in etcbc/extrabiblical: the letters are Aḥituv's. Line 1: Aḥituv prints ה?שר, the second
+# letter doubtful; read as F (śin), uncertain. Line 3: the W before L>CRTH is omitted by the scribe and
+# restored by Aḥituv (pointed text). Line 6 is restored after his pointed text.
+@page 221
+1	>RJHW. HF?R. KTBH
+2	BRK. >RJHW. LJHWH
+3	WMYRJH. «W»L>CRTH. HWC< LH
+4	LDNJHW
+5	WL>CRTH
+6	[WL>C]R[T]H

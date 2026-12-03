@@ -1,0 +1,9 @@
+# Siloam tunnel inscription. Aḥituv, Echoes from the Past, p. 22.
+# Line 3: Aḥituv prints a small empty bracket after MJMN; read as no letters.
+@page 22
+1	[...] HNQBH. WZH. HJH. DBR. HNQBH. B<WD [...]
+2	HGRZN. >C. >L. R<W. WB<WD. CLC. >MT. LHN[...]<. QL. >C. Q
+3	[...]>. >L. R<W. KJ. HJT. ZDH. BYR. MJMN WM?[...]>?L?. WBJM. H
+4	NQBH. HKW. HXYBM. >C. LQRT. R<W. GRZN. <L [...]RZN. WJLKW
+5	HMJM. MN. HMWY>. >L. HBRKH. BM>TJ[...]>LP. >MH. WM[...]
+6	T. >MH. HJH. GBH. HYR. <L. R>C. HXYB[...]

@@ -1,0 +1,11 @@
+# Arad ostracon 2. Aḥituv, Echoes from the Past, p. 96.
+# Line 2: ב \ // = bath 1, (hin) 2; 0.2 BT >XD HJN CNJM. Line 4: hieratic 300; 0.2 CLC M>WT.
+@page 96
+1	>L. >LJCB. W<T. NTN L
+2	KTJM. B(T) $ $ JJN. L
+3	>RB<T HJMM W
+4	$ LXM W
+5	ML>. HXMR. JJN WH
+6	SBT MXR. >L T>XR.
+7	W>M. <WD. XMY. WNT
+8	T. LHM.

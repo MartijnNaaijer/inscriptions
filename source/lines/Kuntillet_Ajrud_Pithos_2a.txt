@@ -1,0 +1,13 @@
+# Kuntillet ʿAjrud, second pithos, the main text. Aḥituv, Echoes from the Past, p. 320.
+# Lines are counted: Aḥituv prints "5" beside הוה תמן, the sixth line of his column.
+@page 320
+1	>MR
+2	>MRJW >
+3	MR L. >DN[...]
+4	HC?LM?. >T.
+5	BRKTK. LJ
+6	HWH TMN
+7	WL>CRTH. JB
+8	RK WJCMRK
+9	WJHJ <M. >DN
+10	J [...]

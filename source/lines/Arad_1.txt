@@ -1,0 +1,14 @@
+# Arad ostracon 1. Aḥituv, Echoes from the Past, pp. 92-93.
+# Line 3: ב \ /// = bath 1, (hin) 3; 0.2 writes BT >XD HJN CLCH. Line 7: ⊢ | = kor 1; 0.2 KR >XD.
+@page 92
+1	>L. >LJCB. W
+2	<T. NTN. LKTJM
+3	JJN. B(T) $ $ W
+4	KTB. CM HJM.
+5	WM<WD. HQMX
+6	HR>CN. T
+@page 93
+7	RKB $ $. QMX
+8	L<CT. LHM. L
+9	XM. MJJN.
+10	H>GNT. TTN

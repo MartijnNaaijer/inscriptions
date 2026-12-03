@@ -1,0 +1,19 @@
+# Mesad Hashavyahu ostracon. Aḥituv, Echoes from the Past, p. 159.
+# Line 8: Aḥituv's pointed text restores an omitted י in כלת<י>; 0.2 also reads KLT, so no
+# letter is added.
+@page 159
+1	JCM< >DNJ. HCR
+2	>T DBR <BDH. <BDK
+3	QYR. HJH. <BDK. BX
+4	YR >SM. WJQYR <BDK
+5	WJKL W>SM KJMM. LPNJ CB
+6	T K>CR KL [...]BDK >T QYR W>
+7	SM KJMM WJB> HWC<JHW BN CB
+8	J. WJQX. >T BGD <BDK K>CR KLT
+9	>T QYRJ ZH JMM LQX >T BGD <BDK
+10	WKL >XJ. J<NW. LJ. HQYRM >TJ BXM.
+11	[...]C?[...] >XJ. J<NW. LJ >MN NQTJ. M>
+12	[...] BGDJ W>ML>. LCR LHC
+13	[...] <B[...]N >LW. RX
+14	[...]BT >T [...]BDK WL> TDHMN
+15	[...]

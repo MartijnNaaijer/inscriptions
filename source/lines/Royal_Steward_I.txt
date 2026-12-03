@@ -1,0 +1,7 @@
+# Silwan, tomb 35, the main text ("[Šᵉḇan]yāhû, steward of the palace"). Aḥituv, Echoes from the
+# Past, p. 44. Not in etcbc/extrabiblical: the letters are Aḥituv's; restorations in brackets
+# after his pointed text.
+@page 44
+1	Z>T [QBRT CBN]JHW >CR <L HBJT. >JN PH KSP. WZHB
+2	[KJ] >M [<YMTW] W<Y[M]T >MTH >[T]H. >RWR H>DM. >CR
+3	JPTX >T Z>T

@@ -1,0 +1,26 @@
+# Lachish ostracon 3. Aḥituv, Echoes from the Past, pp. 62-63.
+# Aḥituv prints a small empty bracket after >ZN (line 5), after VB (line 4) and before WKJ>MR
+# (line 8); read as no letters.
+@page 62
+1	<BDK. HWC<JHW. CLX. L
+2	HGD? L>?DNJ J>W?C. JCM<.
+3	JHWH >?T? >DNJ. CM<T. CLM
+4	WCM<T VB? W<T. HPQX
+@page 63
+5	N> >T >?Z?N <BDK. LSPR. >CR.
+6	CLXTH. >?L <BDK. >MC. KJ. LB
+7	<BDK D?WH. M>Z. CLXK. >L. <BD
+8	K WKJ>MR. >DNJ. L>. JD<TH.
+9	QR>. SPR XJHWH. >M. NSH. >
+10	JC. LQR> LJ. SPR. LNYX. WGM.
+11	KL SPR. >CR JB>. >LJ. >M.
+12	QR>TJ. >TH W<?WD >TNNHW
+13	>L. M>WMH WL<BDK. HGD.
+14	L>MR. JRD CR. HYB>.
+15	KNJHW BN >LNTN LB>.
+16	MYRJMH. W>T
+17	HWDWJHW BN >XJHW W
+18	>NCW CLX LQXT. MZH.
+19	WSPR. VBJHW <BD. HMLK. HB>
+20	>L. CLM. BN JD<. M>T. HNB>. L>M
+21	R. HCMR. CLXH. <BK. >L. >DNJ.

@@ -1,0 +1,199 @@
+inscription	g_cons	lex	sp	vs	vt	ps	nu	gn	st	prs	gloss	note	line	source	alternatives	partial
+Royal Steward I	Z>T	Z>T	prde	NA	NA	NA	sg	f	NA	n/a	this		1	own 1/1		0
+Royal Steward I	QBRT	QBWRH/	subs	NA	NA	NA	sg	f	c	absent	grave		1	bhsa 2/2		0
+Royal Steward I	CBNJHW	?											1	none		0
+Royal Steward I	>CR	>CR	conj	NA	NA	NA	NA	NA	NA	n/a	<relative>		1	own 10/10		0
+Royal Steward I	<L	<L	prep	NA	NA	NA	NA	NA	NA	absent	upon		1	own 10/12	<L:<WL===/:subs (2)	0
+Royal Steward I	H	H	art	NA	NA	NA	NA	NA	NA	n/a	<interrogative>		1	bhsa 227/227		0
+Royal Steward I	BJT	BJT/	subs	NA	NA	NA	sg	m	a	absent	house		1	bhsa 227/227		0
+Royal Steward I	>JN	>JN/	subs	NA	NA	NA	sg	m	c	absent	<NEG>		1	own 1/1		0
+Royal Steward I	PH	PH	advb	NA	NA	NA	NA	NA	NA	n/a	here		1	bhsa 45/68	PH:PH/:subs (23)	0
+Royal Steward I	KSP	KSP/	subs	NA	NA	NA	sg	m	a	absent	silver		1	bhsa 193/211	KSP:KSP/:subs (18)	0
+Royal Steward I	W	W	conj	NA	NA	NA	NA	NA	NA	n/a	and		1	bhsa 30/31	W:W:conj + ZHB:ZHB/:subs (1)	0
+Royal Steward I	ZHB	ZHB/	subs	NA	NA	NA	sg	m	a	absent	gold		1	bhsa 30/31	W:W:conj + ZHB:ZHB/:subs (1)	0
+Royal Steward I	KJ	KJ	conj	NA	NA	NA	NA	NA	NA	n/a	that		2	own 19/19		0
+Royal Steward I	>M	>M	conj	NA	NA	NA	NA	NA	NA	n/a	if		2	own 3/3		0
+Royal Steward I	<YMTW	?											2	none		0
+Royal Steward I	W<YMT	?											2	none		0
+Royal Steward I	>MTH	>MH/	subs	NA	NA	NA	sg	f	a	H	cubit		2	bhsa 1/1		0
+Royal Steward I	>TH	>TH[	verb	qal	perf	p3	sg	m	NA	absent	come		2	own 1/2	>TH:>T:prep (1)	0
+Royal Steward I	>RWR	>RR[	verb	qal	ptcp	unknown	sg	m	a	absent	curse		2	bhsa 31/32	>RWR:>RR[:verb (1)	0
+Royal Steward I	H	H	art	NA	NA	NA	NA	NA	NA	n/a	<interrogative>		2	bhsa 138/140	H:H:art + >DM:>DM=/:adjv (2)	0
+Royal Steward I	>DM	>DM/	subs	NA	NA	NA	sg	m	a	absent	human, mankind		2	bhsa 138/140	H:H:art + >DM:>DM=/:adjv (2)	0
+Royal Steward I	>CR	>CR	conj	NA	NA	NA	NA	NA	NA	n/a	<relative>		2	own 10/10		0
+Royal Steward I	JPTX	JPTX/	nmpr	NA	NA	NA	sg	m	a	n/a	<judge>		3	bhsa 26/39	JPTX:PTX[:verb (6); JPTX:PTX[:verb (6); JPTX:PTX[:verb (1)	0
+Royal Steward I	>T	>T	prep	NA	NA	NA	NA	NA	NA	absent	<object marker>		3	own 36/37	>T:>TH:prps (1)	0
+Royal Steward I	Z>T	Z>T	prde	NA	NA	NA	sg	f	NA	n/a	this		3	own 1/1		0
+Royal Steward II	XDR	XDR/	subs	NA	NA	NA	sg	m	a	absent	room		1	bhsa 4/5	XDR:XDR/:subs (1)	0
+Royal Steward II	B	B	prep	NA	NA	NA	NA	NA	NA	absent	in		1	bhsa 2/3	B:B:prep + KTP:KTP/:subs (1)	0
+Royal Steward II		H	art	NA	NA	NA	NA	NA	NA	n/a	<interrogative>		1	bhsa 2/3	B:B:prep + KTP:KTP/:subs (1)	0
+Royal Steward II	KTP	KTP/	subs	NA	NA	NA	sg	f	a	absent	shoulder		1	bhsa 2/3	B:B:prep + KTP:KTP/:subs (1)	0
+Royal Steward II	HYRX	?											1	none		0
+Lachish 2	>L	>L	prep	NA	NA	NA	NA	NA	NA	absent	not		1	own 17/20	>L:>L==/:subs (2); >L:>L=:nega (1)	0
+Lachish 2	>DNJ	>DWN/	subs	NA	NA	NA	sg	m	c	J	lord		1	own 17/17		0
+Lachish 2	J>WC	J>WC/	nmpr	NA	NA	NA	sg	m	a	n/a			1	own 2/2		0
+Lachish 2	JCM<	CM<[	verb	hif	impf	p3	sg	m	NA	absent	hear		1	own 3/4	JCM<:CM<[:verb (1)	0
+Lachish 2	JHWH	JHWH/	nmpr	NA	NA	NA	sg	m	a	n/a	YHWH		2	own 13/13		0
+Lachish 2	>T	>T	prep	NA	NA	NA	NA	NA	NA	absent	<object marker>		2	own 36/37	>T:>TH:prps (1)	0
+Lachish 2	>DNJ	>DWN/	subs	NA	NA	NA	sg	m	c	J	lord		2	own 17/17		0
+Lachish 2	CM<T	CMW<H/	subs	NA	NA	NA	sg	f	c	absent	report		2	own 3/4	CM<T:CM<[:verb (1)	0
+Lachish 2	CLM	CLWM/	subs	NA	NA	NA	sg	m	a	absent	peace		2	own 5/6	CLM:CLWM==/:nmpr (1)	0
+Lachish 2	<T	<TH	advb	NA	NA	NA	NA	NA	NA	n/a	now		3	own 3/3		0
+Lachish 2	K	K	prep	NA	NA	NA	NA	NA	NA	absent	like		3	own 3/3		0
+Lachish 2		H	art	NA	NA	NA	NA	NA	NA	n/a	<interrogative>		3	own 3/3		0
+Lachish 2	JM	JWM/	subs	NA	NA	NA	sg	m	a	absent	day		3	own 3/3		0
+Lachish 2	<T	<TH	advb	NA	NA	NA	NA	NA	NA	n/a	now		3	own 3/3		0
+Lachish 2	K	K	prep	NA	NA	NA	NA	NA	NA	absent	like		3	own 3/3		0
+Lachish 2		H	art	NA	NA	NA	NA	NA	NA	n/a	<interrogative>		3	own 3/3		0
+Lachish 2	JM	JWM/	subs	NA	NA	NA	sg	m	a	absent	day		3	own 3/3		0
+Lachish 2	MJ	MJ	prin	NA	NA	NA	NA	NA	NA	n/a	who		3	own 2/2		0
+Lachish 2	<BDK	<BD/	subs	NA	NA	NA	sg	m	c	K	servant		3	own 21/21		0
+Lachish 2	KLB	KLB/	subs	NA	NA	NA	sg	m	a	absent	dog		4	own 2/2		0
+Lachish 2	KJ	KJ	conj	NA	NA	NA	NA	NA	NA	n/a	that		4	own 19/19		0
+Lachish 2	ZKR	ZKR=/	adjv	NA	NA	NA	sg	m	a	absent	male		4	bhsa 58/106	ZKR:ZKR[:verb (28); ZKR:ZKR[:verb (12); ZKR:ZKR/:subs (3)	0
+Lachish 2	>DNJ	>DWN/	subs	NA	NA	NA	sg	m	c	J	lord		4	own 17/17		0
+Lachish 2	>T	>T	prep	NA	NA	NA	NA	NA	NA	absent	<object marker>		4	own 36/37	>T:>TH:prps (1)	0
+Lachish 2	<BDH	<BD/	subs	NA	NA	NA	sg	m	c	H=	servant		5	own 1/1		0
+Lachish 2	JBKR	BKR[	verb	pual	impf	p3	sg	m	NA	absent	be first-born		5	bhsa 1/2	JBKR:BKR[:verb (1)	0
+Lachish 2	JHWH	JHWH/	nmpr	NA	NA	NA	sg	m	a	n/a	YHWH		5	own 13/13		0
+Lachish 2	>T	>T	prep	NA	NA	NA	NA	NA	NA	absent	<object marker>		5	own 36/37	>T:>TH:prps (1)	0
+Lachish 2	>DNJ	>DWN/	subs	NA	NA	NA	sg	m	c	J	lord		5	own 17/17		0
+Lachish 2	DBR	DBR/	subs	NA	NA	NA	sg	m	c	absent	word		6	own 4/5	DBR:DBR=[:verb (1)	0
+Lachish 2	>CR	>CR	conj	NA	NA	NA	NA	NA	NA	n/a	<relative>		6	own 10/10		0
+Lachish 2	L>	L>	nega	NA	NA	NA	NA	NA	NA	n/a	not		6	own 5/5		0
+Lachish 2	JD<TH	JD<[	verb	qal	perf	p2	sg	m	NA	absent	know		6	own 2/2		0
+Arad 21	BNK	BN/	subs	NA	NA	NA	sg	m	a	K	son		1	bhsa 33/47	BNK:BN/:subs (14)	0
+Arad 21	JHWKL	JHWKL/	nmpr	NA	NA	NA	sg	m	a	n/a	Jehucal		1	bhsa 1/1		0
+Arad 21	CLX	CLX[	verb	qal	perf	p3	sg	m	NA	absent	send		1	own 6/7	CLX:CLX[:verb (1)	0
+Arad 21	L	L	prep	NA	NA	NA	NA	NA	NA	absent	to		1	own 1/1		0
+Arad 21	CLM	CLWM/	subs	NA	NA	NA	sg	m	c	absent	peace		1	own 1/1		0
+Arad 21	GDLJHW	GDLJHW/	nmpr	NA	NA	NA	sg	m	a	n/a	Gedaliah		1	bhsa 25/25		0
+Arad 21	BN	BN/	subs	NA	NA	NA	sg	m	c	absent	son		1	own 5/6	BN::unknown (1)	0
+Arad 21	>LJ>R	?											2	none		0
+Arad 21	WLCLM	?											2	none		0
+Arad 21	BJTK	BJT/	subs	NA	NA	NA	sg	m	a	K	house		2	bhsa 38/39	BJTK:BJT/:subs (1)	0
+Arad 21	BRKTK	BRK[	verb	piel	perf	p1	sg	unknown	NA	K	bless		2	own 2/2		0
+Arad 21	L	L	prep	NA	NA	NA	NA	NA	NA	absent	to		2	own 5/5		0
+Arad 21	JHWH	JHWH/	nmpr	NA	NA	NA	sg	m	a	n/a	YHWH		2	own 5/5		0
+Arad 21	W	W	conj	NA	NA	NA	NA	NA	NA	n/a	and		3	own 6/6		0
+Arad 21	<T	<TH	advb	NA	NA	NA	NA	NA	NA	n/a	now		3	own 6/6		0
+Arad 21	HN	HN	intj	NA	NA	NA	NA	NA	NA	absent	if		3	own 2/2		0
+Arad 21	<FH	<FH[	verb	qal	perf	p3	sg	m	NA	absent	make		3	own 1/1		0
+Arad 21	>DNJ	>DWN/	subs	NA	NA	NA	sg	m	c	J	lord		3	own 17/17		0
+Arad 21	JCLM	CLM[	verb	piel	impf	p3	sg	m	NA	absent	be finished		4	bhsa 31/36	JCLM:CLM[:verb (3); JCLM:CLM[:verb (2)	0
+Arad 21	JHWH	JHWH/	nmpr	NA	NA	NA	sg	m	a	n/a	YHWH		4	own 13/13		0
+Arad 21	L	L	prep	NA	NA	NA	NA	NA	NA	absent	to		4	own 2/2		1
+Arad 21	>DNJ	>DWN/	subs	NA	NA	NA	sg	m	c	J	lord		4	own 2/2		1
+Arad 21	>DM	>DM/	subs	NA	NA	NA	sg	m	a	absent	human, mankind		5	own 3/4	>DM:>DWM/:nmpr (1)	0
+Arad 21	X	XJ/	adjv	NA	NA	NA	sg	unknown	a	absent	living		5	own 1/1		1
+Arad 21	JHWH	JHWH/	nmpr	NA	NA	NA	sg	m	a	n/a	YHWH		5	own 1/1		1
+Arad 21	H		unknown	NA	NA	NA	NA	NA	NA	n/a			6	own 7/7		1
+Arad 21	<T	<TH	advb	NA	NA	NA	NA	NA	NA	n/a	now		6	own 3/3		1
+Arad 21	W	W	conj	NA	NA	NA	NA	NA	NA	n/a	and		7	own 2/2		1
+Arad 21	KL	KL/	subs	NA	NA	NA	sg	m	c	absent	whole		7	own 2/2		1
+Arad 21	>CR	>CR	conj	NA	NA	NA	NA	NA	NA	n/a	<relative>		7	own 10/10		1
+Arad 21	W	W	conj	NA	NA	NA	NA	NA	NA	n/a	and		8	own 2/2		0
+Arad 21	>M	>M	conj	NA	NA	NA	NA	NA	NA	n/a	if		8	own 2/2		0
+Arad 21	<WD	<WD/	subs	NA	NA	NA	sg	m	a	absent	still		8	own 1/1		0
+Arad 24	>L	>L	prep	NA	NA	NA	NA	NA	NA	absent	not		1	own 17/20	>L:>L==/:subs (2); >L:>L=:nega (1)	0
+Arad 24	>LJCB	>LJCJB/	nmpr	NA	NA	NA	sg	m	a	n/a	Eliashib		2	own 2/2		0
+Arad 24	LS	?											3	none		0
+Arad 24	MLK	MLK/	subs	NA	NA	NA	sg	m	c	absent	king		3	own 4/7	MLK:MLK/:subs (2); MLK:MLK=[:verb (1)	0
+Arad 24	BM	B	prep	NA	NA	NA	NA	NA	NA	M	in		3	bhsa 132/132		1
+Arad 24	XJL	XJL/	subs	NA	NA	NA	sg	m	a	absent	strength		4	bhsa 100/139	XJL:XJL/:subs (32); XJL:XJL=/:subs (6); XJL:XJL==/:subs (1)	0
+Arad 24	KS	KS>/	subs	NA	NA	NA	sg	m	c	absent	seat		5	bhsa 1/1		1
+Arad 24	<BR	<BR[	verb	qal	ptca	unknown	sg	m	a	absent	pass		6	bhsa 34/112	<BR:<BR[:verb (30); <BR:<BR/:subs (26); <BR:<BR=/:nmpr (11)	1
+Arad 24	V	?											7	none		1
+Arad 24	R		unknown	NA	NA	NA	NA	NA	NA	n/a			7	own 2/2		1
+Arad 24	W<	?											8	none		1
+Arad 24	WK	?											9	none		1
+Arad 24	M<RD	?											12	none		0
+Arad 24	WMQJNH	?											12	none		0
+Arad 24	W	W	conj	NA	NA	NA	NA	NA	NA	n/a	and		13	bhsa 1/3	W:W:conj + CLXTM:CLX[:verb (1); W:W:conj + CLXTM:CLX[:verb (1)	0
+Arad 24	CLXTM	CLX[	verb	piel	perf	p2	pl	m	NA	absent	send		13	bhsa 1/3	W:W:conj + CLXTM:CLX[:verb (1); W:W:conj + CLXTM:CLX[:verb (1)	0
+Arad 24	>TM	>T	prep	NA	NA	NA	NA	NA	NA	M	<object marker>		13	bhsa 284/535	>TM:>TM:prps (213); >TM:>T==:prep (37); >TM:>TM/:nmpr (1)	0
+Arad 24	RMT	RMT=/	nmpr	NA	NA	NA	sg	unknown	a	n/a	Ramoth		13	bhsa 14/16	RMT:RMH=/:subs (2)	0
+Arad 24	NGB	NGB/	subs	NA	NA	NA	sg	m	a	absent	south		13	bhsa 20/28	NGB:NGB/:subs (8)	0
+Arad 24	B	B	prep	NA	NA	NA	NA	NA	NA	absent	in		13	bhsa 258/283	B:B:prep + JD:JD/:subs (24); B:B:prep + JD:JD/:subs (1)	0
+Arad 24	JD	JD/	subs	NA	NA	NA	sg	unknown	c	absent	hand		13	bhsa 258/283	B:B:prep + JD:JD/:subs (24); B:B:prep + JD:JD/:subs (1)	0
+Arad 24	MLKJHW	MLKJHW/	nmpr	NA	NA	NA	sg	m	a	n/a	Malkijah		14	own 1/1		0
+Arad 24	BN	BN/	subs	NA	NA	NA	sg	m	c	absent	son		14	own 5/6	BN::unknown (1)	0
+Arad 24	QRB>WR	?											14	none		0
+Arad 24	WHBQJDM	?											14	none		0
+Arad 24	<L	<L	prep	NA	NA	NA	NA	NA	NA	absent	upon		15	own 10/12	<L:<WL===/:subs (2)	0
+Arad 24	JD	JD/	subs	NA	NA	NA	sg	unknown	c	absent	hand		15	bhsa 98/146	JD:JD/:subs (45); JD:JD/:subs (2); JD:JD/:subs (1)	0
+Arad 24	>LJC<	>LJC</	nmpr	NA	NA	NA	sg	m	a	n/a	Elisha		15	bhsa 50/50		0
+Arad 24	BN	BN/	subs	NA	NA	NA	sg	m	c	absent	son		15	own 5/6	BN::unknown (1)	0
+Arad 24	JRMJHW	JRMJHW/	nmpr	NA	NA	NA	sg	m	a	n/a	Jeremiah		15	bhsa 121/121		0
+Arad 24	B	B	prep	NA	NA	NA	NA	NA	NA	absent	in		16	bhsa 4/4		0
+Arad 24	RMT	RMT=/	nmpr	NA	NA	NA	sg	unknown	a	n/a	Ramoth		16	bhsa 4/4		0
+Arad 24	NGB	NGB/	subs	NA	NA	NA	sg	m	a	absent	south		16	bhsa 20/28	NGB:NGB/:subs (8)	0
+Arad 24	PN	PN	conj	NA	NA	NA	NA	NA	NA	n/a	lest		16	bhsa 128/128		0
+Arad 24	JQRH	JQR/	adjv	NA	NA	NA	sg	f	a	absent	dignity		16	bhsa 16/23	JQRH:QRH[:verb (3); JQRH:QRH[:verb (1); JQRH:JQR[:verb (1)	0
+Arad 24	>T	>T	prep	NA	NA	NA	NA	NA	NA	absent	<object marker>		16	own 36/37	>T:>TH:prps (1)	0
+Arad 24	H	H	art	NA	NA	NA	NA	NA	NA	n/a	<interrogative>		16	bhsa 311/317	H<JR:<WR[:verb (5); H<JR:XYR/:subs (1)	0
+Arad 24	<JR	<JR/	subs	NA	NA	NA	sg	f	a	absent	angel		16	bhsa 311/317	H<JR:<WR[:verb (5); H<JR:XYR/:subs (1)	0
+Arad 24	DBR	DBR/	subs	NA	NA	NA	sg	m	c	absent	word		17	own 4/5	DBR:DBR=[:verb (1)	0
+Arad 24	W	W	conj	NA	NA	NA	NA	NA	NA	n/a	and		17	bhsa 18/58	W:W:conj + DBR:DBR[:verb (13); W:W:conj + DBR:DBR[:verb (7); W:W:conj + DBR:DBR/:subs (6)	0
+Arad 24	DBR	DBR/	subs	NA	NA	NA	sg	m	c	absent	word		17	bhsa 18/58	W:W:conj + DBR:DBR[:verb (13); W:W:conj + DBR:DBR[:verb (7); W:W:conj + DBR:DBR/:subs (6)	0
+Arad 24	H	H	art	NA	NA	NA	NA	NA	NA	n/a	<interrogative>		17	own 2/2		0
+Arad 24	MLK	MLK/	subs	NA	NA	NA	sg	m	a	absent	king		17	own 2/2		0
+Arad 24	>TKM	>T	prep	NA	NA	NA	NA	NA	NA	KM	<object marker>		17	own 1/1		0
+Arad 24	BNBCKM	?											18	none		0
+Arad 24	HNH	HNH	intj	NA	NA	NA	NA	NA	NA	absent	behold		18	bhsa 448/518	HNH:HNH==:advb (44); HNH:HNH=:prps (26)	0
+Arad 24	CLXTJ	CLX[	verb	qal	perf	p1	sg	unknown	NA	absent	send		18	bhsa 12/21	CLXTJ:CLX[:verb (8); CLXTJ:CLX[:verb (1)	0
+Arad 24	LH<JD	?											18	none		0
+Arad 24	BKM	B	prep	NA	NA	NA	NA	NA	NA	KM	in		19	bhsa 68/68		0
+Arad 24	H	H	art	NA	NA	NA	NA	NA	NA	n/a	<interrogative>		19	own 3/3		0
+Arad 24	JM	JWM/	subs	NA	NA	NA	sg	m	a	absent	day		19	own 3/3		0
+Arad 24	H	H	art	NA	NA	NA	NA	NA	NA	n/a	<interrogative>		19	own 1/1		0
+Arad 24	>NCM	>JC/	subs	NA	NA	NA	pl	m	a	absent	man		19	own 1/1		0
+Arad 24	>T	>T	prep	NA	NA	NA	NA	NA	NA	absent	<object marker>		19	own 36/37	>T:>TH:prps (1)	0
+Arad 24	>LJC<	>LJC</	nmpr	NA	NA	NA	sg	m	a	n/a	Elisha		19	bhsa 50/50		0
+Arad 24	PN	PN	conj	NA	NA	NA	NA	NA	NA	n/a	lest		20	bhsa 128/128		0
+Arad 24	TB>	BW>[	verb	qal	impf	p2	sg	m	NA	absent	come		20	bhsa 12/23	TB>:BW>[:verb (10); TB>:>BH[:verb (1)	0
+Arad 24	>DM	>DM/	subs	NA	NA	NA	sg	m	a	absent	human, mankind		20	own 3/4	>DM:>DWM/:nmpr (1)	0
+Arad 24	CMH	CM	advb	NA	NA	NA	NA	NA	NA	n/a	there		20	own 3/3		0
+Khirbet el-Qom 3	>RJHW	?											1	none		0
+Khirbet el-Qom 3	H	H	art	NA	NA	NA	NA	NA	NA	n/a	<interrogative>		1	own 1/1		0
+Khirbet el-Qom 3	FR	FR/	subs	NA	NA	NA	sg	m	a	absent	chief		1	own 1/1		0
+Khirbet el-Qom 3	KTBH	KTB/	subs	NA	NA	NA	sg	m	e	absent	writing		1	bhsa 2/4	KTBH:KTB[:verb (1); KTBH:KTB[:verb (1)	0
+Khirbet el-Qom 3	BRK	BRK[	verb	qal	ptcp	unknown	sg	m	a	absent	bless		2	own 1/1		0
+Khirbet el-Qom 3	>RJHW	?											2	none		0
+Khirbet el-Qom 3	L	L	prep	NA	NA	NA	NA	NA	NA	absent	to		2	own 5/5		0
+Khirbet el-Qom 3	JHWH	JHWH/	nmpr	NA	NA	NA	sg	m	a	n/a	YHWH		2	own 5/5		0
+Khirbet el-Qom 3	WMYRJH	?											3	none		0
+Khirbet el-Qom 3	W	W	conj	NA	NA	NA	NA	NA	NA	n/a	and		3	own 3/3		0
+Khirbet el-Qom 3	L	L	prep	NA	NA	NA	NA	NA	NA	absent	to		3	own 3/3		0
+Khirbet el-Qom 3	>CRTH	>CRH/	subs	NA	NA	NA	sg	f	c	H=	asherah		3	own 3/3		0
+Khirbet el-Qom 3	HWC<	HWC</	nmpr	NA	NA	NA	sg	m	a	n/a	Hosea		3	bhsa 8/10	HWC<:JC<[:verb (2)	0
+Khirbet el-Qom 3	LH	L	prep	NA	NA	NA	NA	NA	NA	H=	to		3	own 2/3	LH::unknown (1)	0
+Khirbet el-Qom 3	LDNJHW	?											4	none		0
+Khirbet el-Qom 3	W	W	conj	NA	NA	NA	NA	NA	NA	n/a	and		5	own 3/3		0
+Khirbet el-Qom 3	L	L	prep	NA	NA	NA	NA	NA	NA	absent	to		5	own 3/3		0
+Khirbet el-Qom 3	>CRTH	>CRH/	subs	NA	NA	NA	sg	f	c	H=	asherah		5	own 3/3		0
+Khirbet el-Qom 3	W	W	conj	NA	NA	NA	NA	NA	NA	n/a	and		6	own 3/3		0
+Khirbet el-Qom 3	L	L	prep	NA	NA	NA	NA	NA	NA	absent	to		6	own 3/3		0
+Khirbet el-Qom 3	>CRTH	>CRH/	subs	NA	NA	NA	sg	f	c	H=	asherah		6	own 3/3		0
+Gezer	JRXW	JRJXW/	nmpr	NA	NA	NA	sg	unknown	a	n/a	Jericho		1	bhsa 20/20		0
+Gezer	>SP	>SP==/	nmpr	NA	NA	NA	sg	m	a	n/a	Asaph		1	bhsa 27/48	>SP:JSP[:verb (5); >SP:>SP[:verb (5); >SP:>SP[:verb (3)	0
+Gezer	JRXW	JRJXW/	nmpr	NA	NA	NA	sg	unknown	a	n/a	Jericho		1	bhsa 20/20		0
+Gezer	ZR<	ZR</	subs	NA	NA	NA	sg	m	a	absent	seed		1	own 1/1		0
+Gezer	JRXW	JRJXW/	nmpr	NA	NA	NA	sg	unknown	a	n/a	Jericho		2	bhsa 20/20		0
+Gezer	L	L	prep	NA	NA	NA	NA	NA	NA	absent	to		2	bhsa 2/3	LQC:LQC/:subs (1)	0
+Gezer	QC	QC/	subs	NA	NA	NA	sg	m	a	absent	stubble		2	bhsa 2/3	LQC:LQC/:subs (1)	0
+Gezer	JRX	JRX=/	subs	NA	NA	NA	sg	m	a	absent	moon		3	bhsa 7/12	JRX:JRX==/:nmpr (2); JRX:JRX/:subs (2); JRX:RWX[:verb (1)	0
+Gezer	<YD	?											3	none		0
+Gezer	PCT	?											3	none		0
+Gezer	JRX	JRX=/	subs	NA	NA	NA	sg	m	a	absent	moon		4	bhsa 7/12	JRX:JRX==/:nmpr (2); JRX:JRX/:subs (2); JRX:RWX[:verb (1)	0
+Gezer	QYR	QYR[	verb	qal	ptca	unknown	sg	m	a	absent	be short		4	own 1/2	QYR:QYJR/:subs (1)	0
+Gezer	F<RM	?											4	none		0
+Gezer	JRX	JRX=/	subs	NA	NA	NA	sg	m	a	absent	moon		5	bhsa 7/12	JRX:JRX==/:nmpr (2); JRX:JRX/:subs (2); JRX:RWX[:verb (1)	0
+Gezer	QYR	QYR[	verb	qal	ptca	unknown	sg	m	a	absent	be short		5	own 1/2	QYR:QYJR/:subs (1)	0
+Gezer	W	W	conj	NA	NA	NA	NA	NA	NA	n/a	and		5	own 2/2		0
+Gezer	KL	KL/	subs	NA	NA	NA	sg	m	c	absent	whole		5	own 2/2		0
+Gezer	JRXW	JRJXW/	nmpr	NA	NA	NA	sg	unknown	a	n/a	Jericho		6	bhsa 20/20		0
+Gezer	ZMR	?											6	none		0
+Gezer	JRX	JRX=/	subs	NA	NA	NA	sg	m	a	absent	moon		7	bhsa 7/12	JRX:JRX==/:nmpr (2); JRX:JRX/:subs (2); JRX:RWX[:verb (1)	0
+Gezer	QY	QY/	subs	NA	NA	NA	sg	m	a	absent	end		7	bhsa 19/23	QY:QY/:subs (3); QY:QWY[:verb (1)	0
+Gezer	>BJW	>B/	subs	NA	NA	NA	sg	m	a	W	father		8	bhsa 193/193		0
