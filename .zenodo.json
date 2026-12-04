@@ -1,0 +1,47 @@
+{
+  "title": "MartijnNaaijer/inscriptions: Hebrew, Moabite and Deir ʿAlla inscriptions in Text-Fabric",
+  "upload_type": "dataset",
+  "description": "A Text-Fabric dataset of 24 Iron Age inscriptions (22 Hebrew, the Mesha stela and the two Deir ʿAlla plaster texts), following the conventions of the BHSA: signs as slots with epigraphic flags, lines after Aḥituv, <i>Echoes from the Past</i> (2008), BHSA morphology for every word, and phrases, clauses and sentences for the 17 texts of etcbc/extrabiblical 0.2. The dataset is based on work that was done during the SynVar project at the Eep Talstra Centre for Bible and Computer (ETCBC), Vrije Universiteit Amsterdam (2013–2017). Part of the CACCHT project (https://caccht.github.io).",
+  "creators": [
+    {
+      "name": "Naaijer, Martijn",
+      "affiliation": "Eep Talstra Centre for Bible and Computer (ETCBC)"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Roorda, Dirk",
+      "type": "DataCurator"
+    },
+    {
+      "name": "Sikkel, Constantijn",
+      "type": "DataCollector"
+    }
+  ],
+  "license": "cc-by-nc-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Hebrew inscriptions",
+    "epigraphy",
+    "Moabite",
+    "Deir Alla",
+    "Hebrew",
+    "Text-Fabric",
+    "linguistic annotation",
+    "CACCHT",
+    "ETCBC"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/etcbc/extrabiblical",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/MartijnNaaijer/inscriptions",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "version": "0.1.0"
+}
