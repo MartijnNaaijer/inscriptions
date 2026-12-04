@@ -2,7 +2,7 @@
 
 <img src="images/caccht-logo.png" alt="CACCHT logo" height="200">
 
-[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24815984.svg)](https://doi.org/10.5281/zenodo.24815984) [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
 This dataset is based on work that was done during the SynVar project at the Eep Talstra
 Centre for Bible and Computer ([ETCBC](https://etcbc.nl)), Vrije Universiteit Amsterdam
@@ -92,7 +92,10 @@ You can use the dataset freely for research and education, under the
 [LICENSE.md](LICENSE.md)). Please refer to it as:
 
 Martijn Naaijer (2026). *Inscriptions: Hebrew, Moabite and Deir ʿAlla inscriptions in
-Text-Fabric* (version 0.1.0). CACCHT. https://github.com/MartijnNaaijer/inscriptions
+Text-Fabric* (version 0.1.0). CACCHT. https://doi.org/10.5281/zenodo.24815985
+
+The DOI [10.5281/zenodo.24815984](https://doi.org/10.5281/zenodo.24815984) always refers to
+the latest version.
 
 ## The CACCHT project: Creating Annotated Corpora of Classical Hebrew Text
 

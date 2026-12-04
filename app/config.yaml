@@ -61,6 +61,7 @@ provenanceSpec:
   org: MartijnNaaijer
   repo: inscriptions
   version: 0.1.0
+  doi: 10.5281/zenodo.24815984
 writing: hbo
 typeDisplay:
   site:
