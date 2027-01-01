@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and identify the specific release used."
+title: "Inscriptions: Hebrew, Moabite and Deir ʿAlla inscriptions in Text-Fabric"
+type: dataset
+authors:
+  - family-names: "Naaijer"
+    given-names: "Martijn"
+    orcid: "https://orcid.org/0009-0006-3325-0614"
+    affiliation: "University of Zurich"
+abstract: "A Text-Fabric dataset of 24 Iron Age inscriptions with BHSA morphology for every word, and phrases, clauses and sentences for 17 texts. Based on work done during the SynVar project at the ETCBC (2013-2017). Part of the CACCHT project."
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/MartijnNaaijer/inscriptions"
+doi: 10.5281/zenodo.24815984
+keywords:
+  - "Hebrew inscriptions"
+  - "epigraphy"
+  - "Moabite"
+  - "Deir Alla"
+  - "Text-Fabric"
+  - "linguistic annotation"
+  - "CACCHT"
